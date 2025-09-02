@@ -1,0 +1,1655 @@
+Area Code,Area,Item Code,Item,Element Code,Element,Unit,Y2016,Y2016F,Y2017,Y2018F,Y2019,Y2019F,Y2020,Y2020F,Y2021,Y2021F,Y2022,Y2022F,Y2023,Y2023F,Y2024,Y2024F,Y2025,Y2025F
+10,Australia,221,"Almonds, with shell",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,221,"Almonds, with shell",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,221,"Almonds, with shell",5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,711,"Anise, badian, fennel, coriander",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,711,"Anise, badian, fennel, coriander",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,711,"Anise, badian, fennel, coriander",5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,515,Apples,5312,Area harvested,ha,26656,,26658,,27473,,27794,,28722,,28778,,28818,,28408,,28911,
+10,Australia,515,Apples,5419,Yield,hg/ha,110682,Fc,122396,Fc,127242,Fc,132186,Fc,125340,Fc,130960,Fc,128366,Fc,131543,Fc,146119,Fc
+10,Australia,515,Apples,5510,Production,tonnes,295034,,326282,,349571,,367397,,360002,,376878,,369924,,373688,,422445,
+10,Australia,526,Apricots,5312,Area harvested,ha,3794,,3794,,4005,,4059,,3790,,3793,,3829,,3590,,3532,
+10,Australia,526,Apricots,5419,Yield,hg/ha,107251,Fc,107251,Fc,104022,Fc,86337,Fc,113069,Fc,102046,Fc,136772,Fc,92095,Fc,123539,Fc
+10,Australia,526,Apricots,5510,Production,tonnes,40691,,40691,,41661,,35044,,42853,,38706,,52370,,33062,,43634,
+10,Australia,367,Asparagus,5312,Area harvested,ha,1321,,1426,,1616,,1646,,1609,,1711,,1746,,1679,,1657,
+10,Australia,367,Asparagus,5419,Yield,hg/ha,39833,Fc,39208,Fc,38960,Fc,33275,Fc,37620,Fc,34302,Fc,43219,Fc,37939,Fc,31889,Fc
+10,Australia,367,Asparagus,5510,Production,tonnes,5262,,5591,,6296,,5477,,6053,,5869,,7546,,6370,,5284,
+10,Australia,572,Avocados,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,572,Avocados,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,572,Avocados,5510,Production,tonnes,400,F,400,F,500,F,500,F,600,F,600,F,700,F,700,F,800,F
+10,Australia,486,Bananas,5312,Area harvested,ha,10353,,10353,,10971,,10845,,9792,,9411,,9130,,9354,,9457,
+10,Australia,486,Bananas,5419,Yield,hg/ha,119640,Fc,119640,Fc,111881,Fc,124690,Fc,130432,Fc,126704,Fc,136341,Fc,139713,Fc,132686,Fc
+10,Australia,486,Bananas,5510,Production,tonnes,123863,,123863,,122745,,135226,,127719,,119241,,124479,,130688,,125481,
+10,Australia,44,Barley,5312,Area harvested,ha,964512,,820498,,814765,,835306,,929849,,1010784,,1056818,,1340995,,1521163,
+10,Australia,44,Barley,5419,Yield,hg/ha,9759,Fc,10940,Fc,12080,Fc,13390,Fc,10204,Fc,13819,Fc,7897,Fc,12277,Fc,11167,Fc
+10,Australia,44,Barley,5510,Production,tonnes,941304,,897655,,984200,,1118465,,948822,,1396808,,834580,,1646296,,1698732,
+10,Australia,176,"Beans, dry",5312,Area harvested,ha,809,,809,,2023,,1214,,1214,,2023,,2428,,4053,,5266,
+10,Australia,176,"Beans, dry",5419,Yield,hg/ha,5525,Fc,11001,Fc,5151,Fc,5939,Fc,2026,Fc,4686,Fc,6046,Fc,2087,Fc,4806,Fc
+10,Australia,176,"Beans, dry",5510,Production,tonnes,447,,890,,1042,,721,,246,,948,,1468,,846,,2531,
+10,Australia,414,"Beans, green",5312,Area harvested,ha,8498,,9467,,11139,,6755,,7009,,7314,,7540,,7990,,8104,
+10,Australia,414,"Beans, green",5419,Yield,hg/ha,37468,Fc,36318,Fc,31768,Fc,45578,Fc,44118,Fc,51280,Fc,42306,Fc,47824,Fc,49202,Fc
+10,Australia,414,"Beans, green",5510,Production,tonnes,31840,,34382,,35386,,30788,,30922,,37506,,31899,,38211,,39873,
+10,Australia,558,Berries nes,5312,Area harvested,ha,216,,227,,229,,186,,174,,193,,149,,161,,148,
+10,Australia,558,Berries nes,5419,Yield,hg/ha,71991,Fc,52379,Fc,48603,Fc,44785,Fc,46609,Fc,45130,Fc,50671,Fc,45466,Fc,47703,Fc
+10,Australia,558,Berries nes,5510,Production,tonnes,1555,,1189,,1113,,833,,811,,871,,755,,732,,706,
+10,Australia,552,Blueberries,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,552,Blueberries,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,552,Blueberries,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,181,"Broad beans, horse beans, dry",5312,Area harvested,ha,400,F,405,,405,,202,,202,,206,,202,,202,F,202,
+10,Australia,181,"Broad beans, horse beans, dry",5419,Yield,hg/ha,3925,Fc,12198,Fc,8864,Fc,9010,Fc,11188,Fc,12621,Fc,6238,Fc,4950,Fc,4653,Fc
+10,Australia,181,"Broad beans, horse beans, dry",5510,Production,tonnes,157,,494,,359,,182,,226,,260,,126,,100,F,94,
+10,Australia,358,Cabbages and other brassicas,5312,Area harvested,ha,2260,,2374,,2505,,2411,,2394,,2506,,2407,,2599,,2585,
+10,Australia,358,Cabbages and other brassicas,5419,Yield,hg/ha,262876,Fc,268555,Fc,268299,Fc,277777,Fc,293417,Fc,308751,Fc,291267,Fc,284990,Fc,270542,Fc
+10,Australia,358,Cabbages and other brassicas,5510,Production,tonnes,59410,,63755,,67209,,66972,,70244,,77373,,70108,,74069,,69935,
+10,Australia,101,Canary seed,5312,Area harvested,ha,20824,,27844,,15383,,4627,,5439,,1796,,2889,,9524,,27667,
+10,Australia,101,Canary seed,5419,Yield,hg/ha,4123,Fc,6659,Fc,6274,Fc,7707,Fc,6632,Fc,9053,Fc,5261,Fc,6300,Fc,6506,Fc
+10,Australia,101,Canary seed,5510,Production,tonnes,8585,,18542,,9652,,3566,,3607,,1626,,1520,,6000,,18000,
+10,Australia,426,Carrots and turnips,5312,Area harvested,ha,2109,,2106,,2204,,2263,,2397,,2560,,2739,,2820,,2952,
+10,Australia,426,Carrots and turnips,5419,Yield,hg/ha,249535,Fc,267184,Fc,269133,Fc,281193,Fc,287534,Fc,307984,Fc,276689,Fc,281748,Fc,278171,Fc
+10,Australia,426,Carrots and turnips,5510,Production,tonnes,52627,,56269,,59317,,63634,,68922,,78844,,75785,,79453,,82116,
+10,Australia,393,Cauliflowers and broccoli,5312,Area harvested,ha,2592,,2695,,2683,,2809,,2635,,2575,,2521,,2563,,2788,
+10,Australia,393,Cauliflowers and broccoli,5419,Yield,hg/ha,285316,Fc,289588,Fc,275225,Fc,268615,Fc,284175,Fc,304493,Fc,294197,Fc,273422,Fc,336549,Fc
+10,Australia,393,Cauliflowers and broccoli,5510,Production,tonnes,73954,,78044,,73843,,75454,,74880,,78407,,74167,,70078,,93830,
+10,Australia,531,Cherries,5312,Area harvested,ha,1303,,1303,,1402,,1435,,1377,,1476,,1508,,1454,,1442,
+10,Australia,531,Cherries,5419,Yield,hg/ha,59171,Fc,59171,Fc,47568,Fc,56202,Fc,55911,Fc,58367,Fc,41492,Fc,52607,Fc,47725,Fc
+10,Australia,531,Cherries,5510,Production,tonnes,7710,,7710,,6669,,8065,,7699,,8615,,6257,,7649,,6882,
+10,Australia,191,Chick peas,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,191,Chick peas,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,191,Chick peas,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,401,"Chillies and peppers, green",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,401,"Chillies and peppers, green",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,401,"Chillies and peppers, green",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,195,"Cow peas, dry",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,195,"Cow peas, dry",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,195,"Cow peas, dry",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,397,Cucumbers and gherkins,5312,Area harvested,ha,592,,607,,698,,679,,643,,774,,804,,889,,852,
+10,Australia,397,Cucumbers and gherkins,5419,Yield,hg/ha,102449,Fc,108913,Fc,108123,Fc,116568,Fc,128227,Fc,114341,Fc,112090,Fc,117492,Fc,116373,Fc
+10,Australia,397,Cucumbers and gherkins,5510,Production,tonnes,6065,,6611,,7547,,7915,,8245,,8850,,9012,,10445,,9915,
+10,Australia,550,Currants,5312,Area harvested,ha,365,,383,,396,,355,,310,,281,,222,,239,,234,
+10,Australia,550,Currants,5419,Yield,hg/ha,27342,Fc,36501,Fc,33838,Fc,29408,Fc,42968,Fc,43808,Fc,44144,Fc,50084,Fc,40000,Fc
+10,Australia,550,Currants,5510,Production,tonnes,998,,1398,,1340,,1044,,1332,,1231,,980,,1197,,936,
+10,Australia,821,Fibre crops nes,5312,Area harvested,ha,1214,,1214,,1214,,809,,809,,809,,809,,1214,,809,
+10,Australia,821,Fibre crops nes,5419,Yield,hg/ha,6730,Fc,7463,Fc,5914,Fc,7355,Fc,7466,Fc,8999,Fc,6428,Fc,9679,Fc,6415,Fc
+10,Australia,821,Fibre crops nes,5510,Production,tonnes,817,,906,,718,,595,,604,,728,,520,,1175,,519,
+10,Australia,569,Figs,5312,Area harvested,ha,117,,107,,104,,87,,73,,69,,65,,59,,59,
+10,Australia,569,Figs,5419,Yield,hg/ha,59316,Fc,60374,Fc,73654,Fc,76322,Fc,75479,Fc,77246,Fc,85692,Fc,97797,Fc,88136,Fc
+10,Australia,569,Figs,5510,Production,tonnes,694,,646,,766,,664,,551,,533,,557,,577,,520,
+10,Australia,773,Flax fibre and tow,5312,Area harvested,ha,168,,522,,69,,295,,,M,,M,,M,,M,,M
+10,Australia,773,Flax fibre and tow,5419,Yield,hg/ha,8750,Fc,11284,Fc,9710,Fc,9898,Fc,,,,,,,,,,
+10,Australia,773,Flax fibre and tow,5510,Production,tonnes,147,,589,,67,,292,,,M,,M,,M,,M,,M
+10,Australia,512,"Fruit, citrus nes",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,512,"Fruit, citrus nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,512,"Fruit, citrus nes",5510,Production,tonnes,27,,38,,81,,80,,101,,112,,83,,158,,283,
+10,Australia,541,"Fruit, stone nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,541,"Fruit, stone nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,603,"Fruit, tropical fresh nes",5510,Production,tonnes,897,F,1025,F,1245,F,1683,F,1779,F,1902,,1841,,1824,,2428,
+10,Australia,507,Grapefruit (inc. pomelos),5312,Area harvested,ha,486,,486,,481,,498,,475,,480,,495,,514,,551,
+10,Australia,507,Grapefruit (inc. pomelos),5419,Yield,hg/ha,163704,Fc,163704,Fc,197339,Fc,181426,Fc,186632,Fc,193083,Fc,171818,Fc,206381,Fc,185154,Fc
+10,Australia,507,Grapefruit (inc. pomelos),5510,Production,tonnes,7956,,7956,,9492,,9035,,8865,,9268,,8505,,10608,,10202,
+10,Australia,560,Grapes,5312,Area harvested,ha,49288,,49416,,49364,,50144,,50703,,51483,,51488,,51736,,51555,
+10,Australia,560,Grapes,5419,Yield,hg/ha,108541,Fc,129104,Fc,97032,Fc,132678,Fc,136191,Fc,114884,Fc,134934,Fc,123436,Fc,107344,Fc
+10,Australia,560,Grapes,5510,Production,tonnes,534975,,637978,,478990,,665300,,690531,,591459,,694748,,638611,,553411,
+10,Australia,242,"Groundnuts, with shell",5312,Area harvested,ha,17313,,13764,,14547,,18194,,18597,,23353,,28147,,25090,,31823,
+10,Australia,242,"Groundnuts, with shell",5419,Yield,hg/ha,13410,Fc,11059,Fc,11154,Fc,12865,Fc,5658,Fc,11927,Fc,14929,Fc,12270,Fc,5336,Fc
+10,Australia,242,"Groundnuts, with shell",5510,Production,tonnes,23217,,15221,,16226,,23406,,10522,,27854,,42021,,30786,,16980,
+10,Australia,677,Hops,5312,Area harvested,ha,770,,804,,836,,880,,809,,809,,809,,809,,809,
+10,Australia,677,Hops,5419,Yield,hg/ha,21831,Fc,20808,Fc,20431,Fc,11466,Fc,17515,Fc,23226,Fc,16205,Fc,23078,Fc,26848,Fc
+10,Australia,677,Hops,5510,Production,tonnes,1681,,1673,,1708,,1009,,1417,,1879,,1311,,1867,,2172,
+10,Australia,592,Kiwi fruit,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,592,Kiwi fruit,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,592,Kiwi fruit,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,497,Lemons and limes,5312,Area harvested,ha,1627,,1627,,1639,,1660,,1606,,1608,,1600,,1558,,1629,
+10,Australia,497,Lemons and limes,5419,Yield,hg/ha,112120,Fc,112120,Fc,127822,Fc,105693,Fc,115772,Fc,107631,Fc,128988,Fc,148992,Fc,142824,Fc
+10,Australia,497,Lemons and limes,5510,Production,tonnes,18242,,18242,,20950,,17545,,18593,,17307,,20638,,23213,,23266,
+10,Australia,201,Lentils,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,201,Lentils,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,201,Lentils,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,372,Lettuce and chicory,5312,Area harvested,ha,1876,,1942,,1952,,1906,,2014,,2042,,2185,,2187,,2249,
+10,Australia,372,Lettuce and chicory,5419,Yield,hg/ha,113220,Fc,111910,Fc,114467,Fc,119334,Fc,117562,Fc,121028,Fc,114572,Fc,115588,Fc,142935,Fc
+10,Australia,372,Lettuce and chicory,5510,Production,tonnes,21240,,21733,,22344,,22745,,23677,,24714,,25034,,25279,,32146,
+10,Australia,333,Linseed,5312,Area harvested,ha,25144,,39281,,47551,,54166,,9950,,13997,,22046,,28569,,49210,
+10,Australia,333,Linseed,5419,Yield,hg/ha,5087,Fc,6652,Fc,6307,Fc,8741,Fc,6192,Fc,9977,Fc,4831,Fc,6934,Fc,7453,Fc
+10,Australia,333,Linseed,5510,Production,tonnes,12791,,26130,,29990,,47348,,6161,,13965,,10650,,19809,,36678,
+10,Australia,210,Lupins,5312,Area harvested,ha,1497,,1217,,1909,,854,,843,,712,,1291,,4446,,4965,
+10,Australia,210,Lupins,5419,Yield,hg/ha,3881,Fc,3336,Fc,2823,Fc,3536,Fc,4033,Fc,3708,Fc,3501,Fc,4541,Fc,3029,Fc
+10,Australia,210,Lupins,5510,Production,tonnes,581,,406,,539,,302,,340,,264,,452,,2019,,1504,
+10,Australia,56,Maize,5312,Area harvested,ha,74780,,85201,,84776,,86909,,85923,,79600,,81500,,81100,,66516,
+10,Australia,56,Maize,5419,Yield,hg/ha,21213,Fc,21785,Fc,22343,Fc,19646,Fc,20336,Fc,15694,Fc,23347,Fc,22338,Fc,22401,Fc
+10,Australia,56,Maize,5510,Production,tonnes,158630,,185613,,189415,,170745,,174733,,124922,,190278,,181159,,149000,
+10,Australia,446,"Maize, green",5312,Area harvested,ha,900,F,950,F,1000,F,1100,F,1200,F,1300,F,1400,F,1509,,1804,
+10,Australia,446,"Maize, green",5419,Yield,hg/ha,77778,Fc,78947,Fc,80000,Fc,81818,Fc,83333,Fc,88462,Fc,89286,Fc,97184,Fc,85360,Fc
+10,Australia,446,"Maize, green",5510,Production,tonnes,7000,F,7500,F,8000,F,9000,F,10000,F,11500,F,12500,F,14665,,15399,
+10,Australia,571,"Mangoes, mangosteens, guavas",5312,Area harvested,ha,272,,272,,284,,293,,239,,289,,332,,336,,333,
+10,Australia,571,"Mangoes, mangosteens, guavas",5419,Yield,hg/ha,34081,Fc,34081,Fc,29366,Fc,36177,Fc,23975,Fc,34325,Fc,31114,Fc,35833,Fc,32703,Fc
+10,Australia,571,"Mangoes, mangosteens, guavas",5510,Production,tonnes,927,,927,,834,,1060,,573,,992,,1033,,1204,,1089,
+10,Australia,568,"Melons, other (inc.cantaloupes)",5312,Area harvested,ha,1352,F,1352,F,1352,F,1296,F,1296,F,1344,F,1584,F,1680,F,1648,*
+10,Australia,568,"Melons, other (inc.cantaloupes)",5419,Yield,hg/ha,79882,Fc,79882,Fc,83210,Fc,90278,Fc,86806,Fc,87054,Fc,90909,Fc,91071,Fc,90188,Fc
+10,Australia,568,"Melons, other (inc.cantaloupes)",5510,Production,tonnes,10800,F,10800,F,11250,F,11700,F,11250,F,11700,F,14400,F,15300,F,14863,*
+10,Australia,79,Millet,5312,Area harvested,ha,21632,,33585,,32897,,27358,,21765,,25199,,25949,,20805,,28409,
+10,Australia,79,Millet,5419,Yield,hg/ha,10090,Fc,11012,Fc,11507,Fc,9610,Fc,11091,Fc,8629,Fc,12155,Fc,10203,Fc,6715,Fc
+10,Australia,79,Millet,5510,Production,tonnes,21827,,36985,,37856,,26290,,24140,,21745,,31542,,21228,,19078,
+10,Australia,449,Mushrooms and truffles,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,449,Mushrooms and truffles,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,449,Mushrooms and truffles,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,292,Mustard seed,5312,Area harvested,ha,809,,405,,809,,405,,405,,405,,405,,405,,405,
+10,Australia,292,Mustard seed,5419,Yield,hg/ha,4067,Fc,7358,Fc,5834,Fc,4370,Fc,7654,Fc,5086,Fc,5926,Fc,4049,Fc,8765,Fc
+10,Australia,292,Mustard seed,5510,Production,tonnes,329,,298,,472,,177,,310,,206,,240,,164,,355,
+10,Australia,234,Nuts nes,5312,Area harvested,ha,106,,119,,111,,113,,131,,129,,137,,100,,120,
+10,Australia,234,Nuts nes,5419,Yield,hg/ha,6887,Fc,5126,Fc,5766,Fc,4779,Fc,6489,Fc,5736,Fc,5328,Fc,8400,Fc,6000,Fc
+10,Australia,234,Nuts nes,5510,Production,tonnes,73,,61,,64,,54,,85,,74,,73,,84,,72,
+10,Australia,75,Oats,5312,Area harvested,ha,1253152,,1332253,,1372740,,1415258,,1524736,,1723262,,1367773,,1566855,,1374347,
+10,Australia,75,Oats,5419,Yield,hg/ha,7982,Fc,9371,Fc,9019,Fc,8980,Fc,7228,Fc,11277,Fc,5257,Fc,10914,Fc,9070,Fc
+10,Australia,75,Oats,5510,Production,tonnes,1000270,,1248466,,1238042,,1270860,,1102057,,1943328,,719012,,1710072,,1246493,
+10,Australia,260,Olives,5312,Area harvested,ha,1088,,1018,,1045,,1088,,1109,,1108,,862,,1293,,1264,
+10,Australia,260,Olives,5419,Yield,hg/ha,9926,Fc,9411,Fc,10105,Fc,14954,Fc,9540,Fc,15903,Fc,15244,Fc,16930,Fc,17745,Fc
+10,Australia,260,Olives,5510,Production,tonnes,1080,,958,,1056,,1627,,1058,,1762,,1314,,2189,,2243,
+10,Australia,403,"Onions, dry",5312,Area harvested,ha,3809,,3809,,4356,,3732,,3928,,3339,,4132,,3987,,4576,
+10,Australia,403,"Onions, dry",5419,Yield,hg/ha,155576,Fc,155576,Fc,159123,Fc,161385,Fc,180295,Fc,176870,Fc,207698,Fc,149047,Fc,191276,Fc
+10,Australia,403,"Onions, dry",5510,Production,tonnes,59259,,59259,,69314,,60229,,70820,,59057,,85821,,59425,,87528,
+10,Australia,490,Oranges,5312,Area harvested,ha,15996,,15996,,16503,,16983,,17439,,17828,,17828,,18371,,19464,
+10,Australia,490,Oranges,5419,Yield,hg/ha,111173,Fc,111173,Fc,122786,Fc,111985,Fc,135284,Fc,111583,Fc,130388,Fc,116689,Fc,135555,Fc
+10,Australia,490,Oranges,5510,Production,tonnes,177832,,177832,,202634,,190184,,235922,,198931,,232455,,214370,,263845,
+10,Australia,600,Papayas,5312,Area harvested,ha,403,,403,,426,,451,,456,,488,,482,,457,,378,
+10,Australia,600,Papayas,5419,Yield,hg/ha,135087,Fc,135087,Fc,148521,Fc,133370,Fc,146754,Fc,107643,Fc,166763,Fc,135733,Fc,131164,Fc
+10,Australia,600,Papayas,5510,Production,tonnes,5444,,5444,,6327,,6015,,6692,,5253,,8038,,6203,,4958,
+10,Australia,534,Peaches and nectarines,5312,Area harvested,ha,6448,,6448,,8295,,9313,,9644,,10403,,10432,,10403,,10017,
+10,Australia,534,Peaches and nectarines,5419,Yield,hg/ha,82150,Fc,82150,Fc,100946,Fc,90675,Fc,94922,Fc,102439,Fc,110875,Fc,119431,Fc,131421,Fc
+10,Australia,534,Peaches and nectarines,5510,Production,tonnes,52970,,52970,,83735,,84446,,91543,,106567,,115665,,124244,,131644,
+10,Australia,521,Pears,5312,Area harvested,ha,7197,,7469,,8093,,8209,,7874,,8000,,7948,,8272,,8345,
+10,Australia,521,Pears,5419,Yield,hg/ha,152027,Fc,179468,Fc,142930,Fc,171981,Fc,153473,Fc,190988,Fc,168396,Fc,181385,Fc,128285,Fc
+10,Australia,521,Pears,5510,Production,tonnes,109414,,134045,,115673,,141179,,120845,,152790,,133841,,150042,,107054,
+10,Australia,187,"Peas, dry",5312,Area harvested,ha,23066,,22662,,19425,,19020,,21448,,23361,,20638,,23142,,31326,
+10,Australia,187,"Peas, dry",5419,Yield,hg/ha,9185,Fc,9827,Fc,10770,Fc,10917,Fc,6330,Fc,8163,Fc,4180,Fc,10390,Fc,8475,Fc
+10,Australia,187,"Peas, dry",5510,Production,tonnes,21187,,22270,,20920,,20764,,13576,,19070,,8626,,24044,,26550,
+10,Australia,417,"Peas, green",5312,Area harvested,ha,25234,,23729,,22717,,23450,,27088,,26694,,23240,,24672,,24959,
+10,Australia,417,"Peas, green",5419,Yield,hg/ha,33653,Fc,35305,Fc,34388,Fc,43590,Fc,38508,Fc,45745,Fc,40306,Fc,48573,Fc,56302,Fc
+10,Australia,417,"Peas, green",5510,Production,tonnes,84921,,83776,,78119,,102218,,104310,,122111,,93671,,119840,,140523,
+10,Australia,587,Persimmons,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,587,Persimmons,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,587,Persimmons,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,574,Pineapples,5312,Area harvested,ha,2948,,2948,,2905,,3042,,3151,,3474,,3884,,4195,,4327,
+10,Australia,574,Pineapples,5419,Yield,hg/ha,253005,Fc,253005,Fc,270575,Fc,278376,Fc,263773,Fc,270009,Fc,297173,Fc,308987,Fc,280166,Fc
+10,Australia,574,Pineapples,5510,Production,tonnes,74586,,74586,,78602,,84682,,83115,,93801,,115422,,129620,,121228,
+10,Australia,223,Pistachios,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,223,Pistachios,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,223,Pistachios,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,536,Plums and sloes,5312,Area harvested,ha,3328,,3328,,3380,,3448,,3526,,3408,,3413,,3374,,3295,
+10,Australia,536,Plums and sloes,5419,Yield,hg/ha,66319,Fc,66319,Fc,67707,Fc,72369,Fc,70116,Fc,74243,Fc,64565,Fc,84970,Fc,56033,Fc
+10,Australia,536,Plums and sloes,5510,Production,tonnes,22071,*,22071,*,22885,*,24953,*,24723,*,25302,*,22036,*,28669,*,18463,
+10,Australia,116,Potatoes,5312,Area harvested,ha,37152,,38219,,46029,,41272,,35579,,38975,,40196,,42763,,45906,
+10,Australia,116,Potatoes,5419,Yield,hg/ha,123285,Fc,139832,Fc,147145,Fc,138363,Fc,145078,Fc,166577,Fc,162525,Fc,156368,Fc,176729,Fc
+10,Australia,116,Potatoes,5510,Production,tonnes,458028,,534423,,677295,,571053,,516173,,649232,,653287,,668675,,811294,
+10,Australia,211,Pulses nes,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,211,Pulses nes,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,394,"Pumpkins, squash and gourds",5312,Area harvested,ha,4796,F,5014,F,5450,F,5123,F,5450,F,7000,F,7800,F,8374,,6618,
+10,Australia,394,"Pumpkins, squash and gourds",5419,Yield,hg/ha,91743,Fc,91743,Fc,91743,Fc,91743,Fc,91743,Fc,85000,Fc,84615,Fc,79749,Fc,91513,Fc
+10,Australia,394,"Pumpkins, squash and gourds",5510,Production,tonnes,44000,F,46000,F,50000,F,47000,F,50000,F,59500,F,66000,F,66782,,60563,
+10,Australia,523,Quinces,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,523,Quinces,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,523,Quinces,5510,Production,tonnes,1047,,1284,,865,,1152,,872,,914,,865,,634,,596,
+10,Australia,270,Rapeseed,5312,Area harvested,ha,,,,,,,,,,,,,,,1416,,4856,
+10,Australia,270,Rapeseed,5419,Yield,hg/ha,,,,,,,,,,,,,,,3588,Fc,9205,Fc
+10,Australia,270,Rapeseed,5510,Production,tonnes,,,,,,,,,,,,,,,508,,4470,
+10,Australia,547,Raspberries,5312,Area harvested,ha,395,,395,,365,,367,,338,,317,,286,,229,,240,
+10,Australia,547,Raspberries,5419,Yield,hg/ha,59772,Fc,59772,Fc,47507,Fc,52289,Fc,50178,Fc,56215,Fc,57378,Fc,57336,Fc,54625,Fc
+10,Australia,547,Raspberries,5510,Production,tonnes,2361,,2361,,1734,,1919,,1696,,1782,,1641,,1313,,1311,
+10,Australia,27,"Rice, paddy",5312,Area harvested,ha,20000,,20309,,22229,,24038,,24935,,26061,,29835,,30738,,33696,
+10,Australia,27,"Rice, paddy",5419,Yield,hg/ha,59000,Fc,68443,Fc,62981,Fc,60737,Fc,63365,Fc,71755,Fc,74074,Fc,74175,Fc,79238,Fc
+10,Australia,27,"Rice, paddy",5510,Production,tonnes,118000,,139000,,140000,,146000,,158000,,187000,,221000,,228000,,267000,
+10,Australia,30,"Rice, paddy (rice milled equivalent)",5510,Production,tonnes,78706,Fc,92713,Fc,93380,Fc,97382,Fc,105386,Fc,124729,Fc,147407,Fc,152076,Fc,178089,Fc
+10,Australia,71,Rye,5312,Area harvested,ha,25375,,23493,,23353,,29047,,26227,,35489,,34553,,39254,,34244,
+10,Australia,71,Rye,5419,Yield,hg/ha,4290,Fc,4136,Fc,4125,Fc,4816,Fc,4068,Fc,4448,Fc,2993,Fc,5139,Fc,3314,Fc
+10,Australia,71,Rye,5510,Production,tonnes,10887,,9716,,9634,,13989,,10669,,15785,,10342,,20173,,11349,
+10,Australia,280,Safflower seed,5312,Area harvested,ha,3623,,2304,,7842,,19226,,24393,,38293,,42337,,18767,,10825,
+10,Australia,280,Safflower seed,5419,Yield,hg/ha,4306,Fc,7088,Fc,7008,Fc,6577,Fc,4090,Fc,6485,Fc,3762,Fc,5510,Fc,3854,Fc
+10,Australia,280,Safflower seed,5510,Production,tonnes,1560,,1633,,5496,,12644,,9977,,24834,,15927,,10340,,4172,
+10,Australia,328,Seed cotton,5312,Area harvested,ha,15000,,11700,,15300,,15600,,15300,,22200,,21500,,31100,,32500,
+10,Australia,328,Seed cotton,5419,Yield,hg/ha,4733,Fc,5128,Fc,3203,Fc,4423,Fc,16928,Fc,23829,Fc,21628,Fc,27749,Fc,27354,Fc
+10,Australia,328,Seed cotton,5510,Production,tonnes,7100,,6000,,4900,,6900,,25900,,52900,,46500,,86300,,88900,
+10,Australia,83,Sorghum,5312,Area harvested,ha,103238,,146764,,158365,,147994,,139913,,175403,,203296,,186900,,209700,
+10,Australia,83,Sorghum,5419,Yield,hg/ha,15807,Fc,17358,Fc,17618,Fc,14507,Fc,13935,Fc,11092,Fc,15680,Fc,15409,Fc,14042,Fc
+10,Australia,83,Sorghum,5510,Production,tonnes,163187,,254759,,279008,,214699,,194968,,194564,,318769,,287994,,294466,
+10,Australia,236,Soybeans,5312,Area harvested,ha,300,F,336,,1002,,1673,,1837,,1996,,1168,,1619,,2093,
+10,Australia,236,Soybeans,5419,Yield,hg/ha,6667,Fc,7738,Fc,5978,Fc,4471,Fc,6053,Fc,3858,Fc,6635,Fc,5479,Fc,8313,Fc
+10,Australia,236,Soybeans,5510,Production,tonnes,200,F,260,,599,,748,,1112,,770,,775,,887,,1740,
+10,Australia,373,Spinach,5312,Area harvested,ha,98,,108,,131,,146,,166,,183,,187,,170,,187,
+10,Australia,373,Spinach,5419,Yield,hg/ha,170306,Fc,175833,Fc,146870,Fc,150068,Fc,156867,Fc,164208,Fc,162353,Fc,160294,Fc,146471,Fc
+10,Australia,373,Spinach,5510,Production,tonnes,1669,,1899,,1924,,2191,,2604,,3005,,3036,,2725,,2739,
+10,Australia,544,Strawberries,5312,Area harvested,ha,341,,341,,402,,391,,390,,376,,373,,391,,432,
+10,Australia,544,Strawberries,5419,Yield,hg/ha,42522,Fc,42522,Fc,45448,Fc,45985,Fc,51872,Fc,48271,Fc,60831,Fc,64783,Fc,79907,Fc
+10,Australia,544,Strawberries,5510,Production,tonnes,1450,,1450,,1827,,1798,,2023,,1815,,2269,,2533,,3452,
+10,Australia,156,Sugar cane,5312,Area harvested,ha,156521,,162514,,168981,,190355,,203635,,225407,,223829,,230052,,212786,
+10,Australia,156,Sugar cane,5419,Yield,hg/ha,621661,Fc,796258,Fc,728636,Fc,804411,Fc,706275,Fc,752092,Fc,760636,Fc,813221,Fc,741795,Fc
+10,Australia,156,Sugar cane,5510,Production,tonnes,9730296,,12940301,,12312569,,15312357,,14382227,,16952688,,17025232,,18708304,,15784354,
+10,Australia,267,Sunflower seed,5312,Area harvested,ha,2755,,1812,,3937,,3750,,3138,,5224,,3906,,6046,,13642,
+10,Australia,267,Sunflower seed,5419,Yield,hg/ha,7318,Fc,6661,Fc,6774,Fc,5853,Fc,6354,Fc,6526,Fc,4946,Fc,5281,Fc,4580,Fc
+10,Australia,267,Sunflower seed,5510,Production,tonnes,2016,,1207,,2667,,2195,,1994,,3409,,1932,,3193,,6248,
+10,Australia,122,Sweet potatoes,5312,Area harvested,ha,192,,190,,200,,178,,202,,166,,286,,249,,245,
+10,Australia,122,Sweet potatoes,5419,Yield,hg/ha,77344,Fc,92263,Fc,85700,Fc,93933,Fc,90693,Fc,86687,Fc,63951,Fc,60080,Fc,59429,Fc
+10,Australia,122,Sweet potatoes,5510,Production,tonnes,1485,,1753,,1714,,1672,,1832,,1439,,1829,,1496,,1456,
+10,Australia,495,"Tangerines, mandarins, clementines, satsumas",5312,Area harvested,ha,1214,,1214,,1301,,1342,,1482,,1592,,1738,,1896,,2110,
+10,Australia,495,"Tangerines, mandarins, clementines, satsumas",5419,Yield,hg/ha,91137,Fc,91137,Fc,98232,Fc,84680,Fc,94710,Fc,70942,Fc,88349,Fc,99320,Fc,86322,Fc
+10,Australia,495,"Tangerines, mandarins, clementines, satsumas",5510,Production,tonnes,11064,,11064,,12780,,11364,,14036,,11294,,15355,,18831,,18214,
+10,Australia,826,"Tobacco, unmanufactured",5312,Area harvested,ha,11822,,10776,,11890,,11746,,10647,,9503,,9058,,9295,,10426,
+10,Australia,826,"Tobacco, unmanufactured",5419,Yield,hg/ha,12718,Fc,10549,Fc,11496,Fc,14720,Fc,11875,Fc,14496,Fc,15510,Fc,13390,Fc,16454,Fc
+10,Australia,826,"Tobacco, unmanufactured",5510,Production,tonnes,15035,,11368,,13669,,17290,,12643,,13776,,14049,,12446,,17155,
+10,Australia,388,Tomatoes,5312,Area harvested,ha,7003,,7003,,6680,,6619,,6602,,6760,,7200,,6987,,7074,
+10,Australia,388,Tomatoes,5419,Yield,hg/ha,203614,Fc,203614,Fc,196280,Fc,208483,Fc,226531,Fc,240044,Fc,244085,Fc,222943,Fc,221648,Fc
+10,Australia,388,Tomatoes,5510,Production,tonnes,142591,,142591,,131115,,137995,,149556,,162270,,175741,,155770,,156794,
+10,Australia,97,Triticale,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+10,Australia,97,Triticale,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,97,Triticale,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+10,Australia,463,"Vegetables, fresh nes",5312,Area harvested,ha,2483,,2167,,2160,,2113,,2462,,2531,,2549,,2585,,2544,
+10,Australia,463,"Vegetables, fresh nes",5419,Yield,hg/ha,206408,Fc,227536,Fc,229542,Fc,245400,Fc,195573,Fc,240494,Fc,227509,Fc,230344,Fc,233888,Fc
+10,Australia,463,"Vegetables, fresh nes",5510,Production,tonnes,51251,,49307,,49581,,51853,,48150,,60869,,57992,,59544,,59501,
+10,Australia,205,Vetches,5312,Area harvested,ha,405,,405,,405,,405,,405,,405,,405,,405,,809,
+10,Australia,205,Vetches,5419,Yield,hg/ha,6716,Fc,6716,Fc,7383,Fc,1333,Fc,2691,Fc,3358,Fc,5383,Fc,4716,Fc,1014,Fc
+10,Australia,205,Vetches,5510,Production,tonnes,272,,272,,299,,54,,109,,136,,218,,191,,82,
+10,Australia,222,"Walnuts, with shell",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+10,Australia,222,"Walnuts, with shell",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+10,Australia,222,"Walnuts, with shell",5510,Production,tonnes,117,,118,,112,,120,,88,,107,,75,,112,,122,
+10,Australia,567,Watermelons,5312,Area harvested,ha,1352,F,1352,F,1352,F,1404,F,1404,F,1456,F,1716,F,1820,F,1786,*
+10,Australia,567,Watermelons,5419,Yield,hg/ha,97633,Fc,97633,Fc,101701,Fc,101852,Fc,97934,Fc,98214,Fc,102564,Fc,102747,Fc,101708,Fc
+10,Australia,567,Watermelons,5510,Production,tonnes,13200,F,13200,F,13750,F,14300,F,13750,F,14300,F,17600,F,18700,F,18165,*
+10,Australia,15,Wheat,5312,Area harvested,ha,5958110,,6664679,,6666676,,7251495,,7087977,,8426760,,9081640,,10845345,,9485958,
+10,Australia,15,Wheat,5419,Yield,hg/ha,11291,Fc,12533,Fc,13387,Fc,13841,Fc,9970,Fc,15070,Fc,8310,Fc,13650,Fc,11118,Fc
+10,Australia,15,Wheat,5510,Production,tonnes,6727192,,8352912,,8924460,,10036954,,7067060,,12699257,,7546691,,14804143,,10546200,
+10,Australia,1717,"Cereals, Total",5312,Area harvested,ha,8441623,A,9154626,A,9191184,A,9822032,A,9846764,A,11504354,A,11884253,A,14121516,A,12781700,A
+10,Australia,1717,"Cereals, Total",5419,Yield,hg/ha,10839,Fc,12173,Fc,12852,Fc,13237,Fc,9835,Fc,14416,Fc,8308,Fc,13387,Fc,11149,Fc
+10,Australia,1717,"Cereals, Total",5510,Production,tonnes,9149882,A,11143648,A,11812267,A,13001568,A,9684056,A,16585035,A,9873734,A,18905065,A,14250318,A
+10,Australia,1804,"Citrus Fruit, Total",5312,Area harvested,ha,19323,A,19323,A,19924,A,20483,A,21002,A,21508,A,21661,A,22339,A,23754,A
+10,Australia,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,111329,Fc,111335,Fc,123438,Fc,111413,Fc,132138,Fc,110151,Fc,127896,Fc,119602,Fc,132950,Fc
+10,Australia,1804,"Citrus Fruit, Total",5510,Production,tonnes,215121,A,215132,A,245937,A,228208,A,277517,A,236912,A,277036,A,267180,A,315810,A
+10,Australia,1753,Fibre Crops Primary,5312,Area harvested,ha,16382,A,13436,A,16583,A,16704,A,16109,A,23009,A,22309,A,32314,A,33309,A
+10,Australia,1753,Fibre Crops Primary,5419,Yield,hg/ha,588,Fc,1113,Fc,473,Fc,531,Fc,375,Fc,316,Fc,233,Fc,364,Fc,156,Fc
+10,Australia,1753,Fibre Crops Primary,5510,Production,tonnes,964,A,1495,A,785,A,887,A,604,A,728,A,520,A,1175,A,519,A
+10,Australia,1738,Fruit Primary,5312,Area harvested,ha,135451,A,135872,A,140722,A,143602,A,144261,A,146547,A,147320,A,148497,A,149893,A
+10,Australia,1738,Fruit Primary,5419,Yield,hg/ha,111938,Fc,123311,Fc,112848,Fc,126542,Fc,129521,Fc,122293,Fc,133210,Fc,130263,Fc,126482,Fc
+10,Australia,1738,Fruit Primary,5510,Production,tonnes,1516208,A,1675452,A,1588019,A,1817168,A,1868476,A,1792164,A,1962457,A,1934370,A,1895876,A
+10,Australia,1731,Oilcrops,5312,Area harvested,ha,66032,A,70620,A,92033,A,114102,A,74729,A,106576,A,120371,A,114305,A,146618,A
+10,Australia,1731,Oilcrops,5419,Yield,hg/ha,7314,Fc,7322,Fc,6672,Fc,8330,Fc,7632,Fc,11794,Fc,9916,Fc,13488,Fc,11035,Fc
+10,Australia,1731,Oilcrops,5510,Production,tonnes,48293,A,51707,A,61406,A,95045,A,57034,A,125700,A,119359,A,154176,A,161786,A
+10,Australia,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,64944,A,69602,A,90988,A,113014,A,73620,A,105468,A,119509,A,113012,A,145354,A
+10,Australia,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,3301,Fc,3757,Fc,3528,Fc,4480,Fc,3326,Fc,5154,Fc,4126,Fc,5400,Fc,4675,Fc
+10,Australia,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,21441,A,26148,A,32097,A,50631,A,24482,A,54355,A,49311,A,61022,A,67951,A
+10,Australia,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,66032,A,70620,A,92033,A,114102,A,74729,A,106576,A,120371,A,114305,A,146618,A
+10,Australia,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,2108,Fc,2230,Fc,2106,Fc,2644,Fc,1710,Fc,2746,Fc,2318,Fc,2685,Fc,2288,Fc
+10,Australia,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,13922,A,15748,A,19385,A,30171,A,12778,A,29266,A,27903,A,30689,A,33547,A
+10,Australia,1726,"Pulses, Total",5312,Area harvested,ha,26177,A,25498,A,24167,A,21695,A,24112,A,26707,A,24964,A,32248,A,42568,A
+10,Australia,1726,"Pulses, Total",5419,Yield,hg/ha,8650,Fc,9543,Fc,9583,Fc,10151,Fc,6012,Fc,7743,Fc,4362,Fc,8435,Fc,7226,Fc
+10,Australia,1726,"Pulses, Total",5510,Production,tonnes,22644,A,24332,A,23159,A,22023,A,14497,A,20678,A,10890,A,27200,A,30761,A
+10,Australia,1720,"Roots and Tubers, Total",5312,Area harvested,ha,37344,A,38409,A,46229,A,41450,A,35781,A,39141,A,40482,A,43012,A,46151,A
+10,Australia,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,123049,Fc,139596,Fc,146879,Fc,138172,Fc,144771,Fc,166238,Fc,161829,Fc,155810,Fc,176107,Fc
+10,Australia,1720,"Roots and Tubers, Total",5510,Production,tonnes,459513,A,536176,A,679009,A,572725,A,518005,A,650671,A,655116,A,670171,A,812750,A
+10,Australia,1723,Sugar Crops Primary,5312,Area harvested,ha,156521,A,162514,A,168981,A,190355,A,203635,A,225407,A,223829,A,230052,A,212786,A
+10,Australia,1723,Sugar Crops Primary,5419,Yield,hg/ha,621661,Fc,796258,Fc,728636,Fc,804411,Fc,706275,Fc,752092,Fc,760636,Fc,813221,Fc,741795,Fc
+10,Australia,1723,Sugar Crops Primary,5510,Production,tonnes,9730296,A,12940301,A,12312569,A,15312357,A,14382227,A,16952688,A,17025232,A,18708304,A,15784354,A
+10,Australia,1729,"Treenuts, Total",5312,Area harvested,ha,106,A,119,A,111,A,113,A,131,A,129,A,137,A,100,A,120,A
+10,Australia,1729,"Treenuts, Total",5419,Yield,hg/ha,17925,Fc,15042,Fc,15856,Fc,15398,Fc,13206,Fc,14031,Fc,10803,Fc,19600,Fc,16167,Fc
+10,Australia,1729,"Treenuts, Total",5510,Production,tonnes,190,A,179,A,176,A,174,A,173,A,181,A,148,A,196,A,194,A
+10,Australia,1735,Vegetables Primary,5312,Area harvested,ha,63571,A,63397,A,65291,A,60752,A,65597,A,67289,A,66450,A,69011,A,68949,A
+10,Australia,1735,Vegetables Primary,5419,Yield,hg/ha,100846,Fc,103588,Fc,101085,Fc,112502,Fc,109515,Fc,117385,Fc,118632,Fc,113410,Fc,124171,Fc
+10,Australia,1735,Vegetables Primary,5510,Production,tonnes,641089,A,656717,A,659995,A,683471,A,718383,A,789875,A,788312,A,782656,A,856146,A
+47,Cook Islands,572,Avocados,5312,Area harvested,ha,50,F,50,F,60,F,70,F,70,F,70,F,70,F,70,F,70,F
+47,Cook Islands,572,Avocados,5419,Yield,hg/ha,90000,Fc,90000,Fc,83333,Fc,75714,Fc,78571,Fc,78571,Fc,85714,Fc,85714,Fc,85714,Fc
+47,Cook Islands,572,Avocados,5510,Production,tonnes,450,F,450,F,500,F,530,F,550,F,550,F,600,F,600,F,600,F
+47,Cook Islands,486,Bananas,5312,Area harvested,ha,100,F,100,F,100,F,130,F,150,F,124,*,150,F,160,F,200,F
+47,Cook Islands,486,Bananas,5419,Yield,hg/ha,32000,Fc,33000,Fc,33000,Fc,33077,Fc,30000,Fc,29839,Fc,36667,Fc,22500,Fc,75000,Fc
+47,Cook Islands,486,Bananas,5510,Production,tonnes,320,F,330,F,330,F,430,F,450,F,370,F,550,F,360,F,1500,F
+47,Cook Islands,125,Cassava,5312,Area harvested,ha,132,,130,F,128,F,125,F,123,F,146,,142,,115,F,146,
+47,Cook Islands,125,Cassava,5419,Yield,hg/ha,196970,Fc,200000,Fc,203125,Fc,200000,Fc,203252,Fc,191781,Fc,197183,Fc,200000,Fc,239726,Fc
+47,Cook Islands,125,Cassava,5510,Production,tonnes,2600,F,2600,F,2600,F,2500,F,2500,F,2800,F,2800,F,2300,F,3500,F
+47,Cook Islands,401,"Chillies and peppers, green",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+47,Cook Islands,249,Coconuts,5312,Area harvested,ha,11400,F,11432,,11432,F,11432,F,11432,F,11432,,6070,,11000,F,11432,
+47,Cook Islands,249,Coconuts,5419,Yield,hg/ha,10526,Fc,10497,Fc,10934,Fc,11197,Fc,12246,Fc,12246,Fc,18451,Fc,17727,Fc,12246,Fc
+47,Cook Islands,249,Coconuts,5510,Production,tonnes,12000,F,12000,F,12500,F,12800,F,14000,F,14000,F,11200,F,19500,F,14000,F
+47,Cook Islands,656,"Coffee, green",5312,Area harvested,ha,,,,,,,57,,81,,101,,40,,100,F,101,
+47,Cook Islands,656,"Coffee, green",5419,Yield,hg/ha,,,,,,,1930,Fc,1235,Fc,1089,Fc,3000,Fc,1000,Fc,990,Fc
+47,Cook Islands,656,"Coffee, green",5510,Production,tonnes,3,,5,F,7,F,11,,10,F,11,F,12,F,10,F,10,F
+47,Cook Islands,619,"Fruit, fresh nes",5312,Area harvested,ha,118,F,119,F,120,F,121,F,122,F,123,F,124,F,250,F,300,F
+47,Cook Islands,619,"Fruit, fresh nes",5419,Yield,hg/ha,15254,Fc,15546,Fc,15833,Fc,16116,Fc,16393,Fc,16667,Fc,16935,Fc,18000,Fc,20000,Fc
+47,Cook Islands,619,"Fruit, fresh nes",5510,Production,tonnes,180,F,185,F,190,F,195,F,200,F,205,F,210,F,450,F,600,F
+47,Cook Islands,507,Grapefruit (inc. pomelos),5312,Area harvested,ha,15,F,15,F,15,F,15,,16,,20,F,20,F,20,F,20,F
+47,Cook Islands,507,Grapefruit (inc. pomelos),5419,Yield,hg/ha,133333,Fc,266667,Fc,293333,Fc,266667,Fc,250000,Fc,250000,Fc,275000,Fc,300000,Fc,325000,Fc
+47,Cook Islands,507,Grapefruit (inc. pomelos),5510,Production,tonnes,200,F,400,F,440,,400,F,400,F,500,F,550,F,600,F,650,F
+47,Cook Islands,497,Lemons and limes,5312,Area harvested,ha,10,F,10,F,10,F,13,,13,,13,,13,,13,F,13,F
+47,Cook Islands,497,Lemons and limes,5419,Yield,hg/ha,200000,Fc,178000,Fc,212000,Fc,220000,Fc,223077,Fc,223077,Fc,230769,Fc,230769,Fc,230769,Fc
+47,Cook Islands,497,Lemons and limes,5510,Production,tonnes,200,F,178,F,212,F,286,F,290,F,290,F,300,F,300,F,300,F
+47,Cook Islands,571,"Mangoes, mangosteens, guavas",5312,Area harvested,ha,48,F,48,F,50,F,52,F,55,F,55,F,57,F,58,F,58,F
+47,Cook Islands,571,"Mangoes, mangosteens, guavas",5419,Yield,hg/ha,333333,Fc,333333,Fc,330000,Fc,326923,Fc,318182,Fc,318182,Fc,315789,Fc,310345,Fc,310345,Fc
+47,Cook Islands,571,"Mangoes, mangosteens, guavas",5510,Production,tonnes,1600,F,1600,F,1650,F,1700,F,1750,F,1750,F,1800,F,1800,F,1800,F
+47,Cook Islands,490,Oranges,5312,Area harvested,ha,350,F,350,F,350,F,344,,347,,347,F,347,F,347,F,347,F
+47,Cook Islands,490,Oranges,5419,Yield,hg/ha,105057,Fc,85714,Fc,91429,Fc,95930,Fc,100865,Fc,152738,Fc,129683,Fc,86455,Fc,170029,Fc
+47,Cook Islands,490,Oranges,5510,Production,tonnes,3677,,3000,F,3200,F,3300,F,3500,F,5300,F,4500,F,3000,F,5900,F
+47,Cook Islands,600,Papayas,5312,Area harvested,ha,1,F,1,F,1,F,1,F,1,F,1,F,1,F,1,F,2,F
+47,Cook Islands,600,Papayas,5419,Yield,hg/ha,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,150000,Fc
+47,Cook Islands,600,Papayas,5510,Production,tonnes,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F,30,F
+47,Cook Islands,574,Pineapples,5312,Area harvested,ha,100,F,100,F,100,F,108,,117,,101,,152,,150,F,101,
+47,Cook Islands,574,Pineapples,5419,Yield,hg/ha,130000,Fc,140000,Fc,145000,Fc,134259,Fc,128205,Fc,128713,Fc,144737,Fc,82200,Fc,164455,Fc
+47,Cook Islands,574,Pineapples,5510,Production,tonnes,1300,F,1400,F,1450,F,1450,F,1500,F,1300,F,2200,F,1233,*,1661,*
+47,Cook Islands,149,Roots and tubers nes,5312,Area harvested,ha,210,F,210,F,220,F,230,F,230,F,243,*,174,*,174,*,174,*
+47,Cook Islands,149,Roots and tubers nes,5419,Yield,hg/ha,200000,Fc,204762,Fc,202273,Fc,200000,Fc,204348,Fc,201646,Fc,201149,Fc,201149,Fc,201149,Fc
+47,Cook Islands,149,Roots and tubers nes,5510,Production,tonnes,4200,F,4300,F,4450,F,4600,F,4700,F,4900,F,3500,F,3500,F,3500,F
+47,Cook Islands,122,Sweet potatoes,5312,Area harvested,ha,81,,78,F,76,F,75,F,73,F,121,*,121,,68,F,87,
+47,Cook Islands,122,Sweet potatoes,5419,Yield,hg/ha,246914,Fc,243590,Fc,236842,Fc,240000,Fc,239726,Fc,140496,Fc,136364,Fc,235294,Fc,178161,Fc
+47,Cook Islands,122,Sweet potatoes,5510,Production,tonnes,2000,F,1900,F,1800,F,1800,F,1750,F,1700,F,1650,F,1600,F,1550,F
+47,Cook Islands,495,"Tangerines, mandarins, clementines, satsumas",5312,Area harvested,ha,80,F,80,F,90,F,102,,109,,109,F,109,F,109,F,109,F
+47,Cook Islands,495,"Tangerines, mandarins, clementines, satsumas",5419,Yield,hg/ha,187500,Fc,187500,Fc,200000,Fc,215686,Fc,211009,Fc,220183,Fc,229358,Fc,238532,Fc,247706,Fc
+47,Cook Islands,495,"Tangerines, mandarins, clementines, satsumas",5510,Production,tonnes,1500,F,1500,F,1800,,2200,,2300,F,2400,F,2500,F,2600,F,2700,F
+47,Cook Islands,388,Tomatoes,5312,Area harvested,ha,160,F,160,F,160,F,162,,162,,81,,81,,81,,18,F
+47,Cook Islands,388,Tomatoes,5419,Yield,hg/ha,53750,Fc,43750,Fc,68750,Fc,38889,Fc,61728,Fc,80247,Fc,45679,Fc,56173,Fc,113889,Fc
+47,Cook Islands,388,Tomatoes,5510,Production,tonnes,860,F,700,F,1100,F,630,F,1000,F,650,F,370,F,455,F,205,F
+47,Cook Islands,692,Vanilla,5312,Area harvested,ha,3,F,3,F,3,F,3,F,3,F,3,F,3,F,3,F,3,F
+47,Cook Islands,692,Vanilla,5419,Yield,hg/ha,6667,Fc,6667,Fc,6667,Fc,6667,Fc,6667,Fc,6667,Fc,6667,Fc,6667,Fc,6667,Fc
+47,Cook Islands,692,Vanilla,5510,Production,tonnes,2,F,2,F,2,F,2,F,2,F,2,F,2,F,2,F,2,F
+47,Cook Islands,463,"Vegetables, fresh nes",5312,Area harvested,ha,25,F,25,F,26,F,27,F,28,F,30,F,30,F,30,F,30,F
+47,Cook Islands,463,"Vegetables, fresh nes",5419,Yield,hg/ha,236000,Fc,240000,Fc,230769,Fc,225926,Fc,221429,Fc,210000,Fc,213333,Fc,216667,Fc,223333,Fc
+47,Cook Islands,463,"Vegetables, fresh nes",5510,Production,tonnes,590,F,600,F,600,F,610,F,620,F,630,F,640,F,650,F,670,F
+47,Cook Islands,567,Watermelons,5312,Area harvested,ha,15,F,16,F,17,F,18,F,19,F,20,F,21,F,22,F,23,F
+47,Cook Islands,567,Watermelons,5419,Yield,hg/ha,13333,Fc,14375,Fc,14706,Fc,15556,Fc,15789,Fc,16500,Fc,16667,Fc,17273,Fc,17391,Fc
+47,Cook Islands,567,Watermelons,5510,Production,tonnes,20,F,23,F,25,F,28,F,30,F,33,F,35,F,38,F,40,F
+47,Cook Islands,1804,"Citrus Fruit, Total",5312,Area harvested,ha,455,A,455,A,465,A,474,A,485,A,489,A,489,A,489,A,489,A
+47,Cook Islands,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,122571,Fc,111604,Fc,121548,Fc,130506,Fc,133814,Fc,173620,Fc,160532,Fc,132924,Fc,195297,Fc
+47,Cook Islands,1804,"Citrus Fruit, Total",5510,Production,tonnes,5577,A,5078,A,5652,A,6186,A,6490,A,8490,A,7850,A,6500,A,9550,A
+47,Cook Islands,1738,Fruit Primary,5312,Area harvested,ha,887,A,889,A,913,A,974,A,1019,A,983,A,1064,A,1200,A,1243,A
+47,Cook Islands,1738,Fruit Primary,5419,Yield,hg/ha,106731,Fc,102205,Fc,107525,Fc,108203,Fc,107851,Fc,129379,Fc,124671,Fc,91675,Fc,126959,Fc
+47,Cook Islands,1738,Fruit Primary,5510,Production,tonnes,9467,A,9086,A,9817,A,10539,A,10990,A,12718,A,13265,A,11001,A,15781,A
+47,Cook Islands,1731,Oilcrops,5312,Area harvested,ha,11400,A,11432,A,11432,A,11432,A,11432,A,11432,A,6070,A,11000,A,11432,A
+47,Cook Islands,1731,Oilcrops,5419,Yield,hg/ha,10526,Fc,10497,Fc,10934,Fc,11197,Fc,12246,Fc,12246,Fc,18451,Fc,17727,Fc,12246,Fc
+47,Cook Islands,1731,Oilcrops,5510,Production,tonnes,12000,A,12000,A,12500,A,12800,A,14000,A,14000,A,11200,A,19500,A,14000,A
+47,Cook Islands,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,11400,A,11432,A,11432,A,11432,A,11432,A,11432,A,6070,A,11000,A,11432,A
+47,Cook Islands,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,842,Fc,840,Fc,875,Fc,896,Fc,980,Fc,980,Fc,1476,Fc,1418,Fc,980,Fc
+47,Cook Islands,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,960,A,960,A,1000,A,1024,A,1120,A,1120,A,896,A,1560,A,1120,A
+47,Cook Islands,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,11400,A,11432,A,11432,A,11432,A,11432,A,11432,A,6070,A,11000,A,11432,A
+47,Cook Islands,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,1368,Fc,1365,Fc,1421,Fc,1456,Fc,1592,Fc,1592,Fc,2399,Fc,2305,Fc,1592,Fc
+47,Cook Islands,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,1560,A,1560,A,1625,A,1664,A,1820,A,1820,A,1456,A,2535,A,1820,A
+47,Cook Islands,1720,"Roots and Tubers, Total",5312,Area harvested,ha,423,A,418,A,424,A,430,A,426,A,510,A,437,A,357,A,407,A
+47,Cook Islands,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,208038,Fc,210526,Fc,208726,Fc,206977,Fc,210094,Fc,184314,Fc,181922,Fc,207283,Fc,210074,Fc
+47,Cook Islands,1720,"Roots and Tubers, Total",5510,Production,tonnes,8800,A,8800,A,8850,A,8900,A,8950,A,9400,A,7950,A,7400,A,8550,A
+47,Cook Islands,1735,Vegetables Primary,5312,Area harvested,ha,185,A,185,A,186,A,189,A,190,A,111,A,111,A,111,A,48,A
+47,Cook Islands,1735,Vegetables Primary,5419,Yield,hg/ha,78378,Fc,70270,Fc,91398,Fc,65608,Fc,85263,Fc,115315,Fc,90991,Fc,99550,Fc,182292,Fc
+47,Cook Islands,1735,Vegetables Primary,5510,Production,tonnes,1450,A,1300,A,1700,A,1240,A,1620,A,1280,A,1010,A,1105,A,875,A
+66,Fiji,486,Bananas,5312,Area harvested,ha,2023,*,2023,*,2023,,1619,,2023,,1457,,1619,,1200,F,1200,F
+66,Fiji,486,Bananas,5419,Yield,hg/ha,43500,Fc,35096,Fc,44983,Fc,38913,Fc,19773,Fc,44612,Fc,25942,Fc,51667,Fc,48333,Fc
+66,Fiji,486,Bananas,5510,Production,tonnes,8800,*,7100,*,9100,*,6300,*,4000,*,6500,*,4200,*,6200,*,5800,*
+66,Fiji,358,Cabbages and other brassicas,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,358,Cabbages and other brassicas,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,358,Cabbages and other brassicas,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,125,Cassava,5312,Area harvested,ha,7000,F,7082,,7082,,7082,,6880,,7082,,7082,,7284,,6903,
+66,Fiji,125,Cassava,5419,Yield,hg/ha,102857,Fc,101666,Fc,98842,Fc,98842,Fc,100291,Fc,98842,Fc,101666,Fc,100220,Fc,101405,Fc
+66,Fiji,125,Cassava,5510,Production,tonnes,72000,F,72000,F,70000,F,70000,F,69000,F,70000,F,72000,F,73000,F,70000,F
+66,Fiji,401,"Chillies and peppers, green",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,401,"Chillies and peppers, green",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,401,"Chillies and peppers, green",5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,661,"Cocoa, beans",5312,Area harvested,ha,35,F,35,F,45,F,90,F,80,F,100,F,80,F,180,F,135,F
+66,Fiji,661,"Cocoa, beans",5419,Yield,hg/ha,4286,Fc,4286,Fc,4444,Fc,4444,Fc,4375,Fc,4500,Fc,4500,Fc,4444,Fc,4444,Fc
+66,Fiji,661,"Cocoa, beans",5510,Production,tonnes,15,F,15,F,20,*,40,*,35,*,45,*,36,,80,*,60,
+66,Fiji,249,Coconuts,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,249,Coconuts,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,249,Coconuts,5510,Production,tonnes,319015,*,313027,*,326524,*,327220,*,260000,*,221952,*,218345,*,245041,*,281665,*
+66,Fiji,656,"Coffee, green",5312,Area harvested,ha,,,20,,20,,20,,24,,24,,100,F,200,F,250,F
+66,Fiji,656,"Coffee, green",5419,Yield,hg/ha,,,500,Fc,500,Fc,500,Fc,417,Fc,833,Fc,500,Fc,400,Fc,440,Fc
+66,Fiji,656,"Coffee, green",5510,Production,tonnes,,,1,,1,,1,,1,,2,F,5,,8,F,11,
+66,Fiji,397,Cucumbers and gherkins,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,397,Cucumbers and gherkins,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,397,Cucumbers and gherkins,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,399,Eggplants (aubergines),5312,Area harvested,ha,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F
+66,Fiji,399,Eggplants (aubergines),5419,Yield,hg/ha,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc
+66,Fiji,399,Eggplants (aubergines),5510,Production,tonnes,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F
+66,Fiji,619,"Fruit, fresh nes",5312,Area harvested,ha,55,F,115,F,115,F,140,F,140,F,140,F,140,F,150,F,150,F
+66,Fiji,619,"Fruit, fresh nes",5419,Yield,hg/ha,90909,Fc,86957,Fc,86957,Fc,85714,Fc,85714,Fc,85714,Fc,85714,Fc,86667,Fc,86667,Fc
+66,Fiji,619,"Fruit, fresh nes",5510,Production,tonnes,500,F,1000,F,1000,F,1200,F,1200,F,1200,F,1200,F,1300,F,1300,F
+66,Fiji,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,40,F,40,F,40,F,40,,40,F,45,,49,,36,,57,
+66,Fiji,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,35000,Fc,35000,Fc,35000,Fc,35250,Fc,35000,Fc,33333,Fc,36735,Fc,30556,Fc,37193,Fc
+66,Fiji,603,"Fruit, tropical fresh nes",5510,Production,tonnes,140,F,140,F,140,F,141,,140,F,150,F,180,F,110,F,212,
+66,Fiji,720,Ginger,5312,Area harvested,ha,7,F,10,F,17,F,11,F,11,F,15,F,17,F,38,F,38,F
+66,Fiji,720,Ginger,5419,Yield,hg/ha,85714,Fc,70000,Fc,88235,Fc,90909,Fc,90909,Fc,86667,Fc,88235,Fc,89474,Fc,89474,Fc
+66,Fiji,720,Ginger,5510,Production,tonnes,60,F,70,F,150,F,100,F,100,F,130,F,150,F,340,F,340,F
+66,Fiji,242,"Groundnuts, with shell",5312,Area harvested,ha,60,F,30,F,32,,50,,50,,50,,280,,789,,789,
+66,Fiji,242,"Groundnuts, with shell",5419,Yield,hg/ha,10000,Fc,10000,Fc,10938,Fc,12000,Fc,12000,Fc,12000,Fc,11071,Fc,11027,Fc,11027,Fc
+66,Fiji,242,"Groundnuts, with shell",5510,Production,tonnes,60,F,30,F,35,F,60,F,60,F,60,F,310,F,870,F,870,F
+66,Fiji,56,Maize,5312,Area harvested,ha,100,F,100,F,113,,182,,180,F,170,,809,,1520,,800,F
+66,Fiji,56,Maize,5419,Yield,hg/ha,22000,Fc,22000,Fc,22124,Fc,21978,Fc,22222,Fc,23529,Fc,24672,Fc,24671,Fc,25000,Fc
+66,Fiji,56,Maize,5510,Production,tonnes,220,F,220,F,250,F,400,F,400,F,400,F,1996,*,3750,*,2000,F
+66,Fiji,571,"Mangoes, mangosteens, guavas",5312,Area harvested,ha,4,F,4,F,4,F,4,F,4,F,4,F,4,F,4,F,5,F
+66,Fiji,571,"Mangoes, mangosteens, guavas",5419,Yield,hg/ha,125000,Fc,125000,Fc,125000,Fc,125000,Fc,125000,Fc,125000,Fc,125000,Fc,125000,Fc,150000,Fc
+66,Fiji,571,"Mangoes, mangosteens, guavas",5510,Production,tonnes,50,F,50,F,50,F,50,F,50,F,50,F,50,F,50,F,75,F
+66,Fiji,568,"Melons, other (inc.cantaloupes)",5312,Area harvested,ha,15,F,20,F,25,F,35,F,30,F,30,F,30,F,30,F,25,F
+66,Fiji,568,"Melons, other (inc.cantaloupes)",5419,Yield,hg/ha,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc
+66,Fiji,568,"Melons, other (inc.cantaloupes)",5510,Production,tonnes,300,F,400,F,500,F,700,F,600,F,600,F,600,F,600,F,500,F
+66,Fiji,430,Okra,5312,Area harvested,ha,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F
+66,Fiji,430,Okra,5419,Yield,hg/ha,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc
+66,Fiji,430,Okra,5510,Production,tonnes,50,F,50,F,50,F,50,F,50,F,50,F,50,F,50,F,50,F
+66,Fiji,403,"Onions, dry",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+66,Fiji,403,"Onions, dry",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+66,Fiji,490,Oranges,5312,Area harvested,ha,10,F,25,F,40,F,8,F,18,F,10,F,20,F,25,F,10,F
+66,Fiji,490,Oranges,5419,Yield,hg/ha,200000,Fc,200000,Fc,200000,Fc,187500,Fc,194444,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc
+66,Fiji,490,Oranges,5510,Production,tonnes,200,F,500,F,800,F,150,F,350,F,200,F,400,F,500,F,200,F
+66,Fiji,600,Papayas,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+66,Fiji,600,Papayas,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,600,Papayas,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+66,Fiji,687,Pepper (piper spp.),5312,Area harvested,ha,610,F,610,F,607,,607,,607,,405,,607,,1330,*,1300,F
+66,Fiji,687,Pepper (piper spp.),5419,Yield,hg/ha,820,Fc,820,Fc,824,Fc,824,Fc,824,Fc,741,Fc,824,Fc,414,Fc,462,Fc
+66,Fiji,687,Pepper (piper spp.),5510,Production,tonnes,50,F,50,F,50,F,50,F,50,F,30,F,50,F,55,F,60,F
+66,Fiji,574,Pineapples,5312,Area harvested,ha,93,*,93,*,93,*,81,*,81,*,81,*,162,,221,,150,F
+66,Fiji,574,Pineapples,5419,Yield,hg/ha,60215,Fc,60215,Fc,60215,Fc,61728,Fc,61728,Fc,61728,Fc,59877,Fc,76923,Fc,80000,Fc
+66,Fiji,574,Pineapples,5510,Production,tonnes,560,F,560,F,560,F,500,F,500,F,500,F,970,F,1700,F,1200,F
+66,Fiji,489,Plantains and others,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+66,Fiji,489,Plantains and others,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,489,Plantains and others,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+66,Fiji,116,Potatoes,5312,Area harvested,ha,10,*,10,*,15,*,49,,24,,48,,40,,61,,100,
+66,Fiji,116,Potatoes,5419,Yield,hg/ha,20000,Fc,20000,Fc,26667,Fc,24490,Fc,20833,Fc,22917,Fc,25000,Fc,24590,Fc,45700,Fc
+66,Fiji,116,Potatoes,5510,Production,tonnes,20,F,20,F,40,F,120,F,50,F,110,F,100,F,150,F,457,
+66,Fiji,211,Pulses nes,5312,Area harvested,ha,900,F,911,,911,,870,*,870,,870,*,1133,,1928,,1272,
+66,Fiji,211,Pulses nes,5419,Yield,hg/ha,5000,Fc,4940,Fc,4940,Fc,4598,Fc,4598,Fc,4598,Fc,5296,Fc,4668,Fc,4717,Fc
+66,Fiji,211,Pulses nes,5510,Production,tonnes,450,F,450,F,450,F,400,F,400,F,400,F,600,F,900,F,600,F
+66,Fiji,394,"Pumpkins, squash and gourds",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,394,"Pumpkins, squash and gourds",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,394,"Pumpkins, squash and gourds",5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,27,"Rice, paddy",5312,Area harvested,ha,12950,,12747,,12140,,10117,,8083,,8369,,8767,,8960,,9713,
+66,Fiji,27,"Rice, paddy",5419,Yield,hg/ha,17575,Fc,17616,Fc,18078,Fc,17776,Fc,17724,Fc,17118,Fc,16805,Fc,19643,Fc,17783,Fc
+66,Fiji,27,"Rice, paddy",5510,Production,tonnes,22760,,22455,,21947,*,17984,*,14326,*,14326,*,14733,*,17600,,17273,
+66,Fiji,30,"Rice, paddy (rice milled equivalent)",5510,Production,tonnes,15181,Fc,14977,Fc,14639,Fc,11995,Fc,9555,Fc,9555,Fc,9827,Fc,11739,Fc,11521,Fc
+66,Fiji,149,Roots and tubers nes,5312,Area harvested,ha,1600,F,1600,F,1600,F,1600,F,1600,F,1600,F,1600,F,1600,F,1600,F
+66,Fiji,149,Roots and tubers nes,5419,Yield,hg/ha,3125,Fc,3125,Fc,3125,Fc,3125,Fc,3125,Fc,3125,Fc,3125,Fc,3125,Fc,3125,Fc
+66,Fiji,149,Roots and tubers nes,5510,Production,tonnes,500,F,500,F,500,F,500,F,500,F,500,F,500,F,500,F,500,F
+66,Fiji,83,Sorghum,5312,Area harvested,ha,10,F,10,F,10,,20,,24,,32,,243,,418,,300,F
+66,Fiji,83,Sorghum,5419,Yield,hg/ha,20000,Fc,20000,Fc,20000,Fc,20000,Fc,20833,Fc,21875,Fc,21399,Fc,21292,Fc,21333,Fc
+66,Fiji,83,Sorghum,5510,Production,tonnes,20,F,20,F,20,F,40,F,50,F,70,F,520,F,890,*,640,F
+66,Fiji,156,Sugar cane,5312,Area harvested,ha,35490,,35490,,35602,,41606,,42734,,43332,,44515,,46351,,47064,
+66,Fiji,156,Sugar cane,5419,Yield,hg/ha,328543,Fc,522119,Fc,666929,Fc,566363,Fc,516134,Fc,514063,Fc,493617,Fc,619511,Fc,505041,Fc
+66,Fiji,156,Sugar cane,5510,Production,tonnes,1166000,,1853000,,2374401,,2356410,,2205649,,2227536,,2197335,,2871495,,2376923,
+66,Fiji,122,Sweet potatoes,5312,Area harvested,ha,600,F,610,,610,,650,,770,,650,,650,F,650,,660,F
+66,Fiji,122,Sweet potatoes,5419,Yield,hg/ha,25000,Fc,24590,Fc,24590,Fc,24615,Fc,24675,Fc,24615,Fc,24615,Fc,24615,Fc,24242,Fc
+66,Fiji,122,Sweet potatoes,5510,Production,tonnes,1500,F,1500,F,1500,F,1600,F,1900,F,1600,F,1600,F,1600,F,1600,F
+66,Fiji,136,Taro (cocoyam),5312,Area harvested,ha,5500,F,5870,*,5870,*,5470,*,6070,*,5470,*,4452,,4819,,4819,
+66,Fiji,136,Taro (cocoyam),5419,Yield,hg/ha,80000,Fc,80068,Fc,80068,Fc,80439,Fc,80725,Fc,82267,Fc,85355,Fc,87155,Fc,93380,Fc
+66,Fiji,136,Taro (cocoyam),5510,Production,tonnes,44000,F,47000,F,47000,F,44000,F,49000,F,45000,F,38000,F,42000,F,45000,F
+66,Fiji,826,"Tobacco, unmanufactured",5312,Area harvested,ha,225,*,225,*,324,,324,,364,,364,,263,,418,,418,
+66,Fiji,826,"Tobacco, unmanufactured",5419,Yield,hg/ha,19111,Fc,19111,Fc,19136,Fc,19136,Fc,19231,Fc,19231,Fc,19011,Fc,18660,Fc,10024,Fc
+66,Fiji,826,"Tobacco, unmanufactured",5510,Production,tonnes,430,F,430,F,620,F,620,F,700,F,700,F,500,F,780,,419,
+66,Fiji,388,Tomatoes,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,388,Tomatoes,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,388,Tomatoes,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,692,Vanilla,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+66,Fiji,692,Vanilla,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+66,Fiji,463,"Vegetables, fresh nes",5312,Area harvested,ha,430,F,450,F,460,F,470,F,490,F,500,F,510,F,530,F,550,F
+66,Fiji,463,"Vegetables, fresh nes",5419,Yield,hg/ha,69767,Fc,66667,Fc,65217,Fc,63830,Fc,61224,Fc,60000,Fc,54902,Fc,58491,Fc,58182,Fc
+66,Fiji,463,"Vegetables, fresh nes",5510,Production,tonnes,3000,F,3000,F,3000,F,3000,F,3000,F,3000,F,2800,F,3100,F,3200,F
+66,Fiji,567,Watermelons,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,567,Watermelons,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+66,Fiji,567,Watermelons,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+66,Fiji,137,Yams,5312,Area harvested,ha,1000,F,1012,,1012,,1012,,1012,,1012,,1214,,1468,,1468,
+66,Fiji,137,Yams,5419,Yield,hg/ha,8000,Fc,7905,Fc,7905,Fc,7905,Fc,7905,Fc,7905,Fc,7166,Fc,7493,Fc,7493,Fc
+66,Fiji,137,Yams,5510,Production,tonnes,800,F,800,F,800,F,800,F,800,F,800,F,870,F,1100,F,1100,F
+66,Fiji,1717,"Cereals, Total",5312,Area harvested,ha,13060,A,12857,A,12263,A,10319,A,8287,A,8571,A,9819,A,10898,A,10813,A
+66,Fiji,1717,"Cereals, Total",5419,Yield,hg/ha,17611,Fc,17652,Fc,18117,Fc,17854,Fc,17830,Fc,17263,Fc,17567,Fc,20407,Fc,18416,Fc
+66,Fiji,1717,"Cereals, Total",5510,Production,tonnes,23000,A,22695,A,22217,A,18424,A,14776,A,14796,A,17249,A,22240,A,19913,A
+66,Fiji,1804,"Citrus Fruit, Total",5312,Area harvested,ha,10,A,25,A,40,A,8,A,18,A,10,A,20,A,25,A,10,A
+66,Fiji,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,200000,Fc,200000,Fc,200000,Fc,187500,Fc,194444,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc
+66,Fiji,1804,"Citrus Fruit, Total",5510,Production,tonnes,200,A,500,A,800,A,150,A,350,A,200,A,400,A,500,A,200,A
+66,Fiji,1738,Fruit Primary,5312,Area harvested,ha,2240,A,2320,A,2340,A,1927,A,2336,A,1767,A,2024,A,1666,A,1597,A
+66,Fiji,1738,Fruit Primary,5419,Yield,hg/ha,47098,Fc,42026,Fc,51923,Fc,46917,Fc,29281,Fc,52066,Fc,37549,Fc,62785,Fc,58153,Fc
+66,Fiji,1738,Fruit Primary,5510,Production,tonnes,10550,A,9750,A,12150,A,9041,A,6840,A,9200,A,7600,A,10460,A,9287,A
+66,Fiji,1731,Oilcrops,5312,Area harvested,ha,60,A,30,A,32,A,50,A,50,A,50,A,280,A,789,A,789,A
+66,Fiji,1731,Oilcrops,5419,Yield,hg/ha,53179167,Fc,104352333,Fc,102049688,Fc,65456000,Fc,52012000,Fc,44402400,Fc,7809107,Fc,3116743,Fc,3580925,Fc
+66,Fiji,1731,Oilcrops,5510,Production,tonnes,319075,A,313057,A,326559,A,327280,A,260060,A,222012,A,218655,A,245911,A,282535,A
+66,Fiji,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,60,A,30,A,32,A,50,A,50,A,50,A,280,A,789,A,789,A
+66,Fiji,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,4257333,Fc,8351187,Fc,8167256,Fc,5240080,Fc,4164560,Fc,3555792,Fc,628050,Fc,252647,Fc,289782,Fc
+66,Fiji,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,25544,A,25054,A,26135,A,26200,A,20823,A,17779,A,17585,A,19934,A,22864,A
+66,Fiji,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,60,A,30,A,32,A,50,A,50,A,50,A,280,A,789,A,789,A
+66,Fiji,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,6914992,Fc,13567503,Fc,13268319,Fc,8511320,Fc,6763600,Fc,5774352,Fc,1017066,Fc,407051,Fc,467395,Fc
+66,Fiji,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,41490,A,40703,A,42459,A,42557,A,33818,A,28872,A,28478,A,32116,A,36877,A
+66,Fiji,1726,"Pulses, Total",5312,Area harvested,ha,900,A,911,A,911,A,870,A,870,A,870,A,1133,A,1928,A,1272,A
+66,Fiji,1726,"Pulses, Total",5419,Yield,hg/ha,5000,Fc,4940,Fc,4940,Fc,4598,Fc,4598,Fc,4598,Fc,5296,Fc,4668,Fc,4717,Fc
+66,Fiji,1726,"Pulses, Total",5510,Production,tonnes,450,A,450,A,450,A,400,A,400,A,400,A,600,A,900,A,600,A
+66,Fiji,1720,"Roots and Tubers, Total",5312,Area harvested,ha,15710,A,16184,A,16189,A,15863,A,16356,A,15862,A,15038,A,15882,A,15550,A
+66,Fiji,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,75633,Fc,75272,Fc,74026,Fc,73769,Fc,74132,Fc,74398,Fc,75190,Fc,74518,Fc,76307,Fc
+66,Fiji,1720,"Roots and Tubers, Total",5510,Production,tonnes,118820,A,121820,A,119840,A,117020,A,121250,A,118010,A,113070,A,118350,A,118657,A
+66,Fiji,1723,Sugar Crops Primary,5312,Area harvested,ha,35490,A,35490,A,35602,A,41606,A,42734,A,43332,A,44515,A,46351,A,47064,A
+66,Fiji,1723,Sugar Crops Primary,5419,Yield,hg/ha,328543,Fc,522119,Fc,666929,Fc,566363,Fc,516134,Fc,514063,Fc,493617,Fc,619511,Fc,505041,Fc
+66,Fiji,1723,Sugar Crops Primary,5510,Production,tonnes,1166000,A,1853000,A,2374401,A,2356410,A,2205649,A,2227536,A,2197335,A,2871495,A,2376923,A
+66,Fiji,1735,Vegetables Primary,5312,Area harvested,ha,470,A,490,A,500,A,510,A,530,A,540,A,550,A,570,A,590,A
+66,Fiji,1735,Vegetables Primary,5419,Yield,hg/ha,67021,Fc,64286,Fc,63000,Fc,61765,Fc,59434,Fc,58333,Fc,53636,Fc,57018,Fc,56780,Fc
+66,Fiji,1735,Vegetables Primary,5510,Production,tonnes,3150,A,3150,A,3150,A,3150,A,3150,A,3150,A,2950,A,3250,A,3350,A
+70,French Polynesia,572,Avocados,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+70,French Polynesia,572,Avocados,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+70,French Polynesia,572,Avocados,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+70,French Polynesia,486,Bananas,5312,Area harvested,ha,80,F,80,F,85,F,85,F,85,F,85,F,85,F,90,F,90,F
+70,French Polynesia,486,Bananas,5419,Yield,hg/ha,51875,Fc,53125,Fc,51176,Fc,52941,Fc,54118,Fc,55882,Fc,57059,Fc,55556,Fc,57778,Fc
+70,French Polynesia,486,Bananas,5510,Production,tonnes,415,F,425,F,435,F,450,F,460,F,475,F,485,F,500,F,520,F
+70,French Polynesia,358,Cabbages and other brassicas,5312,Area harvested,ha,50,F,50,F,50,F,50,F,50,F,50,F,50,F,50,F,50,F
+70,French Polynesia,358,Cabbages and other brassicas,5419,Yield,hg/ha,80000,Fc,84000,Fc,88000,Fc,92000,Fc,96000,Fc,100000,Fc,106000,Fc,110000,Fc,116000,Fc
+70,French Polynesia,358,Cabbages and other brassicas,5510,Production,tonnes,400,F,420,F,440,F,460,F,480,F,500,F,530,F,550,F,580,F
+70,French Polynesia,426,Carrots and turnips,5312,Area harvested,ha,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F
+70,French Polynesia,426,Carrots and turnips,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc
+70,French Polynesia,426,Carrots and turnips,5510,Production,tonnes,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F
+70,French Polynesia,125,Cassava,5312,Area harvested,ha,320,F,320,F,310,F,310,F,310,F,312,F,312,F,315,F,315,F
+70,French Polynesia,125,Cassava,5419,Yield,hg/ha,168750,Fc,168750,Fc,161290,Fc,161290,Fc,161290,Fc,163462,Fc,166667,Fc,168254,Fc,171429,Fc
+70,French Polynesia,125,Cassava,5510,Production,tonnes,5400,F,5400,F,5000,*,5000,*,5000,*,5100,F,5200,F,5300,F,5400,F
+70,French Polynesia,401,"Chillies and peppers, green",5312,Area harvested,ha,1,F,1,F,1,F,1,F,1,F,1,F,1,F,1,F,1,F
+70,French Polynesia,401,"Chillies and peppers, green",5419,Yield,hg/ha,50000,Fc,50000,Fc,50000,Fc,60000,Fc,60000,Fc,60000,Fc,70000,Fc,70000,Fc,80000,Fc
+70,French Polynesia,401,"Chillies and peppers, green",5510,Production,tonnes,5,F,5,F,5,F,6,F,6,F,6,F,7,F,7,F,8,F
+70,French Polynesia,249,Coconuts,5312,Area harvested,ha,32000,F,37000,F,35000,F,34000,F,30000,F,30000,F,27000,F,26000,F,36000,F
+70,French Polynesia,249,Coconuts,5419,Yield,hg/ha,52500,Fc,52514,Fc,53886,Fc,53794,Fc,53733,Fc,53500,Fc,54000,Fc,53500,Fc,53444,Fc
+70,French Polynesia,249,Coconuts,5510,Production,tonnes,168000,*,194300,*,188600,*,182900,*,161200,*,160500,*,145800,*,139100,*,192400,*
+70,French Polynesia,656,"Coffee, green",5312,Area harvested,ha,1300,F,2100,F,2140,,1000,F,500,F,500,F,500,F,500,F,500,F
+70,French Polynesia,656,"Coffee, green",5419,Yield,hg/ha,869,Fc,1290,Fc,659,Fc,2000,Fc,1780,Fc,3460,Fc,2520,Fc,3800,Fc,2900,Fc
+70,French Polynesia,656,"Coffee, green",5510,Production,tonnes,113,,271,,141,,200,F,89,,173,,126,,190,,145,*
+70,French Polynesia,397,Cucumbers and gherkins,5312,Area harvested,ha,13,F,13,F,13,F,14,F,14,F,14,F,14,F,15,F,15,F
+70,French Polynesia,397,Cucumbers and gherkins,5419,Yield,hg/ha,92308,Fc,92308,Fc,96154,Fc,92857,Fc,96429,Fc,100000,Fc,103571,Fc,100000,Fc,103333,Fc
+70,French Polynesia,397,Cucumbers and gherkins,5510,Production,tonnes,120,F,120,F,125,F,130,F,135,F,140,F,145,F,150,F,155,F
+70,French Polynesia,512,"Fruit, citrus nes",5312,Area harvested,ha,8,F,8,F,8,F,8,F,8,F,8,F,8,F,8,F,8,F
+70,French Polynesia,512,"Fruit, citrus nes",5419,Yield,hg/ha,187500,Fc,187500,Fc,187500,Fc,187500,Fc,187500,Fc,187500,Fc,187500,Fc,187500,Fc,187500,Fc
+70,French Polynesia,512,"Fruit, citrus nes",5510,Production,tonnes,150,F,150,F,150,F,150,F,150,F,150,F,150,F,150,F,150,F
+70,French Polynesia,619,"Fruit, fresh nes",5312,Area harvested,ha,120,F,120,F,120,F,120,F,120,F,120,F,120,F,120,F,120,F
+70,French Polynesia,619,"Fruit, fresh nes",5419,Yield,hg/ha,70833,Fc,75000,Fc,79167,Fc,79167,Fc,79167,Fc,79167,Fc,75000,Fc,66667,Fc,58333,Fc
+70,French Polynesia,619,"Fruit, fresh nes",5510,Production,tonnes,850,F,900,F,950,F,950,F,950,F,950,F,900,F,800,F,700,F
+70,French Polynesia,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+70,French Polynesia,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+70,French Polynesia,603,"Fruit, tropical fresh nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+70,French Polynesia,507,Grapefruit (inc. pomelos),5312,Area harvested,ha,10,F,11,F,11,F,12,F,13,F,14,F,15,F,15,F,16,F
+70,French Polynesia,507,Grapefruit (inc. pomelos),5419,Yield,hg/ha,150000,Fc,145455,Fc,154545,Fc,150000,Fc,153846,Fc,150000,Fc,146667,Fc,153333,Fc,150000,Fc
+70,French Polynesia,507,Grapefruit (inc. pomelos),5510,Production,tonnes,150,F,160,F,170,F,180,F,200,F,210,F,220,F,230,F,240,F
+70,French Polynesia,372,Lettuce and chicory,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+70,French Polynesia,372,Lettuce and chicory,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+70,French Polynesia,372,Lettuce and chicory,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+70,French Polynesia,568,"Melons, other (inc.cantaloupes)",5312,Area harvested,ha,5,F,5,F,5,F,5,F,5,F,6,F,6,F,6,F,6,F
+70,French Polynesia,568,"Melons, other (inc.cantaloupes)",5419,Yield,hg/ha,90000,Fc,92000,Fc,94000,Fc,96000,Fc,98000,Fc,83333,Fc,85000,Fc,86667,Fc,88333,Fc
+70,French Polynesia,568,"Melons, other (inc.cantaloupes)",5510,Production,tonnes,45,F,46,F,47,F,48,F,49,F,50,F,51,F,52,F,53,F
+70,French Polynesia,402,"Onions, shallots, green",5312,Area harvested,ha,7,F,7,F,7,F,7,F,7,F,7,F,7,F,7,F,7,F
+70,French Polynesia,402,"Onions, shallots, green",5419,Yield,hg/ha,85714,Fc,87143,Fc,88571,Fc,90000,Fc,91429,Fc,92857,Fc,94286,Fc,95714,Fc,97143,Fc
+70,French Polynesia,402,"Onions, shallots, green",5510,Production,tonnes,60,F,61,F,62,F,63,F,64,F,65,F,66,F,67,F,68,F
+70,French Polynesia,490,Oranges,5312,Area harvested,ha,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F,20,F
+70,French Polynesia,490,Oranges,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc
+70,French Polynesia,490,Oranges,5510,Production,tonnes,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F
+70,French Polynesia,574,Pineapples,5312,Area harvested,ha,38,F,40,F,18,F,18,F,18,F,20,F,20,F,25,F,25,F
+70,French Polynesia,574,Pineapples,5419,Yield,hg/ha,197368,Fc,195000,Fc,166667,Fc,183333,Fc,194444,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc
+70,French Polynesia,574,Pineapples,5510,Production,tonnes,750,F,780,F,300,F,330,F,350,F,400,F,400,F,500,F,500,F
+70,French Polynesia,116,Potatoes,5312,Area harvested,ha,50,F,50,F,50,F,55,F,60,F,60,F,65,F,70,F,80,F
+70,French Polynesia,116,Potatoes,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc
+70,French Polynesia,116,Potatoes,5510,Production,tonnes,500,F,500,F,500,F,550,F,600,F,600,F,650,F,700,F,800,F
+70,French Polynesia,394,"Pumpkins, squash and gourds",5312,Area harvested,ha,2,F,2,F,2,F,2,F,2,F,2,F,2,F,3,F,3,F
+70,French Polynesia,394,"Pumpkins, squash and gourds",5419,Yield,hg/ha,50000,Fc,50000,Fc,55000,Fc,60000,Fc,65000,Fc,70000,Fc,75000,Fc,53333,Fc,56667,Fc
+70,French Polynesia,394,"Pumpkins, squash and gourds",5510,Production,tonnes,10,F,10,F,11,F,12,F,13,F,14,F,15,F,16,F,17,F
+70,French Polynesia,149,Roots and tubers nes,5312,Area harvested,ha,455,F,460,F,465,F,470,F,475,F,480,F,485,F,490,F,495,F
+70,French Polynesia,149,Roots and tubers nes,5419,Yield,hg/ha,131868,Fc,132609,Fc,133333,Fc,134043,Fc,134737,Fc,135417,Fc,136082,Fc,136735,Fc,137374,Fc
+70,French Polynesia,149,Roots and tubers nes,5510,Production,tonnes,6000,F,6100,F,6200,F,6300,F,6400,F,6500,F,6600,F,6700,F,6800,F
+70,French Polynesia,423,String beans,5312,Area harvested,ha,9,F,9,F,9,F,9,F,9,F,9,F,9,F,9,F,9,F
+70,French Polynesia,423,String beans,5419,Yield,hg/ha,88889,Fc,88889,Fc,90000,Fc,90000,Fc,91111,Fc,92222,Fc,93333,Fc,94444,Fc,94444,Fc
+70,French Polynesia,423,String beans,5510,Production,tonnes,80,F,80,F,81,F,81,F,82,F,83,F,84,F,85,F,85,F
+70,French Polynesia,156,Sugar cane,5312,Area harvested,ha,15,F,15,F,15,F,17,F,17,F,17,F,20,F,20,F,20,F
+70,French Polynesia,156,Sugar cane,5419,Yield,hg/ha,766667,Fc,766667,Fc,766667,Fc,764706,Fc,764706,Fc,764706,Fc,750000,Fc,750000,Fc,750000,Fc
+70,French Polynesia,156,Sugar cane,5510,Production,tonnes,1150,F,1150,F,1150,F,1300,F,1300,F,1300,F,1500,F,1500,F,1500,F
+70,French Polynesia,495,"Tangerines, mandarins, clementines, satsumas",5312,Area harvested,ha,1,F,1,F,1,F,1,F,1,F,1,F,1,F,2,F,2,F
+70,French Polynesia,495,"Tangerines, mandarins, clementines, satsumas",5419,Yield,hg/ha,200000,Fc,210000,Fc,220000,Fc,230000,Fc,240000,Fc,250000,Fc,260000,Fc,135000,Fc,140000,Fc
+70,French Polynesia,495,"Tangerines, mandarins, clementines, satsumas",5510,Production,tonnes,20,F,21,F,22,F,23,F,24,F,25,F,26,F,27,F,28,F
+70,French Polynesia,388,Tomatoes,5312,Area harvested,ha,5,F,5,F,6,F,6,F,7,F,7,F,9,F,9,F,9,F
+70,French Polynesia,388,Tomatoes,5419,Yield,hg/ha,300000,Fc,320000,Fc,283333,Fc,300000,Fc,285714,Fc,285714,Fc,300000,Fc,266667,Fc,255556,Fc
+70,French Polynesia,388,Tomatoes,5510,Production,tonnes,150,F,160,F,170,F,180,F,200,F,200,F,270,F,240,F,230,F
+70,French Polynesia,692,Vanilla,5312,Area harvested,ha,1900,F,1900,F,1600,F,1000,F,1300,F,900,F,600,F,700,F,450,F
+70,French Polynesia,692,Vanilla,5419,Yield,hg/ha,1016,Fc,1016,Fc,1000,Fc,1000,Fc,1015,Fc,944,Fc,700,Fc,771,Fc,711,Fc
+70,French Polynesia,692,Vanilla,5510,Production,tonnes,193,,193,,160,,100,,132,,85,,42,,54,,32,
+70,French Polynesia,463,"Vegetables, fresh nes",5312,Area harvested,ha,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F
+70,French Polynesia,463,"Vegetables, fresh nes",5419,Yield,hg/ha,75000,Fc,75000,Fc,75000,Fc,70000,Fc,60000,Fc,60000,Fc,67500,Fc,55000,Fc,60000,Fc
+70,French Polynesia,463,"Vegetables, fresh nes",5510,Production,tonnes,1500,F,1500,F,1500,F,1400,F,1200,F,1200,F,1350,F,1100,F,1200,F
+70,French Polynesia,567,Watermelons,5312,Area harvested,ha,40,F,45,F,50,F,55,F,60,F,64,F,68,F,70,F,72,F
+70,French Polynesia,567,Watermelons,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,101563,Fc,102941,Fc,107143,Fc,111111,Fc
+70,French Polynesia,567,Watermelons,5510,Production,tonnes,400,F,450,F,500,F,550,F,600,F,650,F,700,F,750,F,800,F
+70,French Polynesia,1804,"Citrus Fruit, Total",5312,Area harvested,ha,39,A,40,A,40,A,41,A,42,A,43,A,44,A,45,A,46,A
+70,French Polynesia,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,133333,Fc,132750,Fc,135500,Fc,134878,Fc,136667,Fc,136047,Fc,135455,Fc,134889,Fc,134348,Fc
+70,French Polynesia,1804,"Citrus Fruit, Total",5510,Production,tonnes,520,A,531,A,542,A,553,A,574,A,585,A,596,A,607,A,618,A
+70,French Polynesia,1738,Fruit Primary,5312,Area harvested,ha,322,A,330,A,318,A,324,A,330,A,338,A,343,A,356,A,359,A
+70,French Polynesia,1738,Fruit Primary,5419,Yield,hg/ha,92547,Fc,94909,Fc,87233,Fc,88920,Fc,90394,Fc,92012,Fc,91312,Fc,90140,Fc,88886,Fc
+70,French Polynesia,1738,Fruit Primary,5510,Production,tonnes,2980,A,3132,A,2774,A,2881,A,2983,A,3110,A,3132,A,3209,A,3191,A
+70,French Polynesia,1731,Oilcrops,5312,Area harvested,ha,32000,A,37000,A,35000,A,34000,A,30000,A,30000,A,27000,A,26000,A,36000,A
+70,French Polynesia,1731,Oilcrops,5419,Yield,hg/ha,52500,Fc,52514,Fc,53886,Fc,53794,Fc,53733,Fc,53500,Fc,54000,Fc,53500,Fc,53444,Fc
+70,French Polynesia,1731,Oilcrops,5510,Production,tonnes,168000,A,194300,A,188600,A,182900,A,161200,A,160500,A,145800,A,139100,A,192400,A
+70,French Polynesia,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,32000,A,37000,A,35000,A,34000,A,30000,A,30000,A,27000,A,26000,A,36000,A
+70,French Polynesia,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,4200,Fc,4201,Fc,4311,Fc,4304,Fc,4299,Fc,4280,Fc,4320,Fc,4280,Fc,4276,Fc
+70,French Polynesia,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,13440,A,15544,A,15088,A,14632,A,12896,A,12840,A,11664,A,11128,A,15392,A
+70,French Polynesia,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,32000,A,37000,A,35000,A,34000,A,30000,A,30000,A,27000,A,26000,A,36000,A
+70,French Polynesia,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,6825,Fc,6827,Fc,7005,Fc,6993,Fc,6985,Fc,6955,Fc,7020,Fc,6955,Fc,6948,Fc
+70,French Polynesia,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,21840,A,25259,A,24518,A,23777,A,20956,A,20865,A,18954,A,18083,A,25012,A
+70,French Polynesia,1720,"Roots and Tubers, Total",5312,Area harvested,ha,825,A,830,A,825,A,835,A,845,A,852,A,862,A,875,A,890,A
+70,French Polynesia,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,144242,Fc,144578,Fc,141818,Fc,141916,Fc,142012,Fc,143192,Fc,144432,Fc,145143,Fc,146067,Fc
+70,French Polynesia,1720,"Roots and Tubers, Total",5510,Production,tonnes,11900,A,12000,A,11700,A,11850,A,12000,A,12200,A,12450,A,12700,A,13000,A
+70,French Polynesia,1723,Sugar Crops Primary,5312,Area harvested,ha,15,A,15,A,15,A,17,A,17,A,17,A,20,A,20,A,20,A
+70,French Polynesia,1723,Sugar Crops Primary,5419,Yield,hg/ha,766667,Fc,766667,Fc,766667,Fc,764706,Fc,764706,Fc,764706,Fc,750000,Fc,750000,Fc,750000,Fc
+70,French Polynesia,1723,Sugar Crops Primary,5510,Production,tonnes,1150,A,1150,A,1150,A,1300,A,1300,A,1300,A,1500,A,1500,A,1500,A
+70,French Polynesia,1735,Vegetables Primary,5312,Area harvested,ha,307,A,307,A,308,A,309,A,310,A,310,A,312,A,314,A,314,A
+70,French Polynesia,1735,Vegetables Primary,5419,Yield,hg/ha,82248,Fc,83257,Fc,84221,Fc,81942,Fc,76774,Fc,77677,Fc,85481,Fc,76911,Fc,80987,Fc
+70,French Polynesia,1735,Vegetables Primary,5510,Production,tonnes,2525,A,2556,A,2594,A,2532,A,2380,A,2408,A,2667,A,2415,A,2543,A
+83,Kiribati,486,Bananas,5312,Area harvested,ha,450,F,470,F,500,F,530,F,560,F,600,F,620,F,650,F,660,F
+83,Kiribati,486,Bananas,5419,Yield,hg/ha,40000,Fc,39362,Fc,40000,Fc,40000,Fc,40000,Fc,40000,Fc,40000,Fc,40000,Fc,40152,Fc
+83,Kiribati,486,Bananas,5510,Production,tonnes,1800,F,1850,F,2000,F,2120,F,2240,F,2400,F,2480,F,2600,F,2650,F
+83,Kiribati,249,Coconuts,5312,Area harvested,ha,35790,*,36000,F,25000,F,29000,F,32000,F,28320,,28320,,35755,,35755,
+83,Kiribati,249,Coconuts,5419,Yield,hg/ha,17323,Fc,15278,Fc,18800,Fc,17586,Fc,23438,Fc,25424,Fc,30014,Fc,15103,Fc,15382,Fc
+83,Kiribati,249,Coconuts,5510,Production,tonnes,62000,*,55000,*,47000,*,51000,*,75000,*,72000,*,85000,*,54000,*,55000,*
+83,Kiribati,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,32,F,33,F,34,F,35,F,36,F,37,F,38,F,39,F,40,F
+83,Kiribati,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,146875,Fc,145455,Fc,144118,Fc,142857,Fc,144444,Fc,145946,Fc,147368,Fc,148718,Fc,150000,Fc
+83,Kiribati,603,"Fruit, tropical fresh nes",5510,Production,tonnes,470,F,480,F,490,F,500,F,520,F,540,F,560,F,580,F,600,F
+83,Kiribati,234,Nuts nes,5312,Area harvested,ha,210,F,210,F,220,F,220,F,220,F,225,F,225,F,225,F,230,F
+83,Kiribati,234,Nuts nes,5419,Yield,hg/ha,5714,Fc,5714,Fc,5682,Fc,5682,Fc,5682,Fc,5778,Fc,5778,Fc,5778,Fc,5870,Fc
+83,Kiribati,234,Nuts nes,5510,Production,tonnes,120,F,120,F,125,F,125,F,125,F,130,F,130,F,130,F,135,F
+83,Kiribati,149,Roots and tubers nes,5312,Area harvested,ha,500,F,500,F,500,F,520,F,580,F,600,F,610,F,620,F,630,F
+83,Kiribati,149,Roots and tubers nes,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,92308,Fc,81034,Fc,83333,Fc,90164,Fc,100000,Fc,100000,Fc
+83,Kiribati,149,Roots and tubers nes,5510,Production,tonnes,5000,F,5000,F,5000,F,4800,F,4700,F,5000,F,5500,F,6200,F,6300,F
+83,Kiribati,136,Taro (cocoyam),5312,Area harvested,ha,170,F,180,F,190,F,200,F,215,F,230,F,240,F,250,F,260,F
+83,Kiribati,136,Taro (cocoyam),5419,Yield,hg/ha,47059,Fc,44444,Fc,42105,Fc,42500,Fc,41860,Fc,41304,Fc,41667,Fc,42000,Fc,42308,Fc
+83,Kiribati,136,Taro (cocoyam),5510,Production,tonnes,800,F,800,F,800,F,850,F,900,F,950,F,1000,F,1050,F,1100,F
+83,Kiribati,463,"Vegetables, fresh nes",5312,Area harvested,ha,170,F,175,F,180,F,185,F,190,F,200,F,205,F,210,F,215,F
+83,Kiribati,463,"Vegetables, fresh nes",5419,Yield,hg/ha,147059,Fc,148571,Fc,150000,Fc,151351,Fc,150000,Fc,145000,Fc,143902,Fc,142857,Fc,144186,Fc
+83,Kiribati,463,"Vegetables, fresh nes",5510,Production,tonnes,2500,F,2600,F,2700,F,2800,F,2850,F,2900,F,2950,F,3000,F,3100,F
+83,Kiribati,1738,Fruit Primary,5312,Area harvested,ha,482,A,503,A,534,A,565,A,596,A,637,A,658,A,689,A,700,A
+83,Kiribati,1738,Fruit Primary,5419,Yield,hg/ha,47095,Fc,46322,Fc,46629,Fc,46372,Fc,46309,Fc,46154,Fc,46201,Fc,46154,Fc,46429,Fc
+83,Kiribati,1738,Fruit Primary,5510,Production,tonnes,2270,A,2330,A,2490,A,2620,A,2760,A,2940,A,3040,A,3180,A,3250,A
+83,Kiribati,1731,Oilcrops,5312,Area harvested,ha,35790,A,36000,A,25000,A,29000,A,32000,A,28320,A,28320,A,35755,A,35755,A
+83,Kiribati,1731,Oilcrops,5419,Yield,hg/ha,17323,Fc,15278,Fc,18800,Fc,17586,Fc,23438,Fc,25424,Fc,30014,Fc,15103,Fc,15382,Fc
+83,Kiribati,1731,Oilcrops,5510,Production,tonnes,62000,A,55000,A,47000,A,51000,A,75000,A,72000,A,85000,A,54000,A,55000,A
+83,Kiribati,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,35790,A,36000,A,25000,A,29000,A,32000,A,28320,A,28320,A,35755,A,35755,A
+83,Kiribati,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,1386,Fc,1222,Fc,1504,Fc,1407,Fc,1875,Fc,2034,Fc,2401,Fc,1208,Fc,1231,Fc
+83,Kiribati,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,4960,A,4400,A,3760,A,4080,A,6000,A,5760,A,6800,A,4320,A,4400,A
+83,Kiribati,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,35790,A,36000,A,25000,A,29000,A,32000,A,28320,A,28320,A,35755,A,35755,A
+83,Kiribati,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,2252,Fc,1986,Fc,2444,Fc,2286,Fc,3047,Fc,3305,Fc,3902,Fc,1963,Fc,2000,Fc
+83,Kiribati,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,8060,A,7150,A,6110,A,6630,A,9750,A,9360,A,11050,A,7020,A,7150,A
+83,Kiribati,1720,"Roots and Tubers, Total",5312,Area harvested,ha,670,A,680,A,690,A,720,A,795,A,830,A,850,A,870,A,890,A
+83,Kiribati,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,86567,Fc,85294,Fc,84058,Fc,78472,Fc,70440,Fc,71687,Fc,76471,Fc,83333,Fc,83146,Fc
+83,Kiribati,1720,"Roots and Tubers, Total",5510,Production,tonnes,5800,A,5800,A,5800,A,5650,A,5600,A,5950,A,6500,A,7250,A,7400,A
+83,Kiribati,1729,"Treenuts, Total",5312,Area harvested,ha,210,A,210,A,220,A,220,A,220,A,225,A,225,A,225,A,230,A
+83,Kiribati,1729,"Treenuts, Total",5419,Yield,hg/ha,5714,Fc,5714,Fc,5682,Fc,5682,Fc,5682,Fc,5778,Fc,5778,Fc,5778,Fc,5870,Fc
+83,Kiribati,1729,"Treenuts, Total",5510,Production,tonnes,120,A,120,A,125,A,125,A,125,A,130,A,130,A,130,A,135,A
+83,Kiribati,1735,Vegetables Primary,5312,Area harvested,ha,170,A,175,A,180,A,185,A,190,A,200,A,205,A,210,A,215,A
+83,Kiribati,1735,Vegetables Primary,5419,Yield,hg/ha,147059,Fc,148571,Fc,150000,Fc,151351,Fc,150000,Fc,145000,Fc,143902,Fc,142857,Fc,144186,Fc
+83,Kiribati,1735,Vegetables Primary,5510,Production,tonnes,2500,A,2600,A,2700,A,2800,A,2850,A,2900,A,2950,A,3000,A,3100,A
+127,Marshall Islands,249,Coconuts,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,249,Coconuts,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,249,Coconuts,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1731,Oilcrops,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1731,Oilcrops,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1731,Oilcrops,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+127,Marshall Islands,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),572,Avocados,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),572,Avocados,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),486,Bananas,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),486,Bananas,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),486,Bananas,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),125,Cassava,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),125,Cassava,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),125,Cassava,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),661,"Cocoa, beans",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),661,"Cocoa, beans",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),661,"Cocoa, beans",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),249,Coconuts,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),249,Coconuts,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),249,Coconuts,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),512,"Fruit, citrus nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),512,"Fruit, citrus nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),619,"Fruit, fresh nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),619,"Fruit, fresh nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),619,"Fruit, fresh nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),56,Maize,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),56,Maize,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),56,Maize,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),571,"Mangoes, mangosteens, guavas",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),571,"Mangoes, mangosteens, guavas",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),574,Pineapples,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),574,Pineapples,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),489,Plantains and others,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),489,Plantains and others,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),489,Plantains and others,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),27,"Rice, paddy",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),27,"Rice, paddy",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),27,"Rice, paddy",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),30,"Rice, paddy (rice milled equivalent)",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),83,Sorghum,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),83,Sorghum,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),83,Sorghum,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),122,Sweet potatoes,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),122,Sweet potatoes,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),122,Sweet potatoes,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),463,"Vegetables, fresh nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),463,"Vegetables, fresh nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),463,"Vegetables, fresh nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1717,"Cereals, Total",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1717,"Cereals, Total",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1717,"Cereals, Total",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1804,"Citrus Fruit, Total",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1804,"Citrus Fruit, Total",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1738,Fruit Primary,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1738,Fruit Primary,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1738,Fruit Primary,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1731,Oilcrops,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1731,Oilcrops,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1731,Oilcrops,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1720,"Roots and Tubers, Total",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1720,"Roots and Tubers, Total",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1720,"Roots and Tubers, Total",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1735,Vegetables Primary,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1735,Vegetables Primary,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+145,Micronesia (Federated States of),1735,Vegetables Primary,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,358,Cabbages and other brassicas,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,358,Cabbages and other brassicas,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,393,Cauliflowers and broccoli,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,393,Cauliflowers and broccoli,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,249,Coconuts,5312,Area harvested,ha,280,F,280,F,280,F,280,F,336,F,336,F,336,,336,F,336,F
+148,Nauru,249,Coconuts,5419,Yield,hg/ha,46429,Fc,46429,Fc,46429,Fc,46429,Fc,44643,Fc,44643,Fc,44643,Fc,44643,Fc,46131,Fc
+148,Nauru,249,Coconuts,5510,Production,tonnes,1300,F,1300,F,1300,F,1300,F,1500,F,1500,F,1500,F,1500,F,1550,F
+148,Nauru,397,Cucumbers and gherkins,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,397,Cucumbers and gherkins,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,399,Eggplants (aubergines),5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,399,Eggplants (aubergines),5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+148,Nauru,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+148,Nauru,603,"Fruit, tropical fresh nes",5510,Production,tonnes,100,F,100,F,100,F,100,F,120,F,120,F,120,F,120,F,140,F
+148,Nauru,372,Lettuce and chicory,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,372,Lettuce and chicory,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,56,Maize,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,56,Maize,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,430,Okra,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,430,Okra,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,600,Papayas,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,600,Papayas,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,394,"Pumpkins, squash and gourds",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,394,"Pumpkins, squash and gourds",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,388,Tomatoes,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,388,Tomatoes,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,463,"Vegetables, fresh nes",5312,Area harvested,ha,23,F,23,F,23,F,28,F,28,F,28,F,28,F,28,F,33,F
+148,Nauru,463,"Vegetables, fresh nes",5419,Yield,hg/ha,65217,Fc,65217,Fc,65217,Fc,64286,Fc,64286,Fc,64286,Fc,64286,Fc,64286,Fc,63636,Fc
+148,Nauru,463,"Vegetables, fresh nes",5510,Production,tonnes,150,F,150,F,150,F,180,F,180,F,180,F,180,F,180,F,210,F
+148,Nauru,420,"Vegetables, leguminous nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,420,"Vegetables, leguminous nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,1717,"Cereals, Total",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+148,Nauru,1717,"Cereals, Total",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+148,Nauru,1738,Fruit Primary,5312,Area harvested,ha,,A,,A,,A,,A,,A,,A,,A,,A,,A
+148,Nauru,1738,Fruit Primary,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+148,Nauru,1738,Fruit Primary,5510,Production,tonnes,100,A,100,A,100,A,100,A,120,A,120,A,120,A,120,A,140,A
+148,Nauru,1731,Oilcrops,5312,Area harvested,ha,280,A,280,A,280,A,280,A,336,A,336,A,336,A,336,A,336,A
+148,Nauru,1731,Oilcrops,5419,Yield,hg/ha,46429,Fc,46429,Fc,46429,Fc,46429,Fc,44643,Fc,44643,Fc,44643,Fc,44643,Fc,46131,Fc
+148,Nauru,1731,Oilcrops,5510,Production,tonnes,1300,A,1300,A,1300,A,1300,A,1500,A,1500,A,1500,A,1500,A,1550,A
+148,Nauru,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,280,A,280,A,280,A,280,A,336,A,336,A,336,A,336,A,336,A
+148,Nauru,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,3714,Fc,3714,Fc,3714,Fc,3714,Fc,3571,Fc,3571,Fc,3571,Fc,3571,Fc,3690,Fc
+148,Nauru,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,104,A,104,A,104,A,104,A,120,A,120,A,120,A,120,A,124,A
+148,Nauru,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,280,A,280,A,280,A,280,A,336,A,336,A,336,A,336,A,336,A
+148,Nauru,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,6036,Fc,6036,Fc,6036,Fc,6036,Fc,5804,Fc,5804,Fc,5804,Fc,5804,Fc,5997,Fc
+148,Nauru,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,169,A,169,A,169,A,169,A,195,A,195,A,195,A,195,A,202,A
+148,Nauru,1735,Vegetables Primary,5312,Area harvested,ha,23,A,23,A,23,A,28,A,28,A,28,A,28,A,28,A,33,A
+148,Nauru,1735,Vegetables Primary,5419,Yield,hg/ha,65217,Fc,65217,Fc,65217,Fc,64286,Fc,64286,Fc,64286,Fc,64286,Fc,64286,Fc,63636,Fc
+148,Nauru,1735,Vegetables Primary,5510,Production,tonnes,150,A,150,A,150,A,180,A,180,A,180,A,180,A,180,A,210,A
+153,New Caledonia,486,Bananas,5312,Area harvested,ha,500,F,550,F,580,F,600,F,630,F,650,F,680,F,700,F,720,F
+153,New Caledonia,486,Bananas,5419,Yield,hg/ha,50000,Fc,45455,Fc,43103,Fc,50000,Fc,47619,Fc,46154,Fc,44118,Fc,42857,Fc,41667,Fc
+153,New Caledonia,486,Bananas,5510,Production,tonnes,2500,F,2500,F,2500,*,3000,*,3000,*,3000,*,3000,,3000,,3000,
+153,New Caledonia,125,Cassava,5312,Area harvested,ha,430,,500,F,550,F,600,F,600,F,600,F,460,F,550,F,450,F
+153,New Caledonia,125,Cassava,5419,Yield,hg/ha,69767,Fc,70000,Fc,72727,Fc,75000,Fc,75000,Fc,75000,Fc,76087,Fc,76364,Fc,77778,Fc
+153,New Caledonia,125,Cassava,5510,Production,tonnes,3000,,3500,,4000,,4500,,4500,,4500,,3500,,4200,,3500,
+153,New Caledonia,249,Coconuts,5312,Area harvested,ha,6000,F,6000,F,6000,F,6000,F,6000,F,6000,F,6000,F,6000,F,5600,F
+153,New Caledonia,249,Coconuts,5419,Yield,hg/ha,37667,Fc,32333,Fc,36833,Fc,48667,Fc,40333,Fc,51667,Fc,50000,Fc,53167,Fc,48214,Fc
+153,New Caledonia,249,Coconuts,5510,Production,tonnes,22600,F,19400,F,22100,F,29200,F,24200,F,31000,F,30000,F,31900,F,27000,F
+153,New Caledonia,656,"Coffee, green",5312,Area harvested,ha,6000,,6000,F,6000,F,6000,F,6000,F,5000,F,4000,F,3000,F,3000,F
+153,New Caledonia,656,"Coffee, green",5419,Yield,hg/ha,3750,Fc,3542,Fc,3750,Fc,4062,Fc,3667,Fc,3540,Fc,3843,Fc,2900,Fc,5400,Fc
+153,New Caledonia,656,"Coffee, green",5510,Production,tonnes,2250,,2125,,2250,,2437,,2200,,1770,,1537,,870,,1620,
+153,New Caledonia,399,Eggplants (aubergines),5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+153,New Caledonia,619,"Fruit, fresh nes",5312,Area harvested,ha,300,F,300,F,300,F,300,F,370,F,370,F,300,F,300,F,200,F
+153,New Caledonia,619,"Fruit, fresh nes",5419,Yield,hg/ha,83333,Fc,83333,Fc,66667,Fc,70000,Fc,81081,Fc,81081,Fc,73333,Fc,73333,Fc,80000,Fc
+153,New Caledonia,619,"Fruit, fresh nes",5510,Production,tonnes,2500,F,2500,F,2000,F,2100,F,3000,,3000,,2200,,2200,,1600,
+153,New Caledonia,497,Lemons and limes,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,497,Lemons and limes,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+153,New Caledonia,497,Lemons and limes,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,56,Maize,5312,Area harvested,ha,950,,850,F,800,F,750,F,700,F,650,F,600,F,550,F,500,F
+153,New Caledonia,56,Maize,5419,Yield,hg/ha,12632,Fc,14118,Fc,15000,Fc,20000,Fc,17143,Fc,20000,Fc,14167,Fc,16364,Fc,18000,Fc
+153,New Caledonia,56,Maize,5510,Production,tonnes,1200,,1200,,1200,,1500,,1200,,1300,,850,,900,,900,
+153,New Caledonia,571,"Mangoes, mangosteens, guavas",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,571,"Mangoes, mangosteens, guavas",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+153,New Caledonia,571,"Mangoes, mangosteens, guavas",5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,490,Oranges,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,490,Oranges,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+153,New Caledonia,490,Oranges,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,489,Plantains and others,5312,Area harvested,ha,700,F,700,F,700,F,750,F,750,F,750,F,750,F,750,F,750,F
+153,New Caledonia,489,Plantains and others,5419,Yield,hg/ha,35714,Fc,35714,Fc,35714,Fc,40000,Fc,40000,Fc,40000,Fc,40000,Fc,40000,Fc,40000,Fc
+153,New Caledonia,489,Plantains and others,5510,Production,tonnes,2500,F,2500,F,2500,*,3000,*,3000,*,3000,*,3000,,3000,,3000,
+153,New Caledonia,116,Potatoes,5312,Area harvested,ha,180,,180,F,130,F,120,F,150,F,150,F,150,F,150,F,160,F
+153,New Caledonia,116,Potatoes,5419,Yield,hg/ha,61111,Fc,61111,Fc,84615,Fc,91667,Fc,73333,Fc,80000,Fc,66667,Fc,80000,Fc,81250,Fc
+153,New Caledonia,116,Potatoes,5510,Production,tonnes,1100,,1100,,1100,,1100,,1100,,1200,,1000,,1200,,1300,
+153,New Caledonia,211,Pulses nes,5312,Area harvested,ha,80,F,75,F,75,F,75,F,73,F,70,F,68,F,65,F,65,F
+153,New Caledonia,211,Pulses nes,5419,Yield,hg/ha,6250,Fc,6667,Fc,6667,Fc,6667,Fc,8219,Fc,8571,Fc,7353,Fc,7692,Fc,7692,Fc
+153,New Caledonia,211,Pulses nes,5510,Production,tonnes,50,F,50,F,50,,50,,60,,60,,50,,50,,50,
+153,New Caledonia,83,Sorghum,5312,Area harvested,ha,60,F,60,F,60,F,60,F,60,F,60,F,60,F,60,F,60,F
+153,New Caledonia,83,Sorghum,5419,Yield,hg/ha,13333,Fc,13333,Fc,13333,Fc,13333,Fc,13333,Fc,13333,Fc,13333,Fc,13333,Fc,16667,Fc
+153,New Caledonia,83,Sorghum,5510,Production,tonnes,80,F,80,F,80,F,80,F,80,F,80,F,80,,80,,100,
+153,New Caledonia,122,Sweet potatoes,5312,Area harvested,ha,600,F,600,F,600,F,600,F,600,F,900,F,630,F,630,F,630,F
+153,New Caledonia,122,Sweet potatoes,5419,Yield,hg/ha,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,39683,Fc,39683,Fc,39683,Fc
+153,New Caledonia,122,Sweet potatoes,5510,Production,tonnes,3000,,3000,,3000,,3000,,3000,,4500,,2500,,2500,,2500,
+153,New Caledonia,136,Taro (cocoyam),5312,Area harvested,ha,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F
+153,New Caledonia,136,Taro (cocoyam),5419,Yield,hg/ha,30000,Fc,30000,Fc,30000,Fc,30000,Fc,30000,Fc,30000,Fc,25000,Fc,25000,Fc,25000,Fc
+153,New Caledonia,136,Taro (cocoyam),5510,Production,tonnes,3000,F,3000,F,3000,,3000,,3000,F,3000,,2500,,2500,,2500,
+153,New Caledonia,463,"Vegetables, fresh nes",5312,Area harvested,ha,900,F,900,F,900,F,950,F,1100,F,1100,F,1000,F,1000,F,1000,F
+153,New Caledonia,463,"Vegetables, fresh nes",5419,Yield,hg/ha,22222,Fc,22222,Fc,22222,Fc,23158,Fc,22727,Fc,22727,Fc,22000,Fc,22000,Fc,23000,Fc
+153,New Caledonia,463,"Vegetables, fresh nes",5510,Production,tonnes,2000,,2000,,2000,,2200,,2500,,2500,,2200,,2200,,2300,
+153,New Caledonia,222,"Walnuts, with shell",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+153,New Caledonia,222,"Walnuts, with shell",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+153,New Caledonia,567,Watermelons,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,567,Watermelons,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+153,New Caledonia,567,Watermelons,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+153,New Caledonia,15,Wheat,5312,Area harvested,ha,40,,40,F,40,F,40,F,40,F,40,F,50,F,32,F,30,F
+153,New Caledonia,15,Wheat,5419,Yield,hg/ha,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc,30000,Fc,26875,Fc,29000,Fc
+153,New Caledonia,15,Wheat,5510,Production,tonnes,100,F,100,F,100,F,100,F,100,F,100,F,150,,86,,87,
+153,New Caledonia,137,Yams,5312,Area harvested,ha,1050,F,1100,F,1100,F,1100,F,1300,F,1100,F,1100,F,1200,F,1250,F
+153,New Caledonia,137,Yams,5419,Yield,hg/ha,80952,Fc,81818,Fc,81818,Fc,81818,Fc,92308,Fc,90909,Fc,63636,Fc,83333,Fc,64000,Fc
+153,New Caledonia,137,Yams,5510,Production,tonnes,8500,,9000,,9000,,9000,,12000,,10000,,7000,,10000,,8000,
+153,New Caledonia,1717,"Cereals, Total",5312,Area harvested,ha,1050,A,950,A,900,A,850,A,800,A,750,A,710,A,642,A,590,A
+153,New Caledonia,1717,"Cereals, Total",5419,Yield,hg/ha,13143,Fc,14526,Fc,15333,Fc,19765,Fc,17250,Fc,19733,Fc,15211,Fc,16604,Fc,18424,Fc
+153,New Caledonia,1717,"Cereals, Total",5510,Production,tonnes,1380,A,1380,A,1380,A,1680,A,1380,A,1480,A,1080,A,1066,A,1087,A
+153,New Caledonia,1804,"Citrus Fruit, Total",5312,Area harvested,ha,,A,,A,,A,,A,,A,,A,,A,,A,,A
+153,New Caledonia,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+153,New Caledonia,1804,"Citrus Fruit, Total",5510,Production,tonnes,,A,,A,,A,,A,,A,,A,,A,,A,,A
+153,New Caledonia,1738,Fruit Primary,5312,Area harvested,ha,1500,A,1550,A,1580,A,1650,A,1750,A,1770,A,1730,A,1750,A,1670,A
+153,New Caledonia,1738,Fruit Primary,5419,Yield,hg/ha,50000,Fc,48387,Fc,44304,Fc,49091,Fc,51429,Fc,50847,Fc,47399,Fc,46857,Fc,45509,Fc
+153,New Caledonia,1738,Fruit Primary,5510,Production,tonnes,7500,A,7500,A,7000,A,8100,A,9000,A,9000,A,8200,A,8200,A,7600,A
+153,New Caledonia,1731,Oilcrops,5312,Area harvested,ha,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,5600,A
+153,New Caledonia,1731,Oilcrops,5419,Yield,hg/ha,37667,Fc,32333,Fc,36833,Fc,48667,Fc,40333,Fc,51667,Fc,50000,Fc,53167,Fc,48214,Fc
+153,New Caledonia,1731,Oilcrops,5510,Production,tonnes,22600,A,19400,A,22100,A,29200,A,24200,A,31000,A,30000,A,31900,A,27000,A
+153,New Caledonia,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,5600,A
+153,New Caledonia,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,3013,Fc,2587,Fc,2947,Fc,3893,Fc,3227,Fc,4133,Fc,4000,Fc,4253,Fc,3857,Fc
+153,New Caledonia,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,1808,A,1552,A,1768,A,2336,A,1936,A,2480,A,2400,A,2552,A,2160,A
+153,New Caledonia,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,6000,A,5600,A
+153,New Caledonia,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,4897,Fc,4203,Fc,4788,Fc,6327,Fc,5243,Fc,6717,Fc,6500,Fc,6912,Fc,6268,Fc
+153,New Caledonia,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,2938,A,2522,A,2873,A,3796,A,3146,A,4030,A,3900,A,4147,A,3510,A
+153,New Caledonia,1726,"Pulses, Total",5312,Area harvested,ha,80,A,75,A,75,A,75,A,73,A,70,A,68,A,65,A,65,A
+153,New Caledonia,1726,"Pulses, Total",5419,Yield,hg/ha,6250,Fc,6667,Fc,6667,Fc,6667,Fc,8219,Fc,8571,Fc,7353,Fc,7692,Fc,7692,Fc
+153,New Caledonia,1726,"Pulses, Total",5510,Production,tonnes,50,A,50,A,50,A,50,A,60,A,60,A,50,A,50,A,50,A
+153,New Caledonia,1720,"Roots and Tubers, Total",5312,Area harvested,ha,3260,A,3380,A,3380,A,3420,A,3650,A,3750,A,3340,A,3530,A,3490,A
+153,New Caledonia,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,57055,Fc,57988,Fc,59467,Fc,60234,Fc,64658,Fc,61867,Fc,49401,Fc,57790,Fc,51003,Fc
+153,New Caledonia,1720,"Roots and Tubers, Total",5510,Production,tonnes,18600,A,19600,A,20100,A,20600,A,23600,A,23200,A,16500,A,20400,A,17800,A
+153,New Caledonia,1729,"Treenuts, Total",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+153,New Caledonia,1729,"Treenuts, Total",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+153,New Caledonia,1735,Vegetables Primary,5312,Area harvested,ha,900,A,900,A,900,A,950,A,1100,A,1100,A,1000,A,1000,A,1000,A
+153,New Caledonia,1735,Vegetables Primary,5419,Yield,hg/ha,22222,Fc,22222,Fc,22222,Fc,23158,Fc,22727,Fc,22727,Fc,22000,Fc,22000,Fc,23000,Fc
+153,New Caledonia,1735,Vegetables Primary,5510,Production,tonnes,2000,A,2000,A,2000,A,2200,A,2500,A,2500,A,2200,A,2200,A,2300,A
+156,New Zealand,515,Apples,5312,Area harvested,ha,3320,F,3446,,3570,F,3800,F,3790,F,3892,,4014,,4075,,4233,
+156,New Zealand,515,Apples,5419,Yield,hg/ha,224096,Fc,271300,Fc,235294,Fc,287895,Fc,271504,Fc,291932,Fc,262588,Fc,277791,Fc,265296,Fc
+156,New Zealand,515,Apples,5510,Production,tonnes,74400,,93490,,84000,,109400,,102900,,113620,,105403,,113200,,112300,
+156,New Zealand,526,Apricots,5312,Area harvested,ha,325,F,337,,340,,372,,380,F,392,,420,,453,,469,
+156,New Zealand,526,Apricots,5419,Yield,hg/ha,113538,Fc,112166,Fc,173529,Fc,161290,Fc,125526,Fc,125000,Fc,133333,Fc,108389,Fc,106610,Fc
+156,New Zealand,526,Apricots,5510,Production,tonnes,3690,,3780,,5900,,6000,,4770,,4900,,5600,,4910,,5000,
+156,New Zealand,367,Asparagus,5312,Area harvested,ha,750,F,747,,795,,850,,850,,814,,886,,838,,940,
+156,New Zealand,367,Asparagus,5419,Yield,hg/ha,13333,Fc,13066,Fc,26415,Fc,24706,Fc,23529,Fc,19275,Fc,19740,Fc,21372,Fc,21191,Fc
+156,New Zealand,367,Asparagus,5510,Production,tonnes,1000,F,976,,2100,,2100,,2000,,1569,,1749,,1791,,1992,
+156,New Zealand,572,Avocados,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,572,Avocados,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,572,Avocados,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,44,Barley,5312,Area harvested,ha,26543,,31207,,35381,,38031,,35207,,33986,,37220,,62725,,63550,
+156,New Zealand,44,Barley,5419,Yield,hg/ha,29185,Fc,25879,Fc,26933,Fc,34446,Fc,30085,Fc,33567,Fc,36006,Fc,34968,Fc,36595,Fc
+156,New Zealand,44,Barley,5510,Production,tonnes,77467,,80760,,95293,,131000,,105920,,114080,,134014,,219339,,232560,
+156,New Zealand,414,"Beans, green",5312,Area harvested,ha,260,F,610,,650,,800,,810,,900,,1105,,621,,1011,
+156,New Zealand,414,"Beans, green",5419,Yield,hg/ha,70385,Fc,66557,Fc,92308,Fc,70000,Fc,69136,Fc,70722,Fc,60190,Fc,102882,Fc,78160,Fc
+156,New Zealand,414,"Beans, green",5510,Production,tonnes,1830,,4060,,6000,,5600,,5600,,6365,,6651,,6389,,7902,
+156,New Zealand,558,Berries nes,5312,Area harvested,ha,30,F,33,,41,,51,,61,,43,,47,,55,,71,
+156,New Zealand,558,Berries nes,5419,Yield,hg/ha,66667,Fc,59394,Fc,52683,Fc,43922,Fc,50656,Fc,49070,Fc,58511,Fc,67636,Fc,55070,Fc
+156,New Zealand,558,Berries nes,5510,Production,tonnes,200,F,196,,216,,224,,309,,211,,275,,372,,391,
+156,New Zealand,552,Blueberries,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,552,Blueberries,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,552,Blueberries,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,358,Cabbages and other brassicas,5312,Area harvested,ha,1400,,1178,,1276,,1600,,1614,,1058,,1174,,1185,,1497,
+156,New Zealand,358,Cabbages and other brassicas,5419,Yield,hg/ha,232143,Fc,241511,Fc,213715,Fc,212500,Fc,223110,Fc,235945,Fc,209123,Fc,204759,Fc,216787,Fc
+156,New Zealand,358,Cabbages and other brassicas,5510,Production,tonnes,32500,,28450,,27270,,34000,,36010,,24963,,24551,,24264,,32453,
+156,New Zealand,426,Carrots and turnips,5312,Area harvested,ha,490,,610,,770,,800,,810,,727,,768,,810,,1070,
+156,New Zealand,426,Carrots and turnips,5419,Yield,hg/ha,310204,Fc,300000,Fc,303896,Fc,305000,Fc,372840,Fc,329106,Fc,320859,Fc,312519,Fc,307075,Fc
+156,New Zealand,426,Carrots and turnips,5510,Production,tonnes,15200,,18300,,23400,,24400,,30200,,23926,,24642,,25314,,32857,
+156,New Zealand,393,Cauliflowers and broccoli,5312,Area harvested,ha,1210,,1250,,1540,,1700,,1420,,1193,,1228,,1238,,1306,
+156,New Zealand,393,Cauliflowers and broccoli,5419,Yield,hg/ha,216529,Fc,219200,Fc,204545,Fc,200000,Fc,192535,Fc,217125,Fc,213298,Fc,214612,Fc,205835,Fc
+156,New Zealand,393,Cauliflowers and broccoli,5510,Production,tonnes,26200,,27400,,31500,,34000,,27340,,25903,,26193,,26569,,26882,
+156,New Zealand,108,Cereals nes,5312,Area harvested,ha,2000,F,2000,F,2000,F,2000,F,2000,F,2300,F,2300,F,2300,F,2300,F
+156,New Zealand,108,Cereals nes,5419,Yield,hg/ha,25000,Fc,25000,Fc,25000,Fc,25000,Fc,25000,Fc,43478,Fc,43478,Fc,43478,Fc,43478,Fc
+156,New Zealand,108,Cereals nes,5510,Production,tonnes,5000,F,5000,F,5000,F,5000,F,5000,F,10000,F,10000,F,10000,F,10000,F
+156,New Zealand,531,Cherries,5312,Area harvested,ha,53,,60,F,80,F,64,,64,,61,,61,,66,,69,
+156,New Zealand,531,Cherries,5419,Yield,hg/ha,80755,Fc,66667,Fc,65000,Fc,64063,Fc,62500,Fc,68689,Fc,65574,Fc,65152,Fc,63478,Fc
+156,New Zealand,531,Cherries,5510,Production,tonnes,428,,400,,520,,410,,400,,419,,400,,430,,438,
+156,New Zealand,401,"Chillies and peppers, green",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,401,"Chillies and peppers, green",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,401,"Chillies and peppers, green",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,813,Coir,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,397,Cucumbers and gherkins,5312,Area harvested,ha,163,,84,,105,,125,,86,,105,,204,,207,,107,
+156,New Zealand,397,Cucumbers and gherkins,5419,Yield,hg/ha,285890,Fc,331905,Fc,254286,Fc,272000,Fc,423256,Fc,192667,Fc,142157,Fc,154589,Fc,224299,Fc
+156,New Zealand,397,Cucumbers and gherkins,5510,Production,tonnes,4660,,2788,,2670,,3400,,3640,,2023,,2900,,3200,,2400,
+156,New Zealand,550,Currants,5312,Area harvested,ha,25,F,24,,26,,32,,40,,38,,36,,42,,45,
+156,New Zealand,550,Currants,5419,Yield,hg/ha,40000,Fc,38333,Fc,29231,Fc,41250,Fc,45000,Fc,43684,Fc,53889,Fc,53095,Fc,49556,Fc
+156,New Zealand,550,Currants,5510,Production,tonnes,100,,92,,76,,132,,180,,166,,194,,223,,223,
+156,New Zealand,821,Fibre crops nes,5312,Area harvested,ha,,,15000,,16000,F,16000,F,16000,,16000,F,16000,F,16000,,16000,
+156,New Zealand,821,Fibre crops nes,5419,Yield,hg/ha,,,2749,Fc,2469,Fc,2524,Fc,2438,Fc,2500,Fc,2228,Fc,2500,Fc,2500,Fc
+156,New Zealand,821,Fibre crops nes,5510,Production,tonnes,,,4124,,3950,,4039,,3900,,4000,F,3564,,4000,,4000,
+156,New Zealand,773,Flax fibre and tow,5312,Area harvested,ha,213,,263,,203,,208,,115,,180,,170,F,150,F,200,
+156,New Zealand,773,Flax fibre and tow,5419,Yield,hg/ha,9624,Fc,7643,Fc,10099,Fc,9471,Fc,16783,Fc,11389,Fc,10000,Fc,8667,Fc,10150,Fc
+156,New Zealand,773,Flax fibre and tow,5510,Production,tonnes,205,,201,,205,,197,,193,,205,,170,F,130,,203,
+156,New Zealand,512,"Fruit, citrus nes",5312,Area harvested,ha,5,F,9,,15,F,30,F,40,F,54,,73,,80,,134,
+156,New Zealand,512,"Fruit, citrus nes",5419,Yield,hg/ha,18000,Fc,13333,Fc,12667,Fc,12000,Fc,13750,Fc,17593,Fc,15616,Fc,31250,Fc,27015,Fc
+156,New Zealand,512,"Fruit, citrus nes",5510,Production,tonnes,9,,12,,19,,36,,55,,95,,114,,250,,362,
+156,New Zealand,619,"Fruit, fresh nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,619,"Fruit, fresh nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,619,"Fruit, fresh nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,541,"Fruit, stone nes",5312,Area harvested,ha,2,F,2,F,3,F,4,F,5,F,6,F,9,F,13,F,18,F
+156,New Zealand,541,"Fruit, stone nes",5419,Yield,hg/ha,150000,Fc,150000,Fc,133333,Fc,125000,Fc,120000,Fc,116667,Fc,111111,Fc,107692,Fc,111111,Fc
+156,New Zealand,541,"Fruit, stone nes",5510,Production,tonnes,30,F,30,F,40,F,50,F,60,F,70,F,100,F,140,F,200,F
+156,New Zealand,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,169,,195,,154,,166,,166,,291,,320,,306,,494,
+156,New Zealand,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,68462,Fc,60154,Fc,81883,Fc,97771,Fc,134518,Fc,135464,Fc,114156,Fc,118301,Fc,68522,Fc
+156,New Zealand,603,"Fruit, tropical fresh nes",5510,Production,tonnes,1157,,1173,,1261,,1623,,2233,,3942,,3653,,3620,,3385,
+156,New Zealand,406,Garlic,5312,Area harvested,ha,100,F,100,F,100,F,100,F,100,F,100,,100,,100,,100,
+156,New Zealand,406,Garlic,5419,Yield,hg/ha,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc,15000,Fc,10000,Fc,10000,Fc,10000,Fc
+156,New Zealand,406,Garlic,5510,Production,tonnes,100,F,100,F,100,F,100,F,100,F,150,F,100,,100,,100,
+156,New Zealand,549,Gooseberries,5312,Area harvested,ha,90,F,79,,70,F,110,F,130,F,27,,26,,26,,24,
+156,New Zealand,549,Gooseberries,5419,Yield,hg/ha,75556,Fc,79620,Fc,70000,Fc,81818,Fc,84615,Fc,41852,Fc,33077,Fc,46538,Fc,38750,Fc
+156,New Zealand,549,Gooseberries,5510,Production,tonnes,680,,629,,490,,900,,1100,,113,,86,,121,,93,
+156,New Zealand,507,Grapefruit (inc. pomelos),5312,Area harvested,ha,150,F,152,,150,F,150,F,155,F,144,,154,,139,,219,
+156,New Zealand,507,Grapefruit (inc. pomelos),5419,Yield,hg/ha,182000,Fc,244737,Fc,253333,Fc,240000,Fc,240645,Fc,209028,Fc,190519,Fc,241007,Fc,127854,Fc
+156,New Zealand,507,Grapefruit (inc. pomelos),5510,Production,tonnes,2730,,3720,,3800,,3600,,3730,,3010,,2934,,3350,,2800,
+156,New Zealand,560,Grapes,5312,Area harvested,ha,477,,500,,504,,554,,654,,526,,577,,671,,728,
+156,New Zealand,560,Grapes,5419,Yield,hg/ha,111740,Fc,131160,Fc,137302,Fc,144946,Fc,132630,Fc,171103,Fc,172964,Fc,185469,Fc,211484,Fc
+156,New Zealand,560,Grapes,5510,Production,tonnes,5330,,6558,,6920,,8030,,8674,,9000,,9980,,12445,,15396,
+156,New Zealand,677,Hops,5312,Area harvested,ha,201,,185,,181,,214,,231,,235,,233,,214,,249,
+156,New Zealand,677,Hops,5419,Yield,hg/ha,18507,Fc,21784,Fc,16630,Fc,14019,Fc,20346,Fc,20681,Fc,20258,Fc,17103,Fc,21165,Fc
+156,New Zealand,677,Hops,5510,Production,tonnes,372,,403,,301,,300,,470,,486,,472,,366,,527,
+156,New Zealand,592,Kiwi fruit,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,592,Kiwi fruit,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,592,Kiwi fruit,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,407,"Leeks, other alliaceous vegetables",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,407,"Leeks, other alliaceous vegetables",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,407,"Leeks, other alliaceous vegetables",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,497,Lemons and limes,5312,Area harvested,ha,150,F,153,,145,F,145,F,145,F,143,,150,,125,,142,
+156,New Zealand,497,Lemons and limes,5419,Yield,hg/ha,117333,Fc,177124,Fc,172414,Fc,158621,Fc,179310,Fc,157203,Fc,153667,Fc,249600,Fc,159648,Fc
+156,New Zealand,497,Lemons and limes,5510,Production,tonnes,1760,,2710,,2500,,2300,,2600,,2248,,2305,,3120,,2267,
+156,New Zealand,201,Lentils,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,201,Lentils,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,201,Lentils,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,372,Lettuce and chicory,5312,Area harvested,ha,500,F,510,,730,,800,,688,,604,,652,,674,,738,
+156,New Zealand,372,Lettuce and chicory,5419,Yield,hg/ha,246000,Fc,239020,Fc,222603,Fc,225000,Fc,236337,Fc,221954,Fc,216227,Fc,205727,Fc,219336,Fc
+156,New Zealand,372,Lettuce and chicory,5510,Production,tonnes,12300,,12190,,16250,,18000,,16260,,13406,,14098,,13866,,16187,
+156,New Zealand,333,Linseed,5312,Area harvested,ha,5443,,6353,,7674,,7939,,4474,,3200,,3300,,3345,,4856,
+156,New Zealand,333,Linseed,5419,Yield,hg/ha,10270,Fc,12555,Fc,14401,Fc,13950,Fc,13887,Fc,14084,Fc,20303,Fc,17247,Fc,20925,Fc
+156,New Zealand,333,Linseed,5510,Production,tonnes,5590,,7976,,11051,,11075,,6213,,4507,,6700,,5769,,10161,
+156,New Zealand,56,Maize,5312,Area harvested,ha,2655,,2954,,3196,,3905,,3925,,3265,,3061,,5873,,7138,
+156,New Zealand,56,Maize,5419,Yield,hg/ha,38652,Fc,46862,Fc,48404,Fc,48394,Fc,59990,Fc,59283,Fc,60412,Fc,61114,Fc,71670,Fc
+156,New Zealand,56,Maize,5510,Production,tonnes,10262,,13843,,15470,,18898,,23546,,19356,,18492,,35892,,51158,
+156,New Zealand,446,"Maize, green",5312,Area harvested,ha,550,F,550,F,550,F,550,F,570,,752,,780,,920,,977,
+156,New Zealand,446,"Maize, green",5419,Yield,hg/ha,145455,Fc,145455,Fc,145455,Fc,145455,Fc,142105,Fc,114694,Fc,134615,Fc,144902,Fc,148117,Fc
+156,New Zealand,446,"Maize, green",5510,Production,tonnes,8000,F,8000,F,8000,F,8000,F,8100,,8625,,10500,,13331,,14471,
+156,New Zealand,568,"Melons, other (inc.cantaloupes)",5312,Area harvested,ha,20,,24,,28,,26,,26,,25,F,20,F,20,F,20,F
+156,New Zealand,568,"Melons, other (inc.cantaloupes)",5419,Yield,hg/ha,100000,Fc,104167,Fc,107143,Fc,103846,Fc,103846,Fc,104000,Fc,102500,Fc,100000,Fc,100000,Fc
+156,New Zealand,568,"Melons, other (inc.cantaloupes)",5510,Production,tonnes,200,,250,,300,,270,,270,,260,F,205,F,200,F,200,F
+156,New Zealand,449,Mushrooms and truffles,5312,Area harvested,ha,10,,13,,13,,13,,13,,1,,1,,3,,3,
+156,New Zealand,449,Mushrooms and truffles,5419,Yield,hg/ha,300000,Fc,476923,Fc,507692,Fc,530769,Fc,538462,Fc,7000000,Fc,8000000,Fc,1833333,Fc,2383333,Fc
+156,New Zealand,449,Mushrooms and truffles,5510,Production,tonnes,300,,620,,660,,690,,700,,700,,800,,550,,715,
+156,New Zealand,75,Oats,5312,Area harvested,ha,17588,,14035,,8449,,10926,,15690,,15663,,9310,,13759,,15783,
+156,New Zealand,75,Oats,5419,Yield,hg/ha,24236,Fc,24383,Fc,22089,Fc,25653,Fc,28839,Fc,27790,Fc,30265,Fc,32532,Fc,33039,Fc
+156,New Zealand,75,Oats,5510,Production,tonnes,42627,,34221,,18663,,28028,,45249,,43527,,28177,,44761,,52146,
+156,New Zealand,403,"Onions, dry",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,403,"Onions, dry",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,402,"Onions, shallots, green",5312,Area harvested,ha,,,580,,841,,1042,,830,,697,,790,,1021,,1400,F
+156,New Zealand,402,"Onions, shallots, green",5419,Yield,hg/ha,,,240793,Fc,277527,Fc,323417,Fc,258072,Fc,292052,Fc,312861,Fc,252615,Fc,259750,Fc
+156,New Zealand,402,"Onions, shallots, green",5510,Production,tonnes,,,13966,,23340,,33700,,21420,,20356,,24716,,25792,,36365,
+156,New Zealand,490,Oranges,5312,Area harvested,ha,160,F,192,F,210,F,235,F,261,,260,,291,,270,,348,
+156,New Zealand,490,Oranges,5419,Yield,hg/ha,20625,Fc,27083,Fc,23333,Fc,29362,Fc,24904,Fc,27115,Fc,24227,Fc,39259,Fc,33937,Fc
+156,New Zealand,490,Oranges,5510,Production,tonnes,330,,520,,490,,690,,650,,705,,705,,1060,,1181,
+156,New Zealand,534,Peaches and nectarines,5312,Area harvested,ha,1200,F,1242,,1400,F,1500,F,1400,F,1440,,1480,,1505,,1573,
+156,New Zealand,534,Peaches and nectarines,5419,Yield,hg/ha,109417,Fc,112472,Fc,150857,Fc,143733,Fc,130000,Fc,157563,Fc,159095,Fc,155216,Fc,161678,Fc
+156,New Zealand,534,Peaches and nectarines,5510,Production,tonnes,13130,,13969,,21120,,21560,,18200,,22689,,23546,,23360,,25432,
+156,New Zealand,521,Pears,5312,Area harvested,ha,560,F,562,,575,F,580,F,585,F,597,,623,,625,,627,
+156,New Zealand,521,Pears,5419,Yield,hg/ha,248214,Fc,327046,Fc,269565,Fc,308621,Fc,316239,Fc,335008,Fc,304976,Fc,313600,Fc,271132,Fc
+156,New Zealand,521,Pears,5510,Production,tonnes,13900,,18380,,15500,,17900,,18500,,20000,,19000,,19600,,17000,
+156,New Zealand,187,"Peas, dry",5312,Area harvested,ha,11458,,11343,,12069,,12111,,11020,,11649,,11057,,14028,,20285,
+156,New Zealand,187,"Peas, dry",5419,Yield,hg/ha,22107,Fc,18306,Fc,22561,Fc,24758,Fc,21679,Fc,24721,Fc,29117,Fc,25861,Fc,27911,Fc
+156,New Zealand,187,"Peas, dry",5510,Production,tonnes,25330,,20764,,27229,,29984,,23890,,28797,,32195,,36278,,56617,
+156,New Zealand,417,"Peas, green",5312,Area harvested,ha,4650,,5460,,5540,,5400,,5100,,5835,,5241,,6591,,8907,
+156,New Zealand,417,"Peas, green",5419,Yield,hg/ha,38129,Fc,27912,Fc,32671,Fc,33704,Fc,35882,Fc,31404,Fc,37157,Fc,38628,Fc,33543,Fc
+156,New Zealand,417,"Peas, green",5510,Production,tonnes,17730,,15240,,18100,,18200,,18300,,18324,,19474,,25460,,29877,
+156,New Zealand,587,Persimmons,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,587,Persimmons,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,587,Persimmons,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,536,Plums and sloes,5312,Area harvested,ha,290,F,292,,281,,300,F,320,F,312,,320,,336,,345,
+156,New Zealand,536,Plums and sloes,5419,Yield,hg/ha,110103,Fc,116267,Fc,148043,Fc,166667,Fc,110938,Fc,116635,Fc,103000,Fc,85417,Fc,104348,Fc
+156,New Zealand,536,Plums and sloes,5510,Production,tonnes,3193,,3395,,4160,,5000,,3550,,3639,,3296,,2870,,3600,
+156,New Zealand,116,Potatoes,5312,Area harvested,ha,11118,,11108,,11468,,12139,,13310,,13000,,8020,,9517,,10132,
+156,New Zealand,116,Potatoes,5419,Yield,hg/ha,211033,Fc,210649,Fc,199119,Fc,198530,Fc,217846,Fc,211335,Fc,277231,Fc,294307,Fc,301090,Fc
+156,New Zealand,116,Potatoes,5510,Production,tonnes,234626,,233989,,228350,,240995,,289953,,274736,,222339,,280092,,305064,
+156,New Zealand,211,Pulses nes,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,211,Pulses nes,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,394,"Pumpkins, squash and gourds",5312,Area harvested,ha,480,,600,,720,,665,,970,,1000,,900,,900,,1000,
+156,New Zealand,394,"Pumpkins, squash and gourds",5419,Yield,hg/ha,318750,Fc,288333,Fc,261111,Fc,240602,Fc,178351,Fc,161000,Fc,182222,Fc,182222,Fc,160000,Fc
+156,New Zealand,394,"Pumpkins, squash and gourds",5510,Production,tonnes,15300,,17300,,18800,,16000,F,17300,,16100,,16400,,16400,,16000,
+156,New Zealand,523,Quinces,5312,Area harvested,ha,17,,16,,9,,8,,8,,8,,8,,6,,4,
+156,New Zealand,523,Quinces,5419,Yield,hg/ha,211765,Fc,245000,Fc,433333,Fc,408750,Fc,385000,Fc,385000,Fc,362500,Fc,393333,Fc,545000,Fc
+156,New Zealand,523,Quinces,5510,Production,tonnes,360,,392,,390,,327,,308,,308,,290,,236,,218,
+156,New Zealand,270,Rapeseed,5312,Area harvested,ha,200,F,200,F,200,F,200,F,250,F,400,,330,,300,,300,F
+156,New Zealand,270,Rapeseed,5419,Yield,hg/ha,7500,Fc,7500,Fc,7500,Fc,7500,Fc,8000,Fc,7500,Fc,12121,Fc,13333,Fc,13333,Fc
+156,New Zealand,270,Rapeseed,5510,Production,tonnes,150,F,150,F,150,F,150,F,200,F,300,,400,,400,,400,F
+156,New Zealand,547,Raspberries,5312,Area harvested,ha,200,F,221,,230,,223,,223,,211,,210,,209,,231,
+156,New Zealand,547,Raspberries,5419,Yield,hg/ha,46250,Fc,54796,Fc,46957,Fc,45740,Fc,53812,Fc,52796,Fc,52905,Fc,53876,Fc,53074,Fc
+156,New Zealand,547,Raspberries,5510,Production,tonnes,925,,1211,,1080,,1020,,1200,,1114,,1111,,1126,,1226,
+156,New Zealand,27,"Rice, paddy",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,27,"Rice, paddy",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,30,"Rice, paddy (rice milled equivalent)",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,236,Soybeans,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,236,Soybeans,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,236,Soybeans,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,373,Spinach,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,373,Spinach,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,373,Spinach,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+156,New Zealand,544,Strawberries,5312,Area harvested,ha,80,F,127,,160,,186,,200,,192,,192,,189,,208,
+156,New Zealand,544,Strawberries,5419,Yield,hg/ha,87500,Fc,96142,Fc,108125,Fc,152688,Fc,150000,Fc,158229,Fc,175000,Fc,191164,Fc,193942,Fc
+156,New Zealand,544,Strawberries,5510,Production,tonnes,700,,1221,,1730,,2840,,3000,,3038,,3360,,3613,,4034,
+156,New Zealand,122,Sweet potatoes,5312,Area harvested,ha,160,,180,,200,,210,,382,,399,,389,,402,,482,
+156,New Zealand,122,Sweet potatoes,5419,Yield,hg/ha,177500,Fc,182111,Fc,161950,Fc,169952,Fc,112277,Fc,91178,Fc,144576,Fc,157264,Fc,150602,Fc
+156,New Zealand,122,Sweet potatoes,5510,Production,tonnes,2840,,3278,,3239,,3569,,4289,,3638,,5624,,6322,,7259,
+156,New Zealand,495,"Tangerines, mandarins, clementines, satsumas",5312,Area harvested,ha,35,F,40,,50,F,60,F,70,F,89,,101,,107,,162,
+156,New Zealand,495,"Tangerines, mandarins, clementines, satsumas",5419,Yield,hg/ha,26571,Fc,44000,Fc,36000,Fc,41667,Fc,38571,Fc,36404,Fc,35842,Fc,49533,Fc,30556,Fc
+156,New Zealand,495,"Tangerines, mandarins, clementines, satsumas",5510,Production,tonnes,93,,176,,180,,250,,270,,324,,362,,530,,495,
+156,New Zealand,826,"Tobacco, unmanufactured",5312,Area harvested,ha,1680,,1902,,2168,,2379,,2363,,2059,,1976,,2064,,2051,
+156,New Zealand,826,"Tobacco, unmanufactured",5419,Yield,hg/ha,18298,Fc,22245,Fc,18722,Fc,17886,Fc,18967,Fc,15163,Fc,12662,Fc,13522,Fc,16816,Fc
+156,New Zealand,826,"Tobacco, unmanufactured",5510,Production,tonnes,3074,,4231,,4059,,4255,,4482,,3122,,2502,,2791,,3449,
+156,New Zealand,388,Tomatoes,5312,Area harvested,ha,1125,,896,,991,,1085,,1083,,1057,,1078,,1370,,1393,
+156,New Zealand,388,Tomatoes,5419,Yield,hg/ha,329778,Fc,506663,Fc,511604,Fc,425806,Fc,460757,Fc,349678,Fc,349703,Fc,368226,Fc,356583,Fc
+156,New Zealand,388,Tomatoes,5510,Production,tonnes,37100,,45397,,50700,,46200,,49900,,36961,,37698,,50447,,49672,
+156,New Zealand,463,"Vegetables, fresh nes",5312,Area harvested,ha,3253,,3250,,2525,,3640,,3700,,489,,566,,577,,781,
+156,New Zealand,463,"Vegetables, fresh nes",5419,Yield,hg/ha,150704,Fc,123077,Fc,158539,Fc,114560,Fc,108108,Fc,229673,Fc,227898,Fc,242184,Fc,234341,Fc
+156,New Zealand,463,"Vegetables, fresh nes",5510,Production,tonnes,49024,,40000,,40031,,41700,,40000,,11231,,12899,,13974,,18302,
+156,New Zealand,420,"Vegetables, leguminous nes",5312,Area harvested,ha,160,,140,,200,,240,,243,,200,,200,,200,,100,
+156,New Zealand,420,"Vegetables, leguminous nes",5419,Yield,hg/ha,75000,Fc,80000,Fc,65000,Fc,83333,Fc,82305,Fc,75000,Fc,75000,Fc,75000,Fc,20000,Fc
+156,New Zealand,420,"Vegetables, leguminous nes",5510,Production,tonnes,1200,,1120,,1300,,2000,,2000,,1500,,1500,,1500,,200,
+156,New Zealand,222,"Walnuts, with shell",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+156,New Zealand,222,"Walnuts, with shell",5510,Production,tonnes,178,,152,,180,,150,,130,,100,,100,,70,,70,
+156,New Zealand,567,Watermelons,5312,Area harvested,ha,20,,30,,40,,40,,36,,40,F,40,F,40,F,50,F
+156,New Zealand,567,Watermelons,5419,Yield,hg/ha,100000,Fc,100000,Fc,90000,Fc,85000,Fc,102778,Fc,100000,Fc,100000,Fc,100000,Fc,90000,Fc
+156,New Zealand,567,Watermelons,5510,Production,tonnes,200,,300,,360,,340,,370,,400,F,400,F,400,F,450,F
+156,New Zealand,15,Wheat,5312,Area harvested,ha,75589,,75387,,91356,,82540,,74460,,80740,,93304,,126649,,129737,
+156,New Zealand,15,Wheat,5419,Yield,hg/ha,33517,Fc,28285,Fc,27277,Fc,33195,Fc,33618,Fc,36138,Fc,37272,Fc,34926,Fc,35352,Fc
+156,New Zealand,15,Wheat,5510,Production,tonnes,253349,,213233,,249188,,273990,,250320,,291778,,347760,,442334,,458642,
+156,New Zealand,1717,"Cereals, Total",5312,Area harvested,ha,124375,A,125583,A,140382,A,137402,A,131282,A,135954,A,145195,A,211306,A,218508,A
+156,New Zealand,1717,"Cereals, Total",5419,Yield,hg/ha,31253,Fc,27636,Fc,27326,Fc,33254,Fc,32757,Fc,35213,Fc,37084,Fc,35604,Fc,36818,Fc
+156,New Zealand,1717,"Cereals, Total",5510,Production,tonnes,388705,A,347057,A,383614,A,456916,A,430035,A,478741,A,538443,A,752326,A,804506,A
+156,New Zealand,1804,"Citrus Fruit, Total",5312,Area harvested,ha,500,A,546,A,570,A,620,A,671,A,690,A,769,A,721,A,1005,A
+156,New Zealand,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,98440,Fc,130733,Fc,122614,Fc,110903,Fc,108867,Fc,92493,Fc,83485,Fc,115257,Fc,70697,Fc
+156,New Zealand,1804,"Citrus Fruit, Total",5510,Production,tonnes,4922,A,7138,A,6989,A,6876,A,7305,A,6382,A,6420,A,8310,A,7105,A
+156,New Zealand,1753,Fibre Crops Primary,5312,Area harvested,ha,213,A,15263,A,16203,A,16208,A,16115,A,16180,A,16170,A,16150,A,16200,A
+156,New Zealand,1753,Fibre Crops Primary,5419,Yield,hg/ha,9624,Fc,2834,Fc,2564,Fc,2614,Fc,2540,Fc,2599,Fc,2309,Fc,2557,Fc,2594,Fc
+156,New Zealand,1753,Fibre Crops Primary,5510,Production,tonnes,205,A,4325,A,4155,A,4236,A,4093,A,4205,A,3734,A,4130,A,4203,A
+156,New Zealand,1738,Fruit Primary,5312,Area harvested,ha,7378,A,7736,A,8081,A,8636,A,8759,A,8791,A,9172,A,9358,A,10214,A
+156,New Zealand,1738,Fruit Primary,5419,Yield,hg/ha,167451,Fc,197265,Fc,186922,Fc,211790,Fc,197887,Fc,216438,Fc,199868,Fc,208566,Fc,192570,Fc
+156,New Zealand,1738,Fruit Primary,5510,Production,tonnes,123545,A,152604,A,151052,A,182902,A,173329,A,190271,A,183319,A,195176,A,196691,A
+156,New Zealand,1731,Oilcrops,5312,Area harvested,ha,5643,A,6553,A,7874,A,8139,A,4724,A,3600,A,3630,A,3645,A,5156,A
+156,New Zealand,1731,Oilcrops,5419,Yield,hg/ha,10172,Fc,12400,Fc,14225,Fc,13792,Fc,13575,Fc,13353,Fc,19559,Fc,16925,Fc,20483,Fc
+156,New Zealand,1731,Oilcrops,5510,Production,tonnes,5740,A,8126,A,11201,A,11225,A,6413,A,4807,A,7100,A,6169,A,10561,A
+156,New Zealand,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,5643,A,6553,A,7874,A,8139,A,4724,A,3600,A,3630,A,3645,A,5156,A
+156,New Zealand,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,6400,Fc,7805,Fc,8956,Fc,8683,Fc,8540,Fc,8387,Fc,12289,Fc,10630,Fc,12881,Fc
+156,New Zealand,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,3612,A,5115,A,7052,A,7067,A,4034,A,3019,A,4461,A,3874,A,6641,A
+156,New Zealand,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,5643,A,6553,A,7874,A,8139,A,4724,A,3600,A,3630,A,3645,A,5156,A
+156,New Zealand,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,3568,Fc,4347,Fc,4985,Fc,4833,Fc,4764,Fc,4698,Fc,6879,Fc,5957,Fc,7192,Fc
+156,New Zealand,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,2013,A,2849,A,3925,A,3933,A,2251,A,1691,A,2497,A,2171,A,3708,A
+156,New Zealand,1726,"Pulses, Total",5312,Area harvested,ha,11458,A,11343,A,12069,A,12111,A,11020,A,11649,A,11057,A,14028,A,20285,A
+156,New Zealand,1726,"Pulses, Total",5419,Yield,hg/ha,22107,Fc,18306,Fc,22561,Fc,24758,Fc,21679,Fc,24721,Fc,29117,Fc,25861,Fc,27911,Fc
+156,New Zealand,1726,"Pulses, Total",5510,Production,tonnes,25330,A,20764,A,27229,A,29984,A,23890,A,28797,A,32195,A,36278,A,56617,A
+156,New Zealand,1720,"Roots and Tubers, Total",5312,Area harvested,ha,11278,A,11288,A,11668,A,12349,A,13692,A,13399,A,8409,A,9919,A,10614,A
+156,New Zealand,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,210557,Fc,210194,Fc,198482,Fc,198044,Fc,214901,Fc,207757,Fc,271094,Fc,288753,Fc,294256,Fc
+156,New Zealand,1720,"Roots and Tubers, Total",5510,Production,tonnes,237466,A,237267,A,231589,A,244564,A,294242,A,278374,A,227963,A,286414,A,312323,A
+156,New Zealand,1729,"Treenuts, Total",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+156,New Zealand,1729,"Treenuts, Total",5510,Production,tonnes,178,A,152,A,180,A,150,A,130,A,100,A,100,A,70,A,70,A
+156,New Zealand,1735,Vegetables Primary,5312,Area harvested,ha,15101,A,16578,A,17346,A,19410,A,18887,A,15532,A,15673,A,17255,A,21330,A
+156,New Zealand,1735,Vegetables Primary,5419,Yield,hg/ha,147304,Fc,142301,Fc,155783,Fc,148423,Fc,147652,Fc,136558,Fc,143477,Fc,144275,Fc,134259,Fc
+156,New Zealand,1735,Vegetables Primary,5510,Production,tonnes,222444,A,235907,A,270221,A,288090,A,278870,A,212102,A,224871,A,248947,A,286375,A
+160,Niue,486,Bananas,5312,Area harvested,ha,110,F,101,,101,,101,,111,,111,,111,,111,,110,F
+160,Niue,486,Bananas,5419,Yield,hg/ha,20455,Fc,14851,Fc,17327,Fc,25743,Fc,19820,Fc,38739,Fc,40541,Fc,45045,Fc,45455,Fc
+160,Niue,486,Bananas,5510,Production,tonnes,225,F,150,F,175,F,260,F,220,F,430,F,450,F,500,F,500,F
+160,Niue,125,Cassava,5312,Area harvested,ha,10,F,10,F,10,F,10,F,10,F,10,,10,,10,,10,
+160,Niue,125,Cassava,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,45000,Fc,48000,Fc,48000,Fc,50000,Fc
+160,Niue,125,Cassava,5510,Production,tonnes,100,F,100,F,100,F,100,F,100,F,45,F,48,F,48,F,50,F
+160,Niue,249,Coconuts,5312,Area harvested,ha,2000,F,2000,F,2200,F,2500,F,2000,F,2023,,2023,,2023,,2023,
+160,Niue,249,Coconuts,5419,Yield,hg/ha,11850,Fc,16250,Fc,21682,Fc,24000,Fc,25000,Fc,19773,Fc,17301,Fc,14829,Fc,13841,Fc
+160,Niue,249,Coconuts,5510,Production,tonnes,2370,F,3250,F,4770,F,6000,F,5000,F,4000,F,3500,F,3000,F,2800,F
+160,Niue,512,"Fruit, citrus nes",5312,Area harvested,ha,4,F,4,F,5,F,6,F,7,F,,,,,,,,
+160,Niue,512,"Fruit, citrus nes",5419,Yield,hg/ha,27500,Fc,32500,Fc,30000,Fc,30000,Fc,28571,Fc,,,,,,,,
+160,Niue,512,"Fruit, citrus nes",5510,Production,tonnes,11,F,13,F,15,F,18,F,20,F,,,,,,,,
+160,Niue,619,"Fruit, fresh nes",5312,Area harvested,ha,,,,,,,,,,,260,F,280,F,300,F,320,F
+160,Niue,619,"Fruit, fresh nes",5419,Yield,hg/ha,,,,,,,,,,,4423,Fc,4286,Fc,4333,Fc,4844,Fc
+160,Niue,619,"Fruit, fresh nes",5510,Production,tonnes,65,F,70,F,75,F,80,F,85,F,115,F,120,F,130,F,155,F
+160,Niue,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,4,F,4,F,4,F,4,F,4,F,,,,,,,100,F
+160,Niue,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,10000,Fc,10000,Fc,12500,Fc,12500,Fc,15000,Fc,,,,,,,15000,Fc
+160,Niue,603,"Fruit, tropical fresh nes",5510,Production,tonnes,4,F,4,F,5,F,5,F,6,F,,,,,,,150,F
+160,Niue,497,Lemons and limes,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+160,Niue,497,Lemons and limes,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+160,Niue,497,Lemons and limes,5510,Production,tonnes,,,,,,,,,,,90,F,100,F,110,F,120,F
+160,Niue,122,Sweet potatoes,5312,Area harvested,ha,51,,51,,51,,51,,26,,26,,20,,26,,25,F
+160,Niue,122,Sweet potatoes,5419,Yield,hg/ha,88235,Fc,74510,Fc,78431,Fc,88235,Fc,134615,Fc,134615,Fc,200000,Fc,173077,Fc,140000,Fc
+160,Niue,122,Sweet potatoes,5510,Production,tonnes,450,F,380,F,400,F,450,F,350,F,350,F,400,F,450,F,350,F
+160,Niue,136,Taro (cocoyam),5312,Area harvested,ha,142,,142,,142,,142,,142,,142,,142,,142,,142,
+160,Niue,136,Taro (cocoyam),5419,Yield,hg/ha,49296,Fc,49296,Fc,49296,Fc,49296,Fc,49296,Fc,49296,Fc,49296,Fc,49296,Fc,49296,Fc
+160,Niue,136,Taro (cocoyam),5510,Production,tonnes,700,F,700,F,700,F,700,F,700,F,700,F,700,F,700,F,700,F
+160,Niue,463,"Vegetables, fresh nes",5312,Area harvested,ha,14,F,15,F,15,F,16,F,17,F,17,F,18,F,19,F,20,F
+160,Niue,463,"Vegetables, fresh nes",5419,Yield,hg/ha,71429,Fc,70000,Fc,73333,Fc,71875,Fc,70588,Fc,73529,Fc,72222,Fc,71053,Fc,70000,Fc
+160,Niue,463,"Vegetables, fresh nes",5510,Production,tonnes,100,F,105,F,110,F,115,F,120,F,125,F,130,F,135,F,140,F
+160,Niue,137,Yams,5312,Area harvested,ha,10,F,10,F,10,F,10,F,10,F,10,,10,,10,,10,
+160,Niue,137,Yams,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc
+160,Niue,137,Yams,5510,Production,tonnes,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F
+160,Niue,1804,"Citrus Fruit, Total",5312,Area harvested,ha,4,A,4,A,5,A,6,A,7,A,,A,,A,,A,,A
+160,Niue,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,27500,Fc,32500,Fc,30000,Fc,30000,Fc,28571,Fc,,,,,,,,
+160,Niue,1804,"Citrus Fruit, Total",5510,Production,tonnes,11,A,13,A,15,A,18,A,20,A,90,A,100,A,110,A,120,A
+160,Niue,1738,Fruit Primary,5312,Area harvested,ha,118,A,109,A,110,A,111,A,122,A,371,A,391,A,411,A,530,A
+160,Niue,1738,Fruit Primary,5419,Yield,hg/ha,25847,Fc,21743,Fc,24545,Fc,32703,Fc,27131,Fc,17116,Fc,17136,Fc,18005,Fc,17453,Fc
+160,Niue,1738,Fruit Primary,5510,Production,tonnes,305,A,237,A,270,A,363,A,331,A,635,A,670,A,740,A,925,A
+160,Niue,1731,Oilcrops,5312,Area harvested,ha,2000,A,2000,A,2200,A,2500,A,2000,A,2023,A,2023,A,2023,A,2023,A
+160,Niue,1731,Oilcrops,5419,Yield,hg/ha,11850,Fc,16250,Fc,21682,Fc,24000,Fc,25000,Fc,19773,Fc,17301,Fc,14829,Fc,13841,Fc
+160,Niue,1731,Oilcrops,5510,Production,tonnes,2370,A,3250,A,4770,A,6000,A,5000,A,4000,A,3500,A,3000,A,2800,A
+160,Niue,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,2000,A,2000,A,2200,A,2500,A,2000,A,2023,A,2023,A,2023,A,2023,A
+160,Niue,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,948,Fc,1300,Fc,1735,Fc,1920,Fc,2000,Fc,1582,Fc,1384,Fc,1186,Fc,1107,Fc
+160,Niue,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,190,A,260,A,382,A,480,A,400,A,320,A,280,A,240,A,224,A
+160,Niue,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,2000,A,2000,A,2200,A,2500,A,2000,A,2023,A,2023,A,2023,A,2023,A
+160,Niue,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,1541,Fc,2113,Fc,2819,Fc,3120,Fc,3250,Fc,2570,Fc,2249,Fc,1928,Fc,1799,Fc
+160,Niue,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,308,A,423,A,620,A,780,A,650,A,520,A,455,A,390,A,364,A
+160,Niue,1720,"Roots and Tubers, Total",5312,Area harvested,ha,213,A,213,A,213,A,213,A,188,A,188,A,182,A,188,A,187,A
+160,Niue,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,63380,Fc,60094,Fc,61033,Fc,63380,Fc,66489,Fc,63564,Fc,68571,Fc,69043,Fc,64171,Fc
+160,Niue,1720,"Roots and Tubers, Total",5510,Production,tonnes,1350,A,1280,A,1300,A,1350,A,1250,A,1195,A,1248,A,1298,A,1200,A
+160,Niue,1735,Vegetables Primary,5312,Area harvested,ha,14,A,15,A,15,A,16,A,17,A,17,A,18,A,19,A,20,A
+160,Niue,1735,Vegetables Primary,5419,Yield,hg/ha,71429,Fc,70000,Fc,73333,Fc,71875,Fc,70588,Fc,73529,Fc,72222,Fc,71053,Fc,70000,Fc
+160,Niue,1735,Vegetables Primary,5510,Production,tonnes,100,A,105,A,110,A,115,A,120,A,125,A,130,A,135,A,140,A
+168,Papua New Guinea,486,Bananas,5312,Area harvested,ha,24700,*,25400,F,26300,F,27100,F,26000,F,27200,F,27600,F,29800,F,30000,F
+168,Papua New Guinea,486,Bananas,5419,Yield,hg/ha,125506,Fc,125984,Fc,125475,Fc,125461,Fc,125000,Fc,125000,Fc,132246,Fc,125000,Fc,126667,Fc
+168,Papua New Guinea,486,Bananas,5510,Production,tonnes,310000,F,320000,F,330000,F,340000,F,325000,F,340000,F,365000,F,372500,F,380000,F
+168,Papua New Guinea,414,"Beans, green",5312,Area harvested,ha,56,,38,,30,,16,,11,,16,,15,,15,,10,
+168,Papua New Guinea,414,"Beans, green",5419,Yield,hg/ha,13750,Fc,19211,Fc,22667,Fc,25625,Fc,40909,Fc,33125,Fc,32000,Fc,32000,Fc,14000,Fc
+168,Papua New Guinea,414,"Beans, green",5510,Production,tonnes,77,,73,,68,,41,,45,,53,,48,,48,,14,
+168,Papua New Guinea,558,Berries nes,5312,Area harvested,ha,10500,F,10500,F,10500,F,11000,F,11500,F,11500,F,12000,F,12500,F,12500,F
+168,Papua New Guinea,558,Berries nes,5419,Yield,hg/ha,47619,Fc,48571,Fc,49524,Fc,48182,Fc,47826,Fc,49565,Fc,49167,Fc,49600,Fc,52000,Fc
+168,Papua New Guinea,558,Berries nes,5510,Production,tonnes,50000,F,51000,F,52000,F,53000,F,55000,F,57000,F,59000,F,62000,F,65000,F
+168,Papua New Guinea,125,Cassava,5312,Area harvested,ha,5300,F,5500,F,5700,F,5900,F,6100,F,6300,F,6500,F,6700,F,6900,F
+168,Papua New Guinea,125,Cassava,5419,Yield,hg/ha,99623,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,101449,Fc
+168,Papua New Guinea,125,Cassava,5510,Production,tonnes,52800,,55000,F,57000,F,59000,F,61000,F,63000,F,65000,F,67000,F,70000,F
+168,Papua New Guinea,689,"Chillies and peppers, dry",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+168,Papua New Guinea,689,"Chillies and peppers, dry",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+168,Papua New Guinea,689,"Chillies and peppers, dry",5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+168,Papua New Guinea,661,"Cocoa, beans",5312,Area harvested,ha,27465,*,30690,*,32000,F,56300,,40000,F,37000,,45000,*,52400,,55396,
+168,Papua New Guinea,661,"Cocoa, beans",5419,Yield,hg/ha,3376,Fc,4562,Fc,4844,Fc,3323,Fc,5110,Fc,5189,Fc,4756,Fc,4561,Fc,4802,Fc
+168,Papua New Guinea,661,"Cocoa, beans",5510,Production,tonnes,9271,*,14000,,15500,,18706,,20438,,19200,,21400,,23900,,26600,
+168,Papua New Guinea,249,Coconuts,5312,Area harvested,ha,245000,F,250000,F,250000,F,250000,F,250000,F,250000,F,253000,F,248763,,251062,
+168,Papua New Guinea,249,Coconuts,5419,Yield,hg/ha,24898,Fc,24800,Fc,26360,Fc,26320,Fc,27640,Fc,28400,Fc,26008,Fc,28260,Fc,28798,Fc
+168,Papua New Guinea,249,Coconuts,5510,Production,tonnes,610000,F,620000,F,659000,F,658000,F,691000,F,710000,F,658000,F,703000,F,723000,F
+168,Papua New Guinea,656,"Coffee, green",5312,Area harvested,ha,5000,*,5000,*,6000,*,8000,*,9000,*,12000,*,16000,*,18207,,19987,
+168,Papua New Guinea,656,"Coffee, green",5419,Yield,hg/ha,5040,Fc,8280,Fc,8800,Fc,9375,Fc,10267,Fc,9750,Fc,9825,Fc,8002,Fc,10746,Fc
+168,Papua New Guinea,656,"Coffee, green",5510,Production,tonnes,2520,*,4140,*,5280,*,7500,*,9240,*,11700,*,15720,*,14570,,21478,
+168,Papua New Guinea,619,"Fruit, fresh nes",5312,Area harvested,ha,36000,F,37000,F,37000,F,38000,F,39500,F,42000,F,42000,F,43000,F,44500,F
+168,Papua New Guinea,619,"Fruit, fresh nes",5419,Yield,hg/ha,80556,Fc,81081,Fc,81081,Fc,81579,Fc,81013,Fc,80952,Fc,80952,Fc,81395,Fc,80899,Fc
+168,Papua New Guinea,619,"Fruit, fresh nes",5510,Production,tonnes,290000,F,300000,F,300000,F,310000,F,320000,F,340000,F,340000,F,350000,F,360000,F
+168,Papua New Guinea,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,100,F,100,F,100,F,100,F,100,F,100,F,105,F,65,F,35,F
+168,Papua New Guinea,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,97385,Fc,95429,Fc
+168,Papua New Guinea,603,"Fruit, tropical fresh nes",5510,Production,tonnes,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F,1050,F,633,,334,
+168,Papua New Guinea,242,"Groundnuts, with shell",5312,Area harvested,ha,2612,,2651,,2933,,3115,,2537,,2052,,2300,F,2390,*,2350,*
+168,Papua New Guinea,242,"Groundnuts, with shell",5419,Yield,hg/ha,12936,Fc,14066,Fc,7968,Fc,6841,Fc,6401,Fc,8918,Fc,9565,Fc,8870,Fc,7106,Fc
+168,Papua New Guinea,242,"Groundnuts, with shell",5510,Production,tonnes,3379,,3729,,2337,,2131,,1624,,1830,,2200,F,2120,,1670,
+168,Papua New Guinea,56,Maize,5312,Area harvested,ha,130,,99,,97,,104,,82,,62,,56,F,51,,71,
+168,Papua New Guinea,56,Maize,5419,Yield,hg/ha,9154,Fc,16566,Fc,11959,Fc,10865,Fc,12805,Fc,13226,Fc,13750,Fc,13725,Fc,9718,Fc
+168,Papua New Guinea,56,Maize,5510,Production,tonnes,119,,164,,116,,113,,105,,82,,77,F,70,,69,
+168,Papua New Guinea,446,"Maize, green",5312,Area harvested,ha,6192,*,6500,F,7000,F,7300,F,7500,F,7800,F,8000,F,8500,F,8200,F
+168,Papua New Guinea,446,"Maize, green",5419,Yield,hg/ha,100090,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc,100000,Fc
+168,Papua New Guinea,446,"Maize, green",5510,Production,tonnes,61976,*,65000,F,70000,F,73000,F,75000,F,78000,F,80000,F,85000,F,82000,F
+168,Papua New Guinea,702,"Nutmeg, mace and cardamoms",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+168,Papua New Guinea,702,"Nutmeg, mace and cardamoms",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+168,Papua New Guinea,702,"Nutmeg, mace and cardamoms",5510,Production,tonnes,,,,M,,M,,M,,M,,M,,M,,M,,M
+168,Papua New Guinea,234,Nuts nes,5312,Area harvested,ha,4000,F,4200,F,4400,F,4500,F,4600,F,4800,F,5000,F,5200,F,5400,F
+168,Papua New Guinea,234,Nuts nes,5419,Yield,hg/ha,5335,Fc,5000,Fc,5000,Fc,5111,Fc,5217,Fc,5208,Fc,5200,Fc,5192,Fc,5185,Fc
+168,Papua New Guinea,234,Nuts nes,5510,Production,tonnes,2134,*,2100,F,2200,F,2300,F,2400,F,2500,F,2600,F,2700,F,2800,F
+168,Papua New Guinea,254,Oil palm fruit,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+168,Papua New Guinea,254,Oil palm fruit,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+168,Papua New Guinea,254,Oil palm fruit,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+168,Papua New Guinea,574,Pineapples,5312,Area harvested,ha,240,,250,F,260,F,270,F,280,F,275,F,290,F,275,F,315,F
+168,Papua New Guinea,574,Pineapples,5419,Yield,hg/ha,212500,Fc,210000,Fc,207692,Fc,205556,Fc,203571,Fc,200000,Fc,200000,Fc,200000,Fc,200000,Fc
+168,Papua New Guinea,574,Pineapples,5510,Production,tonnes,5100,,5250,F,5400,F,5550,F,5700,F,5500,F,5800,F,5500,F,6300,F
+168,Papua New Guinea,116,Potatoes,5312,Area harvested,ha,13,,15,F,21,,14,,9,,9,,30,,5,,2,
+168,Papua New Guinea,116,Potatoes,5419,Yield,hg/ha,67692,Fc,63333,Fc,51905,Fc,37143,Fc,38889,Fc,38889,Fc,55667,Fc,34000,Fc,10000,Fc
+168,Papua New Guinea,116,Potatoes,5510,Production,tonnes,88,,95,F,109,,52,,35,,35,,167,,17,,2,
+168,Papua New Guinea,211,Pulses nes,5312,Area harvested,ha,1100,F,1200,F,1300,F,1400,F,1500,F,1600,F,1700,F,1800,F,1900,F
+168,Papua New Guinea,211,Pulses nes,5419,Yield,hg/ha,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc
+168,Papua New Guinea,211,Pulses nes,5510,Production,tonnes,550,F,600,F,650,F,700,F,750,F,800,F,850,F,900,F,950,F
+168,Papua New Guinea,394,"Pumpkins, squash and gourds",5312,Area harvested,ha,46,,47,,30,,38,,37,,39,,19,,19,,12,
+168,Papua New Guinea,394,"Pumpkins, squash and gourds",5419,Yield,hg/ha,42609,Fc,44894,Fc,39000,Fc,33158,Fc,20270,Fc,22821,Fc,52632,Fc,54211,Fc,46667,Fc
+168,Papua New Guinea,394,"Pumpkins, squash and gourds",5510,Production,tonnes,196,,211,,117,,126,,75,,89,,100,,103,,56,
+168,Papua New Guinea,754,"Pyrethrum, dried",5312,Area harvested,ha,150,F,270,F,400,F,500,F,600,F,600,F,1200,F,932,,1209,
+168,Papua New Guinea,754,"Pyrethrum, dried",5419,Yield,hg/ha,3333,Fc,3704,Fc,3750,Fc,4000,Fc,4167,Fc,4800,Fc,4917,Fc,4979,Fc,3342,Fc
+168,Papua New Guinea,754,"Pyrethrum, dried",5510,Production,tonnes,50,F,100,F,150,F,200,F,250,F,288,*,590,*,464,,404,
+168,Papua New Guinea,27,"Rice, paddy",5312,Area harvested,ha,450,*,500,F,500,F,500,F,500,F,500,F,500,F,500,F,620,F
+168,Papua New Guinea,27,"Rice, paddy",5419,Yield,hg/ha,35556,Fc,32000,Fc,32000,Fc,30000,Fc,30000,Fc,30000,Fc,30000,Fc,29420,Fc,28919,Fc
+168,Papua New Guinea,27,"Rice, paddy",5510,Production,tonnes,1600,*,1600,F,1600,F,1500,F,1500,F,1500,F,1500,F,1471,,1793,
+168,Papua New Guinea,30,"Rice, paddy (rice milled equivalent)",5510,Production,tonnes,1067,Fc,1067,Fc,1067,Fc,1001,Fc,1001,Fc,1001,Fc,1001,Fc,981,Fc,1196,Fc
+168,Papua New Guinea,149,Roots and tubers nes,5312,Area harvested,ha,10500,F,10700,F,10600,F,11000,F,11300,F,11600,F,12000,F,12400,F,12800,F
+168,Papua New Guinea,149,Roots and tubers nes,5419,Yield,hg/ha,160000,Fc,160748,Fc,160377,Fc,168182,Fc,161062,Fc,163793,Fc,160000,Fc,157258,Fc,153906,Fc
+168,Papua New Guinea,149,Roots and tubers nes,5510,Production,tonnes,168000,F,172000,F,170000,F,185000,F,182000,F,190000,F,192000,F,195000,F,197000,F
+168,Papua New Guinea,836,"Rubber, natural",5312,Area harvested,ha,9065,,9200,,9100,,9783,,9600,,10651,,10613,,11086,,10833,
+168,Papua New Guinea,836,"Rubber, natural",5419,Yield,hg/ha,4787,Fc,4974,Fc,5314,Fc,5131,Fc,5485,Fc,5821,Fc,5206,Fc,5246,Fc,5510,Fc
+168,Papua New Guinea,836,"Rubber, natural",5510,Production,tonnes,4339,,4576,,4836,,5020,,5266,,6200,,5525,,5816,,5969,
+168,Papua New Guinea,83,Sorghum,5312,Area harvested,ha,79,,129,,140,,258,,180,,316,,380,F,436,,658,
+168,Papua New Guinea,83,Sorghum,5419,Yield,hg/ha,16582,Fc,9845,Fc,11071,Fc,6783,Fc,15611,Fc,8386,Fc,9211,Fc,10000,Fc,5912,Fc
+168,Papua New Guinea,83,Sorghum,5510,Production,tonnes,131,,127,,155,,175,,281,,265,,350,F,436,,389,
+168,Papua New Guinea,723,Spices nes,5312,Area harvested,ha,10,F,10,F,15,F,15,F,15,F,20,F,20,F,20,F,25,F
+168,Papua New Guinea,723,Spices nes,5419,Yield,hg/ha,5000,Fc,5000,Fc,6667,Fc,6667,Fc,6667,Fc,7500,Fc,7500,Fc,7500,Fc,8000,Fc
+168,Papua New Guinea,723,Spices nes,5510,Production,tonnes,5,F,5,F,10,F,10,F,10,F,15,F,15,F,15,F,20,F
+168,Papua New Guinea,156,Sugar cane,5312,Area harvested,ha,195,F,195,F,200,F,200,F,200,F,200,F,205,F,205,F,210,F
+168,Papua New Guinea,156,Sugar cane,5419,Yield,hg/ha,400000,Fc,400000,Fc,395000,Fc,395000,Fc,400000,Fc,400000,Fc,395122,Fc,400000,Fc,395238,Fc
+168,Papua New Guinea,156,Sugar cane,5510,Production,tonnes,7800,F,7800,F,7900,F,7900,F,8000,F,8000,F,8100,F,8200,F,8300,F
+168,Papua New Guinea,122,Sweet potatoes,5312,Area harvested,ha,73710,,74000,F,74000,F,75000,F,75000,F,75000,F,76000,F,78000,F,80000,F
+168,Papua New Guinea,122,Sweet potatoes,5419,Yield,hg/ha,40022,Fc,40000,Fc,40000,Fc,39733,Fc,40000,Fc,42000,Fc,42105,Fc,41026,Fc,41250,Fc
+168,Papua New Guinea,122,Sweet potatoes,5510,Production,tonnes,295000,F,296000,F,296000,F,298000,F,300000,F,315000,F,320000,F,320000,F,330000,F
+168,Papua New Guinea,136,Taro (cocoyam),5312,Area harvested,ha,18050,,18600,F,19200,F,20000,F,21000,F,21200,F,21800,F,21900,F,22200,F
+168,Papua New Guinea,136,Taro (cocoyam),5419,Yield,hg/ha,67036,Fc,67204,Fc,67188,Fc,67500,Fc,66667,Fc,67453,Fc,66514,Fc,67123,Fc,67117,Fc
+168,Papua New Guinea,136,Taro (cocoyam),5510,Production,tonnes,121000,F,125000,F,129000,F,135000,F,140000,F,143000,F,145000,F,147000,F,149000,F
+168,Papua New Guinea,667,Tea,5312,Area harvested,ha,20,,20,,20,,20,,20,,20,,100,,200,F,826,
+168,Papua New Guinea,667,Tea,5419,Yield,hg/ha,5000,Fc,5000,Fc,5000,Fc,5000,Fc,7500,Fc,7500,Fc,3900,Fc,3700,Fc,3995,Fc
+168,Papua New Guinea,667,Tea,5510,Production,tonnes,10,,10,,10,,10,,15,,15,,39,,74,,330,
+168,Papua New Guinea,388,Tomatoes,5312,Area harvested,ha,43,,40,,26,,17,,10,,17,,16,,15,,13,
+168,Papua New Guinea,388,Tomatoes,5419,Yield,hg/ha,14419,Fc,20000,Fc,27308,Fc,41765,Fc,50000,Fc,37059,Fc,41250,Fc,44000,Fc,34615,Fc
+168,Papua New Guinea,388,Tomatoes,5510,Production,tonnes,62,,80,,71,,71,,50,,63,,66,,66,,45,
+168,Papua New Guinea,692,Vanilla,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+168,Papua New Guinea,692,Vanilla,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+168,Papua New Guinea,692,Vanilla,5510,Production,tonnes,,M,,M,,M,,M,,M,,M,,M,,M,,M
+168,Papua New Guinea,463,"Vegetables, fresh nes",5312,Area harvested,ha,6100,*,7000,F,7200,F,7300,F,7500,F,7600,F,7800,F,7900,F,8100,F
+168,Papua New Guinea,463,"Vegetables, fresh nes",5419,Yield,hg/ha,163934,Fc,160000,Fc,159722,Fc,160274,Fc,160000,Fc,161842,Fc,160256,Fc,160759,Fc,160494,Fc
+168,Papua New Guinea,463,"Vegetables, fresh nes",5510,Production,tonnes,100000,F,112000,F,115000,F,117000,F,120000,F,123000,F,125000,F,127000,F,130000,F
+168,Papua New Guinea,137,Yams,5312,Area harvested,ha,7240,,7500,F,7800,F,8000,F,8200,F,8500,F,8700,F,9000,F,9300,F
+168,Papua New Guinea,137,Yams,5419,Yield,hg/ha,165746,Fc,166667,Fc,162821,Fc,162500,Fc,162195,Fc,162353,Fc,163218,Fc,161111,Fc,161290,Fc
+168,Papua New Guinea,137,Yams,5510,Production,tonnes,120000,F,125000,F,127000,F,130000,F,133000,F,138000,F,142000,F,145000,F,150000,F
+168,Papua New Guinea,1717,"Cereals, Total",5312,Area harvested,ha,659,A,728,A,737,A,862,A,762,A,878,A,936,A,987,A,1349,A
+168,Papua New Guinea,1717,"Cereals, Total",5419,Yield,hg/ha,28073,Fc,25975,Fc,25387,Fc,20742,Fc,24751,Fc,21036,Fc,20588,Fc,20030,Fc,16686,Fc
+168,Papua New Guinea,1717,"Cereals, Total",5510,Production,tonnes,1850,A,1891,A,1871,A,1788,A,1886,A,1847,A,1927,A,1977,A,2251,A
+168,Papua New Guinea,1738,Fruit Primary,5312,Area harvested,ha,71540,A,73250,A,74160,A,76470,A,77380,A,81075,A,81995,A,85640,A,87350,A
+168,Papua New Guinea,1738,Fruit Primary,5419,Yield,hg/ha,91711,Fc,92457,Fc,92826,Fc,92788,Fc,91329,Fc,91705,Fc,94012,Fc,92321,Fc,92917,Fc
+168,Papua New Guinea,1738,Fruit Primary,5510,Production,tonnes,656100,A,677250,A,688400,A,709550,A,706700,A,743500,A,770850,A,790633,A,811634,A
+168,Papua New Guinea,1731,Oilcrops,5312,Area harvested,ha,247612,A,252651,A,252933,A,253115,A,252537,A,252052,A,255300,A,251153,A,253412,A
+168,Papua New Guinea,1731,Oilcrops,5419,Yield,hg/ha,24772,Fc,24687,Fc,26147,Fc,26080,Fc,27427,Fc,28241,Fc,25860,Fc,28075,Fc,28597,Fc
+168,Papua New Guinea,1731,Oilcrops,5510,Production,tonnes,613379,A,623729,A,661337,A,660131,A,692624,A,711830,A,660200,A,705120,A,724670,A
+168,Papua New Guinea,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,247612,A,252651,A,252933,A,253115,A,252537,A,252052,A,255300,A,251153,A,253412,A
+168,Papua New Guinea,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,2023,Fc,2019,Fc,2119,Fc,2112,Fc,2213,Fc,2281,Fc,2095,Fc,2271,Fc,2307,Fc
+168,Papua New Guinea,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,50084,A,51017,A,53608,A,53450,A,55897,A,57495,A,53476,A,57046,A,58475,A
+168,Papua New Guinea,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,247612,A,252651,A,252933,A,253115,A,252537,A,252052,A,255300,A,251153,A,253412,A
+168,Papua New Guinea,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,3244,Fc,3234,Fc,3415,Fc,3405,Fc,3576,Fc,3684,Fc,3376,Fc,3664,Fc,3729,Fc
+168,Papua New Guinea,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,80314,A,81719,A,86371,A,86179,A,90317,A,92849,A,86200,A,92026,A,94491,A
+168,Papua New Guinea,1726,"Pulses, Total",5312,Area harvested,ha,1100,A,1200,A,1300,A,1400,A,1500,A,1600,A,1700,A,1800,A,1900,A
+168,Papua New Guinea,1726,"Pulses, Total",5419,Yield,hg/ha,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc
+168,Papua New Guinea,1726,"Pulses, Total",5510,Production,tonnes,550,A,600,A,650,A,700,A,750,A,800,A,850,A,900,A,950,A
+168,Papua New Guinea,1720,"Roots and Tubers, Total",5312,Area harvested,ha,114813,A,116315,A,117321,A,119914,A,121609,A,122609,A,125030,A,128005,A,131202,A
+168,Papua New Guinea,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,65924,Fc,66466,Fc,66408,Fc,67303,Fc,67103,Fc,69247,Fc,69117,Fc,68280,Fc,68292,Fc
+168,Papua New Guinea,1720,"Roots and Tubers, Total",5510,Production,tonnes,756888,A,773095,A,779109,A,807052,A,816035,A,849035,A,864167,A,874017,A,896002,A
+168,Papua New Guinea,1723,Sugar Crops Primary,5312,Area harvested,ha,195,A,195,A,200,A,200,A,200,A,200,A,205,A,205,A,210,A
+168,Papua New Guinea,1723,Sugar Crops Primary,5419,Yield,hg/ha,400000,Fc,400000,Fc,395000,Fc,395000,Fc,400000,Fc,400000,Fc,395122,Fc,400000,Fc,395238,Fc
+168,Papua New Guinea,1723,Sugar Crops Primary,5510,Production,tonnes,7800,A,7800,A,7900,A,7900,A,8000,A,8000,A,8100,A,8200,A,8300,A
+168,Papua New Guinea,1729,"Treenuts, Total",5312,Area harvested,ha,4000,A,4200,A,4400,A,4500,A,4600,A,4800,A,5000,A,5200,A,5400,A
+168,Papua New Guinea,1729,"Treenuts, Total",5419,Yield,hg/ha,5335,Fc,5000,Fc,5000,Fc,5111,Fc,5217,Fc,5208,Fc,5200,Fc,5192,Fc,5185,Fc
+168,Papua New Guinea,1729,"Treenuts, Total",5510,Production,tonnes,2134,A,2100,A,2200,A,2300,A,2400,A,2500,A,2600,A,2700,A,2800,A
+168,Papua New Guinea,1735,Vegetables Primary,5312,Area harvested,ha,12437,A,13625,A,14286,A,14671,A,15058,A,15472,A,15850,A,16449,A,16335,A
+168,Papua New Guinea,1735,Vegetables Primary,5419,Yield,hg/ha,130507,Fc,130175,Fc,129677,Fc,129669,Fc,129612,Fc,130045,Fc,129473,Fc,129015,Fc,129853,Fc
+168,Papua New Guinea,1735,Vegetables Primary,5510,Production,tonnes,162311,A,177364,A,185256,A,190238,A,195170,A,201205,A,205214,A,212217,A,212115,A
+244,Samoa,572,Avocados,5312,Area harvested,ha,30,,34,F,38,F,42,F,47,F,52,F,55,F,57,F,60,F
+244,Samoa,572,Avocados,5419,Yield,hg/ha,396667,Fc,367647,Fc,347368,Fc,328571,Fc,306383,Fc,288462,Fc,283636,Fc,284211,Fc,280000,Fc
+244,Samoa,572,Avocados,5510,Production,tonnes,1190,F,1250,F,1320,F,1380,F,1440,F,1500,F,1560,F,1620,F,1680,F
+244,Samoa,486,Bananas,5312,Area harvested,ha,8094,,10117,,8094,,9308,,8000,F,6000,F,5500,F,5000,F,5500,F
+244,Samoa,486,Bananas,5419,Yield,hg/ha,44477,Fc,43491,Fc,50655,Fc,42974,Fc,41250,Fc,25000,Fc,40000,Fc,44000,Fc,47273,Fc
+244,Samoa,486,Bananas,5510,Production,tonnes,36000,F,44000,F,41000,F,40000,F,33000,F,15000,,22000,,22000,,26000,
+244,Samoa,125,Cassava,5312,Area harvested,ha,2,,3,,5,,12,,12,F,8,F,8,F,8,F,8,F
+244,Samoa,125,Cassava,5419,Yield,hg/ha,100000,Fc,116667,Fc,132000,Fc,126667,Fc,125000,Fc,187500,Fc,187500,Fc,187500,Fc,187500,Fc
+244,Samoa,125,Cassava,5510,Production,tonnes,20,,35,,66,,152,,150,F,150,,150,,150,,150,
+244,Samoa,661,"Cocoa, beans",5312,Area harvested,ha,8903,,12141,,10117,,10117,,6000,F,8000,F,8000,F,7082,,6515,
+244,Samoa,661,"Cocoa, beans",5419,Yield,hg/ha,4830,Fc,4172,Fc,5041,Fc,5041,Fc,3833,Fc,3625,Fc,4125,Fc,3883,Fc,4912,Fc
+244,Samoa,661,"Cocoa, beans",5510,Production,tonnes,4300,,5065,F,5100,,5100,,2300,,2900,,3300,,2750,,3200,
+244,Samoa,249,Coconuts,5312,Area harvested,ha,18211,,18211,,16997,,16997,,29000,F,33000,F,23000,F,31000,F,35000,F
+244,Samoa,249,Coconuts,5419,Yield,hg/ha,57108,Fc,57108,Fc,65894,Fc,74131,Fc,38276,Fc,37273,Fc,35217,Fc,37742,Fc,38000,Fc
+244,Samoa,249,Coconuts,5510,Production,tonnes,104000,*,104000,*,112000,*,126000,*,111000,*,123000,*,81000,*,117000,*,133000,*
+244,Samoa,656,"Coffee, green",5312,Area harvested,ha,202,,202,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F
+244,Samoa,656,"Coffee, green",5419,Yield,hg/ha,5693,Fc,6436,Fc,6500,Fc,6000,Fc,6750,Fc,7500,Fc,7500,Fc,7500,Fc,7500,Fc
+244,Samoa,656,"Coffee, green",5510,Production,tonnes,115,F,130,F,130,F,120,F,135,F,150,,150,,150,,150,
+244,Samoa,821,Fibre crops nes,5510,Production,tonnes,500,F,500,F,500,F,500,F,500,F,550,,550,,550,,550,
+244,Samoa,512,"Fruit, citrus nes",5312,Area harvested,ha,160,F,160,F,160,F,160,F,160,F,160,F,160,F,160,F,160,F
+244,Samoa,512,"Fruit, citrus nes",5419,Yield,hg/ha,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc
+244,Samoa,512,"Fruit, citrus nes",5510,Production,tonnes,800,F,800,F,800,F,800,F,800,F,800,,800,,800,,800,
+244,Samoa,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,2580,F,2600,F,2640,F,2660,F,2680,F,2700,F,2730,F,2760,F,2780,F
+244,Samoa,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,15116,Fc,15385,Fc,15909,Fc,15977,Fc,16231,Fc,16667,Fc,18315,Fc,19928,Fc,20863,Fc
+244,Samoa,603,"Fruit, tropical fresh nes",5510,Production,tonnes,3900,F,4000,F,4200,F,4250,F,4350,F,4500,F,5000,F,5500,F,5800,F
+244,Samoa,446,"Maize, green",5312,Area harvested,ha,10,F,12,F,15,F,18,F,20,F,22,F,22,F,23,F,25,F
+244,Samoa,446,"Maize, green",5419,Yield,hg/ha,3000,Fc,3333,Fc,3333,Fc,3333,Fc,3500,Fc,3636,Fc,3636,Fc,3913,Fc,4000,Fc
+244,Samoa,446,"Maize, green",5510,Production,tonnes,3,F,4,F,5,F,6,F,7,F,8,F,8,F,9,F,10,F
+244,Samoa,571,"Mangoes, mangosteens, guavas",5312,Area harvested,ha,100,F,102,F,103,F,105,F,107,F,109,F,110,F,113,F,115,F
+244,Samoa,571,"Mangoes, mangosteens, guavas",5419,Yield,hg/ha,300000,Fc,308824,Fc,320388,Fc,328571,Fc,336449,Fc,344037,Fc,354545,Fc,358407,Fc,365217,Fc
+244,Samoa,571,"Mangoes, mangosteens, guavas",5510,Production,tonnes,3000,F,3150,F,3300,F,3450,F,3600,F,3750,F,3900,F,4050,F,4200,F
+244,Samoa,339,Oilseeds nes,5312,Area harvested,ha,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F,200,F
+244,Samoa,339,Oilseeds nes,5419,Yield,hg/ha,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc
+244,Samoa,339,Oilseeds nes,5510,Production,tonnes,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F
+244,Samoa,600,Papayas,5312,Area harvested,ha,400,F,410,F,420,F,430,F,440,F,460,F,470,F,480,F,490,F
+244,Samoa,600,Papayas,5419,Yield,hg/ha,187500,Fc,192683,Fc,192857,Fc,193023,Fc,193182,Fc,195652,Fc,191489,Fc,197917,Fc,193878,Fc
+244,Samoa,600,Papayas,5510,Production,tonnes,7500,F,7900,F,8100,F,8300,F,8500,F,9000,,9000,,9500,,9500,
+244,Samoa,687,Pepper (piper spp.),5312,Area harvested,ha,8,F,8,F,8,F,8,F,8,F,8,F,8,F,8,F,8,F
+244,Samoa,687,Pepper (piper spp.),5419,Yield,hg/ha,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc
+244,Samoa,687,Pepper (piper spp.),5510,Production,tonnes,4,F,4,F,4,F,4,F,4,F,4,F,4,F,4,F,4,F
+244,Samoa,574,Pineapples,5312,Area harvested,ha,120,,110,,120,,123,F,126,F,129,F,132,F,135,F,138,F
+244,Samoa,574,Pineapples,5419,Yield,hg/ha,250000,Fc,268182,Fc,250000,Fc,264228,Fc,261905,Fc,267442,Fc,272727,Fc,277778,Fc,282609,Fc
+244,Samoa,574,Pineapples,5510,Production,tonnes,3000,F,2950,F,3000,F,3250,F,3300,F,3450,F,3600,F,3750,F,3900,F
+244,Samoa,149,Roots and tubers nes,5312,Area harvested,ha,120,F,150,F,160,F,170,F,180,F,190,F,200,F,240,F,260,F
+244,Samoa,149,Roots and tubers nes,5419,Yield,hg/ha,66667,Fc,66667,Fc,68750,Fc,67647,Fc,66667,Fc,65789,Fc,65000,Fc,62500,Fc,61538,Fc
+244,Samoa,149,Roots and tubers nes,5510,Production,tonnes,800,F,1000,F,1100,F,1150,F,1200,F,1250,F,1300,F,1500,F,1600,F
+244,Samoa,723,Spices nes,5312,Area harvested,ha,38,F,38,,38,F,38,F,38,F,38,F,39,F,40,F,40,F
+244,Samoa,723,Spices nes,5419,Yield,hg/ha,9474,Fc,9737,Fc,9737,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc
+244,Samoa,723,Spices nes,5510,Production,tonnes,36,F,37,F,37,F,38,F,38,F,38,F,39,F,40,F,40,F
+244,Samoa,156,Sugar cane,5312,Area harvested,ha,1,F,1,F,1,F,1,F,1,F,1,F,1,F,1,F,1,F
+244,Samoa,156,Sugar cane,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,110000,Fc,110000,Fc,120000,Fc,120000,Fc,130000,Fc,130000,Fc
+244,Samoa,156,Sugar cane,5510,Production,tonnes,10,F,10,F,10,F,11,F,11,F,12,,12,,13,,13,
+244,Samoa,136,Taro (cocoyam),5312,Area harvested,ha,2800,F,3100,F,3150,F,3200,F,3300,F,3300,F,3300,F,3600,F,3700,F
+244,Samoa,136,Taro (cocoyam),5419,Yield,hg/ha,67857,Fc,67742,Fc,68571,Fc,68750,Fc,69697,Fc,69697,Fc,69697,Fc,69444,Fc,67568,Fc
+244,Samoa,136,Taro (cocoyam),5510,Production,tonnes,19000,F,21000,F,21600,F,22000,F,23000,F,23000,,23000,,25000,,25000,
+244,Samoa,826,"Tobacco, unmanufactured",5312,Area harvested,ha,1,F,1,F,1,F,6,F,9,F,12,F,15,F,18,F,21,F
+244,Samoa,826,"Tobacco, unmanufactured",5419,Yield,hg/ha,20000,Fc,20000,Fc,10000,Fc,18333,Fc,24444,Fc,27500,Fc,29333,Fc,30556,Fc,31905,Fc
+244,Samoa,826,"Tobacco, unmanufactured",5510,Production,tonnes,2,,2,,1,,11,F,22,F,33,F,44,F,55,F,67,F
+244,Samoa,463,"Vegetables, fresh nes",5312,Area harvested,ha,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F,100,F
+244,Samoa,463,"Vegetables, fresh nes",5419,Yield,hg/ha,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc,10000,Fc
+244,Samoa,463,"Vegetables, fresh nes",5510,Production,tonnes,100,F,100,F,100,F,100,F,100,F,100,,100,,100,,100,
+244,Samoa,137,Yams,5312,Area harvested,ha,40,F,52,F,53,F,55,F,58,F,60,F,60,F,63,F,63,F
+244,Samoa,137,Yams,5419,Yield,hg/ha,150000,Fc,144231,Fc,141509,Fc,136364,Fc,137931,Fc,133333,Fc,133333,Fc,134921,Fc,142857,Fc
+244,Samoa,137,Yams,5510,Production,tonnes,600,F,750,F,750,F,750,F,800,F,800,,800,,850,,900,
+244,Samoa,1804,"Citrus Fruit, Total",5312,Area harvested,ha,160,A,160,A,160,A,160,A,160,A,160,A,160,A,160,A,160,A
+244,Samoa,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc,50000,Fc
+244,Samoa,1804,"Citrus Fruit, Total",5510,Production,tonnes,800,A,800,A,800,A,800,A,800,A,800,A,800,A,800,A,800,A
+244,Samoa,1753,Fibre Crops Primary,5510,Production,tonnes,500,A,500,A,500,A,500,A,500,A,550,A,550,A,550,A,550,A
+244,Samoa,1738,Fruit Primary,5312,Area harvested,ha,11484,A,13533,A,11575,A,12828,A,11560,A,9610,A,9157,A,8705,A,9243,A
+244,Samoa,1738,Fruit Primary,5419,Yield,hg/ha,48232,Fc,47329,Fc,53322,Fc,47887,Fc,47569,Fc,39542,Fc,50082,Fc,54245,Fc,56129,Fc
+244,Samoa,1738,Fruit Primary,5510,Production,tonnes,55390,A,64050,A,61720,A,61430,A,54990,A,38000,A,45860,A,47220,A,51880,A
+244,Samoa,1731,Oilcrops,5312,Area harvested,ha,18411,A,18411,A,17197,A,17197,A,29200,A,33200,A,23200,A,31200,A,35200,A
+244,Samoa,1731,Oilcrops,5419,Yield,hg/ha,56542,Fc,56542,Fc,65186,Fc,73327,Fc,38048,Fc,37078,Fc,34957,Fc,37532,Fc,37813,Fc
+244,Samoa,1731,Oilcrops,5510,Production,tonnes,104100,A,104100,A,112100,A,126100,A,111100,A,123100,A,81100,A,117100,A,133100,A
+244,Samoa,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,18411,A,18411,A,17197,A,17197,A,29200,A,33200,A,23200,A,31200,A,35200,A
+244,Samoa,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,4552,Fc,4552,Fc,5245,Fc,5896,Fc,3062,Fc,2982,Fc,2819,Fc,3019,Fc,3040,Fc
+244,Samoa,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,8380,A,8380,A,9020,A,10140,A,8940,A,9900,A,6540,A,9420,A,10700,A
+244,Samoa,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,18411,A,18411,A,17197,A,17197,A,29200,A,33200,A,23200,A,31200,A,35200,A
+244,Samoa,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,7360,Fc,7360,Fc,8484,Fc,9542,Fc,4952,Fc,4825,Fc,4552,Fc,4885,Fc,4920,Fc
+244,Samoa,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,13550,A,13550,A,14590,A,16410,A,14460,A,16020,A,10560,A,15240,A,17320,A
+244,Samoa,1720,"Roots and Tubers, Total",5312,Area harvested,ha,2962,A,3305,A,3368,A,3437,A,3550,A,3558,A,3568,A,3911,A,4031,A
+244,Samoa,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,68940,Fc,68941,Fc,69822,Fc,69980,Fc,70845,Fc,70826,Fc,70768,Fc,70314,Fc,68593,Fc
+244,Samoa,1720,"Roots and Tubers, Total",5510,Production,tonnes,20420,A,22785,A,23516,A,24052,A,25150,A,25200,A,25250,A,27500,A,27650,A
+244,Samoa,1723,Sugar Crops Primary,5312,Area harvested,ha,1,A,1,A,1,A,1,A,1,A,1,A,1,A,1,A,1,A
+244,Samoa,1723,Sugar Crops Primary,5419,Yield,hg/ha,100000,Fc,100000,Fc,100000,Fc,110000,Fc,110000,Fc,120000,Fc,120000,Fc,130000,Fc,130000,Fc
+244,Samoa,1723,Sugar Crops Primary,5510,Production,tonnes,10,A,10,A,10,A,11,A,11,A,12,A,12,A,13,A,13,A
+244,Samoa,1735,Vegetables Primary,5312,Area harvested,ha,110,A,112,A,115,A,118,A,120,A,122,A,122,A,123,A,125,A
+244,Samoa,1735,Vegetables Primary,5419,Yield,hg/ha,9364,Fc,9286,Fc,9130,Fc,8983,Fc,8917,Fc,8852,Fc,8852,Fc,8862,Fc,8800,Fc
+244,Samoa,1735,Vegetables Primary,5510,Production,tonnes,103,A,104,A,105,A,106,A,107,A,108,A,108,A,109,A,110,A
+25,Solomon Islands,486,Bananas,5312,Area harvested,ha,36,F,36,F,36,F,36,F,36,F,36,F,36,F,36,F,36,F
+25,Solomon Islands,486,Bananas,5419,Yield,hg/ha,38889,Fc,38889,Fc,40000,Fc,40556,Fc,41111,Fc,41667,Fc,41944,Fc,42222,Fc,42500,Fc
+25,Solomon Islands,486,Bananas,5510,Production,tonnes,140,F,140,F,144,F,146,F,148,F,150,F,151,F,152,F,153,F
+25,Solomon Islands,125,Cassava,5312,Area harvested,ha,53,F,54,F,55,F,56,F,57,F,58,F,59,F,60,F,60,F
+25,Solomon Islands,125,Cassava,5419,Yield,hg/ha,79245,Fc,80556,Fc,81818,Fc,83929,Fc,87719,Fc,89655,Fc,89831,Fc,89167,Fc,90000,Fc
+25,Solomon Islands,125,Cassava,5510,Production,tonnes,420,F,435,F,450,F,470,F,500,F,520,F,530,F,535,F,540,F
+25,Solomon Islands,661,"Cocoa, beans",5312,Area harvested,ha,24,F,50,F,80,F,125,F,160,F,200,F,125,F,215,F,200,F
+25,Solomon Islands,661,"Cocoa, beans",5419,Yield,hg/ha,5000,Fc,4800,Fc,5000,Fc,5120,Fc,5000,Fc,4850,Fc,4960,Fc,4977,Fc,4850,Fc
+25,Solomon Islands,661,"Cocoa, beans",5510,Production,tonnes,12,,24,,40,,64,,80,*,97,,62,,107,,97,
+25,Solomon Islands,249,Coconuts,5312,Area harvested,ha,29000,F,28000,F,30000,F,30000,F,30000,F,28000,F,28000,F,25000,F,30000,F
+25,Solomon Islands,249,Coconuts,5419,Yield,hg/ha,51724,Fc,53571,Fc,51667,Fc,53333,Fc,52000,Fc,52857,Fc,53571,Fc,52000,Fc,52333,Fc
+25,Solomon Islands,249,Coconuts,5510,Production,tonnes,150000,F,150000,F,155000,F,160000,,156000,,148000,,150000,,130000,,157000,
+25,Solomon Islands,619,"Fruit, fresh nes",5312,Area harvested,ha,850,F,860,F,870,F,880,F,890,F,900,F,910,F,915,F,920,F
+25,Solomon Islands,619,"Fruit, fresh nes",5419,Yield,hg/ha,88235,Fc,88953,Fc,89655,Fc,90341,Fc,92135,Fc,92778,Fc,93407,Fc,95082,Fc,95652,Fc
+25,Solomon Islands,619,"Fruit, fresh nes",5510,Production,tonnes,7500,F,7650,F,7800,F,7950,F,8200,F,8350,F,8500,F,8700,F,8800,F
+25,Solomon Islands,568,"Melons, other (inc.cantaloupes)",5312,Area harvested,ha,20,F,20,F,21,F,22,F,22,F,23,F,23,F,24,F,25,F
+25,Solomon Islands,568,"Melons, other (inc.cantaloupes)",5419,Yield,hg/ha,150000,Fc,155000,Fc,152381,Fc,150000,Fc,154545,Fc,152174,Fc,156522,Fc,154167,Fc,152000,Fc
+25,Solomon Islands,568,"Melons, other (inc.cantaloupes)",5510,Production,tonnes,300,F,310,F,320,F,330,F,340,F,350,F,360,F,370,F,380,F
+25,Solomon Islands,234,Nuts nes,5312,Area harvested,ha,200,F,200,F,200,F,200,F,200,F,200,F,260,F,200,F,200,F
+25,Solomon Islands,234,Nuts nes,5419,Yield,hg/ha,10000,Fc,10000,Fc,10000,Fc,12500,Fc,15000,Fc,17500,Fc,17308,Fc,10000,Fc,10000,Fc
+25,Solomon Islands,234,Nuts nes,5510,Production,tonnes,200,F,200,F,200,F,250,F,300,F,350,F,450,*,200,F,200,F
+25,Solomon Islands,254,Oil palm fruit,5312,Area harvested,ha,55,F,55,F,55,F,55,F,55,F,55,F,55,F,55,F,110,F
+25,Solomon Islands,254,Oil palm fruit,5419,Yield,hg/ha,181818,Fc,181818,Fc,181818,Fc,181818,Fc,181818,Fc,181818,Fc,181818,Fc,181818,Fc,181818,Fc
+25,Solomon Islands,254,Oil palm fruit,5510,Production,tonnes,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F,1000,F,2000,F
+25,Solomon Islands,211,Pulses nes,5312,Area harvested,ha,1500,F,1550,F,1550,F,1600,F,1600,F,1650,F,1650,F,1700,F,1700,F
+25,Solomon Islands,211,Pulses nes,5419,Yield,hg/ha,6667,Fc,6645,Fc,6774,Fc,6750,Fc,6875,Fc,6788,Fc,6970,Fc,7059,Fc,7235,Fc
+25,Solomon Islands,211,Pulses nes,5510,Production,tonnes,1000,F,1030,F,1050,F,1080,F,1100,F,1120,F,1150,F,1200,F,1230,F
+25,Solomon Islands,27,"Rice, paddy",5312,Area harvested,ha,115,F,120,F,125,F,130,F,135,F,138,,140,,868,,1024,
+25,Solomon Islands,27,"Rice, paddy",5419,Yield,hg/ha,17391,Fc,18333,Fc,19200,Fc,20000,Fc,20741,Fc,22101,Fc,10857,Fc,23410,Fc,13887,Fc
+25,Solomon Islands,27,"Rice, paddy",5510,Production,tonnes,200,F,220,F,240,F,260,F,280,F,305,,152,,2032,,1422,
+25,Solomon Islands,30,"Rice, paddy (rice milled equivalent)",5510,Production,tonnes,133,Fc,147,Fc,160,Fc,173,Fc,187,Fc,203,Fc,101,Fc,1355,Fc,948,Fc
+25,Solomon Islands,723,Spices nes,5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+25,Solomon Islands,723,Spices nes,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+25,Solomon Islands,723,Spices nes,5510,Production,tonnes,40,F,42,F,43,F,44,F,45,F,46,F,47,F,48,F,50,F
+25,Solomon Islands,122,Sweet potatoes,5312,Area harvested,ha,3700,F,3700,F,3730,F,3750,F,3780,F,3820,F,3830,F,3835,F,3840,F
+25,Solomon Islands,122,Sweet potatoes,5419,Yield,hg/ha,104324,Fc,107027,Fc,111528,Fc,112000,Fc,114815,Fc,113874,Fc,114883,Fc,114993,Fc,115104,Fc
+25,Solomon Islands,122,Sweet potatoes,5510,Production,tonnes,38600,F,39600,F,41600,F,42000,F,43400,F,43500,F,44000,F,44100,F,44200,F
+25,Solomon Islands,136,Taro (cocoyam),5312,Area harvested,ha,930,F,940,F,950,F,960,F,980,F,990,F,1000,F,1010,F,1020,F
+25,Solomon Islands,136,Taro (cocoyam),5419,Yield,hg/ha,107527,Fc,109574,Fc,111579,Fc,114583,Fc,117347,Fc,117172,Fc,120000,Fc,124752,Fc,127451,Fc
+25,Solomon Islands,136,Taro (cocoyam),5510,Production,tonnes,10000,F,10300,F,10600,F,11000,F,11500,F,11600,F,12000,F,12600,F,13000,F
+25,Solomon Islands,826,"Tobacco, unmanufactured",5312,Area harvested,ha,45,F,45,F,50,F,50,F,55,F,60,F,60,F,65,F,70,F
+25,Solomon Islands,826,"Tobacco, unmanufactured",5419,Yield,hg/ha,11111,Fc,11111,Fc,11000,Fc,11000,Fc,10909,Fc,10000,Fc,10833,Fc,10308,Fc,10000,Fc
+25,Solomon Islands,826,"Tobacco, unmanufactured",5510,Production,tonnes,50,F,50,F,55,F,55,F,60,F,60,F,65,F,67,,70,F
+25,Solomon Islands,463,"Vegetables, fresh nes",5312,Area harvested,ha,150,F,150,F,155,F,160,F,170,F,175,F,175,F,180,F,185,F
+25,Solomon Islands,463,"Vegetables, fresh nes",5419,Yield,hg/ha,166667,Fc,170000,Fc,167742,Fc,165625,Fc,164706,Fc,165714,Fc,165714,Fc,166667,Fc,164865,Fc
+25,Solomon Islands,463,"Vegetables, fresh nes",5510,Production,tonnes,2500,F,2550,F,2600,F,2650,F,2800,F,2900,F,2900,F,3000,F,3050,F
+25,Solomon Islands,567,Watermelons,5312,Area harvested,ha,13,F,14,F,14,F,15,F,15,F,16,F,16,F,17,F,17,F
+25,Solomon Islands,567,Watermelons,5419,Yield,hg/ha,200000,Fc,192857,Fc,200000,Fc,193333,Fc,200000,Fc,193750,Fc,200000,Fc,194118,Fc,200000,Fc
+25,Solomon Islands,567,Watermelons,5510,Production,tonnes,260,F,270,F,280,F,290,F,300,F,310,F,320,F,330,F,340,F
+25,Solomon Islands,137,Yams,5312,Area harvested,ha,1700,F,1700,F,1700,F,1700,F,1700,F,1800,F,1800,F,1800,F,1800,F
+25,Solomon Islands,137,Yams,5419,Yield,hg/ha,70588,Fc,72353,Fc,73529,Fc,74706,Fc,76471,Fc,73889,Fc,75000,Fc,76667,Fc,77778,Fc
+25,Solomon Islands,137,Yams,5510,Production,tonnes,12000,F,12300,F,12500,F,12700,F,13000,F,13300,F,13500,F,13800,F,14000,F
+25,Solomon Islands,1717,"Cereals, Total",5312,Area harvested,ha,115,A,120,A,125,A,130,A,135,A,138,A,140,A,868,A,1024,A
+25,Solomon Islands,1717,"Cereals, Total",5419,Yield,hg/ha,17391,Fc,18333,Fc,19200,Fc,20000,Fc,20741,Fc,22101,Fc,10857,Fc,23410,Fc,13887,Fc
+25,Solomon Islands,1717,"Cereals, Total",5510,Production,tonnes,200,A,220,A,240,A,260,A,280,A,305,A,152,A,2032,A,1422,A
+25,Solomon Islands,1738,Fruit Primary,5312,Area harvested,ha,919,A,930,A,941,A,953,A,963,A,975,A,985,A,992,A,998,A
+25,Solomon Islands,1738,Fruit Primary,5419,Yield,hg/ha,89227,Fc,90000,Fc,90797,Fc,91459,Fc,93333,Fc,93949,Fc,94731,Fc,96290,Fc,96924,Fc
+25,Solomon Islands,1738,Fruit Primary,5510,Production,tonnes,8200,A,8370,A,8544,A,8716,A,8988,A,9160,A,9331,A,9552,A,9673,A
+25,Solomon Islands,1731,Oilcrops,5312,Area harvested,ha,29055,A,28055,A,30055,A,30055,A,30055,A,28055,A,28055,A,25055,A,30110,A
+25,Solomon Islands,1731,Oilcrops,5419,Yield,hg/ha,51970,Fc,53823,Fc,51905,Fc,53568,Fc,52238,Fc,53110,Fc,53823,Fc,52285,Fc,52806,Fc
+25,Solomon Islands,1731,Oilcrops,5510,Production,tonnes,151000,A,151000,A,156000,A,161000,A,157000,A,149000,A,151000,A,131000,A,159000,A
+25,Solomon Islands,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,29055,A,28055,A,30055,A,30055,A,30055,A,28055,A,28055,A,25055,A,30110,A
+25,Solomon Islands,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,4141,Fc,4288,Fc,4136,Fc,4269,Fc,4163,Fc,4231,Fc,4288,Fc,4163,Fc,4192,Fc
+25,Solomon Islands,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,12031,A,12031,A,12431,A,12831,A,12511,A,11871,A,12031,A,10431,A,12622,A
+25,Solomon Islands,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,29055,A,28055,A,30055,A,30055,A,30055,A,28055,A,28055,A,25055,A,30110,A
+25,Solomon Islands,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,6786,Fc,7028,Fc,6777,Fc,6993,Fc,6820,Fc,6936,Fc,7028,Fc,6832,Fc,6923,Fc
+25,Solomon Islands,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,19718,A,19718,A,20368,A,21018,A,20498,A,19458,A,19718,A,17118,A,20845,A
+25,Solomon Islands,1726,"Pulses, Total",5312,Area harvested,ha,1500,A,1550,A,1550,A,1600,A,1600,A,1650,A,1650,A,1700,A,1700,A
+25,Solomon Islands,1726,"Pulses, Total",5419,Yield,hg/ha,6667,Fc,6645,Fc,6774,Fc,6750,Fc,6875,Fc,6788,Fc,6970,Fc,7059,Fc,7235,Fc
+25,Solomon Islands,1726,"Pulses, Total",5510,Production,tonnes,1000,A,1030,A,1050,A,1080,A,1100,A,1120,A,1150,A,1200,A,1230,A
+25,Solomon Islands,1720,"Roots and Tubers, Total",5312,Area harvested,ha,6383,A,6394,A,6435,A,6466,A,6517,A,6668,A,6689,A,6705,A,6720,A
+25,Solomon Islands,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,95598,Fc,97959,Fc,101243,Fc,102335,Fc,104956,Fc,103359,Fc,104694,Fc,105943,Fc,106756,Fc
+25,Solomon Islands,1720,"Roots and Tubers, Total",5510,Production,tonnes,61020,A,62635,A,65150,A,66170,A,68400,A,68920,A,70030,A,71035,A,71740,A
+25,Solomon Islands,1729,"Treenuts, Total",5312,Area harvested,ha,200,A,200,A,200,A,200,A,200,A,200,A,260,A,200,A,200,A
+25,Solomon Islands,1729,"Treenuts, Total",5419,Yield,hg/ha,10000,Fc,10000,Fc,10000,Fc,12500,Fc,15000,Fc,17500,Fc,17308,Fc,10000,Fc,10000,Fc
+25,Solomon Islands,1729,"Treenuts, Total",5510,Production,tonnes,200,A,200,A,200,A,250,A,300,A,350,A,450,A,200,A,200,A
+25,Solomon Islands,1735,Vegetables Primary,5312,Area harvested,ha,150,A,150,A,155,A,160,A,170,A,175,A,175,A,180,A,185,A
+25,Solomon Islands,1735,Vegetables Primary,5419,Yield,hg/ha,166667,Fc,170000,Fc,167742,Fc,165625,Fc,164706,Fc,165714,Fc,165714,Fc,166667,Fc,164865,Fc
+25,Solomon Islands,1735,Vegetables Primary,5510,Production,tonnes,2500,A,2550,A,2600,A,2650,A,2800,A,2900,A,2900,A,3000,A,3050,A
+218,Tokelau,486,Bananas,5312,Area harvested,ha,3,F,3,F,3,F,3,F,3,F,3,F,3,F,3,F,3,F
+218,Tokelau,486,Bananas,5419,Yield,hg/ha,33333,Fc,33333,Fc,33333,Fc,36667,Fc,36667,Fc,36667,Fc,40000,Fc,40000,Fc,40000,Fc
+218,Tokelau,486,Bananas,5510,Production,tonnes,10,F,10,F,10,F,11,F,11,F,11,F,12,F,12,F,12,F
+218,Tokelau,249,Coconuts,5312,Area harvested,ha,300,F,400,F,170,F,520,F,460,F,350,F,300,F,330,F,330,F
+218,Tokelau,249,Coconuts,5419,Yield,hg/ha,50000,Fc,51250,Fc,50000,Fc,50000,Fc,50435,Fc,50000,Fc,50000,Fc,50000,Fc,49697,Fc
+218,Tokelau,249,Coconuts,5510,Production,tonnes,1500,F,2050,F,850,F,2600,F,2320,F,1750,F,1500,F,1650,F,1640,F
+218,Tokelau,619,"Fruit, fresh nes",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+218,Tokelau,619,"Fruit, fresh nes",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+218,Tokelau,603,"Fruit, tropical fresh nes",5510,Production,tonnes,40,F,40,F,40,F,42,F,42,F,42,F,45,F,45,F,45,F
+218,Tokelau,149,Roots and tubers nes,5312,Area harvested,ha,8,F,8,F,8,F,9,F,9,F,9,F,9,F,10,F,10,F
+218,Tokelau,149,Roots and tubers nes,5419,Yield,hg/ha,200000,Fc,206250,Fc,212500,Fc,194444,Fc,200000,Fc,205556,Fc,211111,Fc,195000,Fc,200000,Fc
+218,Tokelau,149,Roots and tubers nes,5510,Production,tonnes,160,F,165,F,170,F,175,F,180,F,185,F,190,F,195,F,200,F
+218,Tokelau,1738,Fruit Primary,5312,Area harvested,ha,3,A,3,A,3,A,3,A,3,A,3,A,3,A,3,A,3,A
+218,Tokelau,1738,Fruit Primary,5419,Yield,hg/ha,166667,Fc,166667,Fc,166667,Fc,176667,Fc,176667,Fc,176667,Fc,190000,Fc,190000,Fc,190000,Fc
+218,Tokelau,1738,Fruit Primary,5510,Production,tonnes,50,A,50,A,50,A,53,A,53,A,53,A,57,A,57,A,57,A
+218,Tokelau,1731,Oilcrops,5312,Area harvested,ha,300,A,400,A,170,A,520,A,460,A,350,A,300,A,330,A,330,A
+218,Tokelau,1731,Oilcrops,5419,Yield,hg/ha,50000,Fc,51250,Fc,50000,Fc,50000,Fc,50435,Fc,50000,Fc,50000,Fc,50000,Fc,49697,Fc
+218,Tokelau,1731,Oilcrops,5510,Production,tonnes,1500,A,2050,A,850,A,2600,A,2320,A,1750,A,1500,A,1650,A,1640,A
+218,Tokelau,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,300,A,400,A,170,A,520,A,460,A,350,A,300,A,330,A,330,A
+218,Tokelau,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,4000,Fc,4100,Fc,4000,Fc,4000,Fc,4035,Fc,4000,Fc,4000,Fc,4000,Fc,3976,Fc
+218,Tokelau,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,120,A,164,A,68,A,208,A,186,A,140,A,120,A,132,A,131,A
+218,Tokelau,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,300,A,400,A,170,A,520,A,460,A,350,A,300,A,330,A,330,A
+218,Tokelau,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,6500,Fc,6663,Fc,6500,Fc,6500,Fc,6557,Fc,6500,Fc,6500,Fc,6500,Fc,6461,Fc
+218,Tokelau,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,195,A,267,A,111,A,338,A,302,A,228,A,195,A,215,A,213,A
+218,Tokelau,1720,"Roots and Tubers, Total",5312,Area harvested,ha,8,A,8,A,8,A,9,A,9,A,9,A,9,A,10,A,10,A
+218,Tokelau,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,200000,Fc,206250,Fc,212500,Fc,194444,Fc,200000,Fc,205556,Fc,211111,Fc,195000,Fc,200000,Fc
+218,Tokelau,1720,"Roots and Tubers, Total",5510,Production,tonnes,160,A,165,A,170,A,175,A,180,A,185,A,190,A,195,A,200,A
+219,Tonga,486,Bananas,5312,Area harvested,ha,2922,,3000,F,2000,F,3000,F,3000,F,3500,F,3900,F,3500,F,2200,F
+219,Tonga,486,Bananas,5419,Yield,hg/ha,17112,Fc,20000,Fc,20000,Fc,18333,Fc,36667,Fc,45714,Fc,53846,Fc,52857,Fc,34141,Fc
+219,Tonga,486,Bananas,5510,Production,tonnes,5000,F,6000,F,4000,F,5500,F,11000,F,16000,F,21000,F,18500,F,7511,
+219,Tonga,125,Cassava,5312,Area harvested,ha,1489,,1600,F,1700,F,1800,F,1800,F,1800,F,1800,F,1800,F,1800,F
+219,Tonga,125,Cassava,5419,Yield,hg/ha,50222,Fc,93750,Fc,107582,Fc,105000,Fc,102778,Fc,101667,Fc,100000,Fc,98889,Fc,94444,Fc
+219,Tonga,125,Cassava,5510,Production,tonnes,7478,,15000,F,18289,,18900,,18500,F,18300,F,18000,F,17800,F,17000,F
+219,Tonga,661,"Cocoa, beans",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+219,Tonga,661,"Cocoa, beans",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+219,Tonga,661,"Cocoa, beans",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+219,Tonga,249,Coconuts,5312,Area harvested,ha,8000,F,7000,F,7500,F,7700,F,7200,F,7500,F,7500,F,7200,F,7500,F
+219,Tonga,249,Coconuts,5419,Yield,hg/ha,150000,Fc,114286,Fc,126667,Fc,110390,Fc,112500,Fc,133333,Fc,133333,Fc,111111,Fc,140000,Fc
+219,Tonga,249,Coconuts,5510,Production,tonnes,120000,*,80000,*,95000,*,85000,*,81000,*,100000,*,100000,*,80000,*,105000,*
+219,Tonga,656,"Coffee, green",5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+219,Tonga,656,"Coffee, green",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+219,Tonga,656,"Coffee, green",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+219,Tonga,619,"Fruit, fresh nes",5312,Area harvested,ha,110,F,120,F,130,F,140,F,150,F,160,F,170,F,180,F,190,F
+219,Tonga,619,"Fruit, fresh nes",5419,Yield,hg/ha,9091,Fc,9167,Fc,9231,Fc,9286,Fc,9333,Fc,9375,Fc,9412,Fc,9444,Fc,9474,Fc
+219,Tonga,619,"Fruit, fresh nes",5510,Production,tonnes,100,F,110,F,120,F,130,F,140,F,150,F,160,F,170,F,180,F
+219,Tonga,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,65,F,70,F,75,F,80,F,85,F,90,F,95,F,100,F,105,F
+219,Tonga,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,76923,Fc,78571,Fc,80000,Fc,81250,Fc,82353,Fc,83333,Fc,84211,Fc,85000,Fc,85714,Fc
+219,Tonga,603,"Fruit, tropical fresh nes",5510,Production,tonnes,500,F,550,F,600,F,650,F,700,F,750,F,800,F,850,F,900,F
+219,Tonga,242,"Groundnuts, with shell",5312,Area harvested,ha,800,F,820,F,830,F,850,F,880,F,890,F,900,F,920,F,940,F
+219,Tonga,242,"Groundnuts, with shell",5419,Yield,hg/ha,9375,Fc,9512,Fc,9639,Fc,9765,Fc,10227,Fc,10112,Fc,10556,Fc,10435,Fc,10319,Fc
+219,Tonga,242,"Groundnuts, with shell",5510,Production,tonnes,750,F,780,F,800,F,830,F,900,F,900,F,950,F,960,F,970,F
+219,Tonga,497,Lemons and limes,5312,Area harvested,ha,750,F,800,F,800,F,800,F,900,F,900,F,900,F,900,F,900,F
+219,Tonga,497,Lemons and limes,5419,Yield,hg/ha,13333,Fc,18750,Fc,25000,Fc,25000,Fc,22222,Fc,22222,Fc,22222,Fc,22222,Fc,22222,Fc
+219,Tonga,497,Lemons and limes,5510,Production,tonnes,1000,,1500,F,2000,F,2000,,2000,F,2000,F,2000,F,2000,F,2000,F
+219,Tonga,490,Oranges,5312,Area harvested,ha,200,F,200,F,200,F,300,F,300,F,300,F,300,F,300,F,300,F
+219,Tonga,490,Oranges,5419,Yield,hg/ha,50000,Fc,50000,Fc,50800,Fc,66667,Fc,66667,Fc,66667,Fc,66667,Fc,66667,Fc,66667,Fc
+219,Tonga,490,Oranges,5510,Production,tonnes,1000,,1000,F,1016,,2000,,2000,F,2000,F,2000,F,2000,F,2000,F
+219,Tonga,489,Plantains and others,5312,Area harvested,ha,500,F,400,F,400,F,400,F,350,F,300,F,250,F,250,F,250,F
+219,Tonga,489,Plantains and others,5419,Yield,hg/ha,120000,Fc,137500,Fc,137500,Fc,125000,Fc,142857,Fc,150000,Fc,180000,Fc,180000,Fc,160000,Fc
+219,Tonga,489,Plantains and others,5510,Production,tonnes,6000,F,5500,F,5500,F,5000,F,5000,F,4500,F,4500,F,4500,F,4000,F
+219,Tonga,394,"Pumpkins, squash and gourds",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+219,Tonga,394,"Pumpkins, squash and gourds",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+219,Tonga,394,"Pumpkins, squash and gourds",5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+219,Tonga,149,Roots and tubers nes,5312,Area harvested,ha,,,,,,,,,,,,,,,,,,
+219,Tonga,149,Roots and tubers nes,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+219,Tonga,149,Roots and tubers nes,5510,Production,tonnes,,,,,,,,,,,,,,,,,,
+219,Tonga,723,Spices nes,5312,Area harvested,ha,55,F,60,F,65,F,70,F,75,F,76,F,77,F,78,F,78,F
+219,Tonga,723,Spices nes,5419,Yield,hg/ha,18182,Fc,18333,Fc,18462,Fc,18571,Fc,18667,Fc,19737,Fc,20779,Fc,21795,Fc,22436,Fc
+219,Tonga,723,Spices nes,5510,Production,tonnes,100,F,110,F,120,F,130,F,140,F,150,F,160,F,170,F,175,F
+219,Tonga,122,Sweet potatoes,5312,Area harvested,ha,1100,*,1100,F,1100,F,1200,F,1200,F,1200,F,1200,F,1200,F,1200,F
+219,Tonga,122,Sweet potatoes,5419,Yield,hg/ha,122727,Fc,123636,Fc,123773,Fc,119383,Fc,119167,Fc,119167,Fc,119167,Fc,119167,Fc,118542,Fc
+219,Tonga,122,Sweet potatoes,5510,Production,tonnes,13500,F,13600,F,13615,,14326,,14300,F,14300,F,14300,F,14300,F,14225,
+219,Tonga,136,Taro (cocoyam),5312,Area harvested,ha,3300,F,3400,F,3410,F,3420,F,3450,F,3500,F,3550,F,3600,F,3700,F
+219,Tonga,136,Taro (cocoyam),5419,Yield,hg/ha,78788,Fc,80588,Fc,80308,Fc,77994,Fc,77333,Fc,76257,Fc,73239,Fc,70833,Fc,72365,Fc
+219,Tonga,136,Taro (cocoyam),5510,Production,tonnes,26000,F,27400,F,27385,*,26674,*,26680,F,26690,F,26000,F,25500,F,26775,*
+219,Tonga,388,Tomatoes,5312,Area harvested,ha,15,F,15,F,20,F,20,F,23,F,25,F,25,F,30,F,40,F
+219,Tonga,388,Tomatoes,5419,Yield,hg/ha,166667,Fc,186667,Fc,150000,Fc,150000,Fc,152174,Fc,160000,Fc,160000,Fc,200000,Fc,200000,Fc
+219,Tonga,388,Tomatoes,5510,Production,tonnes,250,F,280,F,300,F,300,F,350,F,400,F,400,F,600,F,800,F
+219,Tonga,692,Vanilla,5312,Area harvested,ha,,,,,,,,,,,,,,,175,F,175,F
+219,Tonga,692,Vanilla,5419,Yield,hg/ha,,,,,,,,,,,,,,,571,Fc,571,Fc
+219,Tonga,692,Vanilla,5510,Production,tonnes,,,,,,,,,,,,,,,10,F,10,F
+219,Tonga,463,"Vegetables, fresh nes",5312,Area harvested,ha,3700,F,3700,F,3700,F,3730,F,3750,F,3800,F,3850,F,3850,F,3850,F
+219,Tonga,463,"Vegetables, fresh nes",5419,Yield,hg/ha,8108,Fc,8378,Fc,8649,Fc,8847,Fc,9067,Fc,9211,Fc,9870,Fc,9870,Fc,9870,Fc
+219,Tonga,463,"Vegetables, fresh nes",5510,Production,tonnes,3000,F,3100,F,3200,F,3300,F,3400,F,3500,F,3800,F,3800,F,3800,F
+219,Tonga,567,Watermelons,5312,Area harvested,ha,30,F,31,F,32,F,33,F,35,F,37,F,38,F,40,F,42,F
+219,Tonga,567,Watermelons,5419,Yield,hg/ha,150000,Fc,154839,Fc,156250,Fc,154545,Fc,157143,Fc,154054,Fc,157895,Fc,157500,Fc,154762,Fc
+219,Tonga,567,Watermelons,5510,Production,tonnes,450,F,480,F,500,F,510,F,550,F,570,F,600,F,630,F,650,F
+219,Tonga,137,Yams,5312,Area harvested,ha,2300,F,2350,F,2330,F,2300,F,2300,F,2300,F,2300,F,2300,F,2300,F
+219,Tonga,137,Yams,5419,Yield,hg/ha,121739,Fc,123404,Fc,124464,Fc,126087,Fc,126957,Fc,130435,Fc,134783,Fc,134783,Fc,134783,Fc
+219,Tonga,137,Yams,5510,Production,tonnes,28000,F,29000,F,29000,*,29000,*,29200,F,30000,F,31000,F,31000,F,31000,*
+219,Tonga,1804,"Citrus Fruit, Total",5312,Area harvested,ha,950,A,1000,A,1000,A,1100,A,1200,A,1200,A,1200,A,1200,A,1200,A
+219,Tonga,1804,"Citrus Fruit, Total",5419,Yield,hg/ha,21053,Fc,25000,Fc,30160,Fc,36364,Fc,33333,Fc,33333,Fc,33333,Fc,33333,Fc,33333,Fc
+219,Tonga,1804,"Citrus Fruit, Total",5510,Production,tonnes,2000,A,2500,A,3016,A,4000,A,4000,A,4000,A,4000,A,4000,A,4000,A
+219,Tonga,1738,Fruit Primary,5312,Area harvested,ha,4577,A,4621,A,3637,A,4753,A,4820,A,5287,A,5653,A,5270,A,3987,A
+219,Tonga,1738,Fruit Primary,5419,Yield,hg/ha,30697,Fc,32763,Fc,37767,Fc,33221,Fc,44378,Fc,49120,Fc,54944,Fc,54364,Fc,43243,Fc
+219,Tonga,1738,Fruit Primary,5510,Production,tonnes,14050,A,15140,A,13736,A,15790,A,21390,A,25970,A,31060,A,28650,A,17241,A
+219,Tonga,1731,Oilcrops,5312,Area harvested,ha,8800,A,7820,A,8330,A,8550,A,8080,A,8390,A,8400,A,8120,A,8440,A
+219,Tonga,1731,Oilcrops,5419,Yield,hg/ha,137216,Fc,103299,Fc,115006,Fc,100386,Fc,101361,Fc,120262,Fc,120179,Fc,99704,Fc,125557,Fc
+219,Tonga,1731,Oilcrops,5510,Production,tonnes,120750,A,80780,A,95800,A,85830,A,81900,A,100900,A,100950,A,80960,A,105970,A
+219,Tonga,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,8800,A,7820,A,8330,A,8550,A,8080,A,8390,A,8400,A,8120,A,8440,A
+219,Tonga,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,11233,Fc,8563,Fc,9489,Fc,8322,Fc,8443,Fc,9943,Fc,9954,Fc,8331,Fc,10389,Fc
+219,Tonga,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,9885,A,6696,A,7904,A,7115,A,6822,A,8342,A,8361,A,6765,A,8769,A
+219,Tonga,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,8800,A,7820,A,8330,A,8550,A,8080,A,8390,A,8400,A,8120,A,8440,A
+219,Tonga,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,17983,Fc,13598,Fc,15114,Fc,13215,Fc,13366,Fc,15816,Fc,15815,Fc,13163,Fc,16518,Fc
+219,Tonga,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,15825,A,10634,A,12590,A,11299,A,10800,A,13270,A,13285,A,10688,A,13941,A
+219,Tonga,1720,"Roots and Tubers, Total",5312,Area harvested,ha,8189,A,8450,A,8540,A,8720,A,8750,A,8800,A,8850,A,8900,A,9000,A
+219,Tonga,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,91559,Fc,100592,Fc,103383,Fc,101950,Fc,101349,Fc,101466,Fc,100904,Fc,99551,Fc,98889,Fc
+219,Tonga,1720,"Roots and Tubers, Total",5510,Production,tonnes,74978,A,85000,A,88289,A,88900,A,88680,A,89290,A,89300,A,88600,A,89000,A
+219,Tonga,1735,Vegetables Primary,5312,Area harvested,ha,3715,A,3715,A,3720,A,3750,A,3773,A,3825,A,3875,A,3880,A,3890,A
+219,Tonga,1735,Vegetables Primary,5419,Yield,hg/ha,8748,Fc,9098,Fc,9409,Fc,9600,Fc,9939,Fc,10196,Fc,10839,Fc,11340,Fc,11825,Fc
+219,Tonga,1735,Vegetables Primary,5510,Production,tonnes,3250,A,3380,A,3500,A,3600,A,3750,A,3900,A,4200,A,4400,A,4600,A
+227,Tuvalu,486,Bananas,5510,Production,tonnes,150,F,150,F,150,F,150,F,150,F,150,F,140,F,130,F,120,F
+227,Tuvalu,249,Coconuts,5312,Area harvested,ha,3200,F,3200,F,3200,F,3200,F,3200,F,3200,F,2900,F,2600,F,2300,F
+227,Tuvalu,249,Coconuts,5419,Yield,hg/ha,12188,Fc,12188,Fc,12188,Fc,12188,Fc,12188,Fc,12188,Fc,11724,Fc,11923,Fc,11739,Fc
+227,Tuvalu,249,Coconuts,5510,Production,tonnes,3900,F,3900,F,3900,F,3900,F,3900,F,3900,F,3400,F,3100,F,2700,F
+227,Tuvalu,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,,M,,M,,M,,M,,M,,M,,M,,M,,M
+227,Tuvalu,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+227,Tuvalu,603,"Fruit, tropical fresh nes",5510,Production,tonnes,245,F,250,F,255,F,260,F,260,F,260,F,240,F,220,F,200,F
+227,Tuvalu,149,Roots and tubers nes,5510,Production,tonnes,,,,,,,300,F,300,F,300,F,300,F,300,F,300,F
+227,Tuvalu,463,"Vegetables, fresh nes",5312,Area harvested,ha,21,F,21,F,22,F,23,F,23,F,24,F,25,F,25,F,27,F
+227,Tuvalu,463,"Vegetables, fresh nes",5419,Yield,hg/ha,71429,Fc,73810,Fc,72727,Fc,71739,Fc,73913,Fc,72917,Fc,72000,Fc,76000,Fc,74074,Fc
+227,Tuvalu,463,"Vegetables, fresh nes",5510,Production,tonnes,150,F,155,F,160,F,165,F,170,F,175,F,180,F,190,F,200,F
+227,Tuvalu,1738,Fruit Primary,5312,Area harvested,ha,,A,,A,,A,,A,,A,,A,,A,,A,,A
+227,Tuvalu,1738,Fruit Primary,5419,Yield,hg/ha,,,,,,,,,,,,,,,,,,
+227,Tuvalu,1738,Fruit Primary,5510,Production,tonnes,395,A,400,A,405,A,410,A,410,A,410,A,380,A,350,A,320,A
+227,Tuvalu,1731,Oilcrops,5312,Area harvested,ha,3200,A,3200,A,3200,A,3200,A,3200,A,3200,A,2900,A,2600,A,2300,A
+227,Tuvalu,1731,Oilcrops,5419,Yield,hg/ha,12188,Fc,12188,Fc,12188,Fc,12188,Fc,12188,Fc,12188,Fc,11724,Fc,11923,Fc,11739,Fc
+227,Tuvalu,1731,Oilcrops,5510,Production,tonnes,3900,A,3900,A,3900,A,3900,A,3900,A,3900,A,3400,A,3100,A,2700,A
+227,Tuvalu,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,3200,A,3200,A,3200,A,3200,A,3200,A,3200,A,2900,A,2600,A,2300,A
+227,Tuvalu,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,975,Fc,975,Fc,975,Fc,975,Fc,975,Fc,975,Fc,938,Fc,954,Fc,939,Fc
+227,Tuvalu,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,312,A,312,A,312,A,312,A,312,A,312,A,272,A,248,A,216,A
+227,Tuvalu,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,3200,A,3200,A,3200,A,3200,A,3200,A,3200,A,2900,A,2600,A,2300,A
+227,Tuvalu,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,1584,Fc,1584,Fc,1584,Fc,1584,Fc,1584,Fc,1584,Fc,1524,Fc,1550,Fc,1526,Fc
+227,Tuvalu,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,507,A,507,A,507,A,507,A,507,A,507,A,442,A,403,A,351,A
+227,Tuvalu,1720,"Roots and Tubers, Total",5510,Production,tonnes,,,,,,,300,A,300,A,300,A,300,A,300,A,300,A
+227,Tuvalu,1735,Vegetables Primary,5312,Area harvested,ha,21,A,21,A,22,A,23,A,23,A,24,A,25,A,25,A,27,A
+227,Tuvalu,1735,Vegetables Primary,5419,Yield,hg/ha,71429,Fc,73810,Fc,72727,Fc,71739,Fc,73913,Fc,72917,Fc,72000,Fc,76000,Fc,74074,Fc
+227,Tuvalu,1735,Vegetables Primary,5510,Production,tonnes,150,A,155,A,160,A,165,A,170,A,175,A,180,A,190,A,200,A
+155,Vanuatu,486,Bananas,5312,Area harvested,ha,75,F,75,F,80,F,80,F,85,F,90,F,95,F,100,F,105,F
+155,Vanuatu,486,Bananas,5419,Yield,hg/ha,120000,Fc,124000,Fc,118750,Fc,122500,Fc,117647,Fc,122222,Fc,121053,Fc,120000,Fc,118095,Fc
+155,Vanuatu,486,Bananas,5510,Production,tonnes,900,F,930,F,950,F,980,F,1000,F,1100,F,1150,F,1200,F,1240,F
+155,Vanuatu,661,"Cocoa, beans",5312,Area harvested,ha,1300,F,1600,F,2000,F,1000,F,1400,F,1400,F,1400,F,1800,F,1200,F
+155,Vanuatu,661,"Cocoa, beans",5419,Yield,hg/ha,5100,Fc,5063,Fc,4700,Fc,5150,Fc,4971,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc
+155,Vanuatu,661,"Cocoa, beans",5510,Production,tonnes,663,,810,,940,*,515,,696,,700,*,700,,900,,600,
+155,Vanuatu,249,Coconuts,5312,Area harvested,ha,68000,,68000,,68000,,68000,,68000,,68000,,68000,,68000,,68000,
+155,Vanuatu,249,Coconuts,5419,Yield,hg/ha,33824,Fc,33088,Fc,37353,Fc,39412,Fc,30882,Fc,36029,Fc,42941,Fc,36324,Fc,39118,Fc
+155,Vanuatu,249,Coconuts,5510,Production,tonnes,230000,F,225000,F,254000,F,268000,F,210000,F,245000,F,292000,F,247000,F,266000,F
+155,Vanuatu,656,"Coffee, green",5312,Area harvested,ha,500,F,400,F,400,F,400,F,500,F,500,F,600,F,500,F,320,F
+155,Vanuatu,656,"Coffee, green",5419,Yield,hg/ha,4800,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,4800,Fc,5625,Fc
+155,Vanuatu,656,"Coffee, green",5510,Production,tonnes,240,F,200,F,200,F,200,F,250,F,250,F,300,F,240,*,180,*
+155,Vanuatu,619,"Fruit, fresh nes",5312,Area harvested,ha,155,F,160,F,165,F,170,F,175,F,180,F,190,F,200,F,205,F
+155,Vanuatu,619,"Fruit, fresh nes",5419,Yield,hg/ha,90323,Fc,90625,Fc,90909,Fc,94118,Fc,94286,Fc,97222,Fc,97368,Fc,97500,Fc,97561,Fc
+155,Vanuatu,619,"Fruit, fresh nes",5510,Production,tonnes,1400,F,1450,F,1500,F,1600,F,1650,F,1750,F,1850,F,1950,F,2000,F
+155,Vanuatu,603,"Fruit, tropical fresh nes",5312,Area harvested,ha,35,F,37,F,40,F,42,F,45,F,47,F,50,F,53,F,55,F
+155,Vanuatu,603,"Fruit, tropical fresh nes",5419,Yield,hg/ha,71429,Fc,70270,Fc,70000,Fc,71429,Fc,70000,Fc,70213,Fc,70000,Fc,69811,Fc,70000,Fc
+155,Vanuatu,603,"Fruit, tropical fresh nes",5510,Production,tonnes,250,F,260,F,280,F,300,F,315,F,330,F,350,F,370,F,385,F
+155,Vanuatu,242,"Groundnuts, with shell",5312,Area harvested,ha,380,F,380,F,380,F,380,F,400,F,400,F,580,F,700,F,850,F
+155,Vanuatu,242,"Groundnuts, with shell",5419,Yield,hg/ha,4737,Fc,4737,Fc,4737,Fc,4737,Fc,5000,Fc,5000,Fc,5172,Fc,5714,Fc,5882,Fc
+155,Vanuatu,242,"Groundnuts, with shell",5510,Production,tonnes,180,F,180,F,180,F,180,F,200,F,200,F,300,F,400,F,500,F
+155,Vanuatu,56,Maize,5312,Area harvested,ha,700,F,700,F,700,F,700,F,700,F,700,F,750,F,800,F,800,F
+155,Vanuatu,56,Maize,5419,Yield,hg/ha,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,4714,Fc,4667,Fc,4750,Fc,5000,Fc
+155,Vanuatu,56,Maize,5510,Production,tonnes,350,F,350,F,350,F,350,F,350,F,330,F,350,F,380,F,400,F
+155,Vanuatu,149,Roots and tubers nes,5312,Area harvested,ha,1100,F,1100,F,1100,F,1150,F,1180,F,1200,F,1250,F,1280,F,1300,F
+155,Vanuatu,149,Roots and tubers nes,5419,Yield,hg/ha,225455,Fc,227273,Fc,229091,Fc,220870,Fc,216949,Fc,216667,Fc,208800,Fc,209375,Fc,207692,Fc
+155,Vanuatu,149,Roots and tubers nes,5510,Production,tonnes,24800,F,25000,F,25200,F,25400,F,25600,F,26000,F,26100,F,26800,F,27000,F
+155,Vanuatu,723,Spices nes,5312,Area harvested,ha,2,F,2,F,2,F,2,F,2,F,2,F,2,F,2,F,2,F
+155,Vanuatu,723,Spices nes,5419,Yield,hg/ha,50000,Fc,50000,Fc,55000,Fc,55000,Fc,60000,Fc,60000,Fc,65000,Fc,65000,Fc,70000,Fc
+155,Vanuatu,723,Spices nes,5510,Production,tonnes,10,F,10,F,11,F,11,F,12,F,12,F,13,F,13,F,14,F
+155,Vanuatu,463,"Vegetables, fresh nes",5312,Area harvested,ha,200,F,210,F,220,F,230,F,240,F,250,F,260,F,270,F,280,F
+155,Vanuatu,463,"Vegetables, fresh nes",5419,Yield,hg/ha,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc
+155,Vanuatu,463,"Vegetables, fresh nes",5510,Production,tonnes,3000,F,3150,F,3300,F,3450,F,3600,F,3750,F,3900,F,4050,F,4200,F
+155,Vanuatu,1717,"Cereals, Total",5312,Area harvested,ha,700,A,700,A,700,A,700,A,700,A,700,A,750,A,800,A,800,A
+155,Vanuatu,1717,"Cereals, Total",5419,Yield,hg/ha,5000,Fc,5000,Fc,5000,Fc,5000,Fc,5000,Fc,4714,Fc,4667,Fc,4750,Fc,5000,Fc
+155,Vanuatu,1717,"Cereals, Total",5510,Production,tonnes,350,A,350,A,350,A,350,A,350,A,330,A,350,A,380,A,400,A
+155,Vanuatu,1738,Fruit Primary,5312,Area harvested,ha,265,A,272,A,285,A,292,A,305,A,317,A,335,A,353,A,365,A
+155,Vanuatu,1738,Fruit Primary,5419,Yield,hg/ha,96226,Fc,97059,Fc,95789,Fc,98630,Fc,97213,Fc,100315,Fc,100000,Fc,99717,Fc,99315,Fc
+155,Vanuatu,1738,Fruit Primary,5510,Production,tonnes,2550,A,2640,A,2730,A,2880,A,2965,A,3180,A,3350,A,3520,A,3625,A
+155,Vanuatu,1731,Oilcrops,5312,Area harvested,ha,68380,A,68380,A,68380,A,68380,A,68400,A,68400,A,68580,A,68700,A,68850,A
+155,Vanuatu,1731,Oilcrops,5419,Yield,hg/ha,33662,Fc,32931,Fc,37172,Fc,39219,Fc,30731,Fc,35848,Fc,42622,Fc,36012,Fc,38707,Fc
+155,Vanuatu,1731,Oilcrops,5510,Production,tonnes,230180,A,225180,A,254180,A,268180,A,210200,A,245200,A,292300,A,247400,A,266500,A
+155,Vanuatu,1841,"Oilcrops, Cake Equivalent",5312,Area harvested,ha,68380,A,68380,A,68380,A,68380,A,68400,A,68400,A,68580,A,68700,A,68850,A
+155,Vanuatu,1841,"Oilcrops, Cake Equivalent",5419,Yield,hg/ha,2701,Fc,2642,Fc,2982,Fc,3145,Fc,2467,Fc,2877,Fc,3423,Fc,2898,Fc,3118,Fc
+155,Vanuatu,1841,"Oilcrops, Cake Equivalent",5510,Production,tonnes,18468,A,18068,A,20388,A,21508,A,16876,A,19676,A,23474,A,19912,A,21470,A
+155,Vanuatu,1732,"Oilcrops, Oil Equivalent",5312,Area harvested,ha,68380,A,68380,A,68380,A,68380,A,68400,A,68400,A,68580,A,68700,A,68850,A
+155,Vanuatu,1732,"Oilcrops, Oil Equivalent",5419,Yield,hg/ha,4381,Fc,4285,Fc,4837,Fc,5103,Fc,4000,Fc,4665,Fc,5548,Fc,4691,Fc,5044,Fc
+155,Vanuatu,1732,"Oilcrops, Oil Equivalent",5510,Production,tonnes,29954,A,29304,A,33074,A,34894,A,27360,A,31910,A,38050,A,32230,A,34730,A
+155,Vanuatu,1720,"Roots and Tubers, Total",5312,Area harvested,ha,1100,A,1100,A,1100,A,1150,A,1180,A,1200,A,1250,A,1280,A,1300,A
+155,Vanuatu,1720,"Roots and Tubers, Total",5419,Yield,hg/ha,225455,Fc,227273,Fc,229091,Fc,220870,Fc,216949,Fc,216667,Fc,208800,Fc,209375,Fc,207692,Fc
+155,Vanuatu,1720,"Roots and Tubers, Total",5510,Production,tonnes,24800,A,25000,A,25200,A,25400,A,25600,A,26000,A,26100,A,26800,A,27000,A
+155,Vanuatu,1735,Vegetables Primary,5312,Area harvested,ha,200,A,210,A,220,A,230,A,240,A,250,A,260,A,270,A,280,A
+155,Vanuatu,1735,Vegetables Primary,5419,Yield,hg/ha,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc,150000,Fc
+155,Vanuatu,1735,Vegetables Primary,5510,Production,tonnes,3000,A,3150,A,3300,A,3450,A,3600,A,3750,A,3900,A,4050,A,4200,A

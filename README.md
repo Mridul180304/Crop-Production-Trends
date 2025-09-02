@@ -69,6 +69,6 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 
 ## Contact
 
-- **Name**: [Your Name]
-- **Email**: [Your Email]
-- **LinkedIn**: [Your LinkedIn Profile URL]
+- **Name**: [Mridul Krishan Chawla]
+- **Email**: [mridulchawla20@gmail.com]
+- **LinkedIn**: [https://www.linkedin.com/in/mridul-chawla-8234b9250/]
